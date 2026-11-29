@@ -18,8 +18,8 @@ REVIEWED = "2026-11-09"
 LANG_ORDER = ["en", "fr", "ar", "zh", "hi", "fa"]
 GUIDES = ["first-steps", "housing", "work", "health", "money"]
 CITIES = ["toronto", "montreal", "vancouver", "calgary", "ottawa", "edmonton", "winnipeg", "halifax"]
-ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit"]
-ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money"}
+ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa"]
+ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money"}
 CALC = "pay-calculator"
 PAGES = ["index"] + GUIDES + ["about", "privacy", "cities"] + CITIES + ["articles"] + [f"articles/{a}" for a in ARTICLES] + [CALC]
 CONTACT_EMAIL = "hello@maplesteps.ca"
@@ -100,6 +100,11 @@ LINKS = {
     "rc66": {"en": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/rc66.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/formulaires-publications/formulaires/rc66.html"},
     "ccb": {"en": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/allocation-canadienne-enfants-apercu.html"},
     "benefit_dates": {"en": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/prestations-enfants-familles/dates-versement-prestations.html"},
+    "tfsa": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot.html"},
+    "tfsa_before": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/avant.html"},
+    "cra_myaccount": {"en": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/account-individuals.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/services-electroniques/services-numeriques-particuliers/dossier-particuliers.html"},
+    "fhsa": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html"},
+    "csa_check": {"en": "https://www.aretheyregistered.ca/", "fr": "https://www.sontilsinscrits.ca/"},
 }
 
 FONTS = {

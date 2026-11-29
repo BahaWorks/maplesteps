@@ -772,6 +772,133 @@
      "taxhelp"
     ]
    ]
+  },
+  "tfsa": {
+   "related": "money",
+   "title": "TFSA for newcomers to Canada: contribution room, 2027 limit and rules | MapleSteps",
+   "desc": "How a Tax-Free Savings Account (TFSA) works for newcomers: when your contribution room starts, the $7,500 limit for 2027, withdrawals, over-contribution penalties and where to open one.",
+   "h1": "TFSA for newcomers to Canada",
+   "sub": "When your contribution room starts, how much you can put in for 2026 and 2027, and the mistakes that cost newcomers money",
+   "summary": "A TFSA lets your savings grow tax-free. Newcomers get room only from the year they become residents. Here is how much you can put in, how withdrawals work and how to avoid the 1% monthly penalty.",
+   "lead": "A Tax-Free Savings Account (TFSA) is one of the best tools for saving in Canada: the interest, dividends and gains you earn inside it are never taxed, and you can take money out at any time. But newcomers often get the contribution room wrong. Canadians born here may have more than $100,000 of room, while you start from the year you arrived. Here is how it works for you.",
+   "sections": [
+    {
+     "h": "What a TFSA is",
+     "items": [
+      "A TFSA is a registered account you open at a bank, credit union, online brokerage or insurance company. It is not a type of investment: inside it you can hold cash savings, GICs, mutual funds, ETFs, stocks and bonds.",
+      "You put in money you have already paid tax on. Contributions are not deducted from your income.",
+      "Everything the money earns inside the TFSA is tax-free, and withdrawals are tax-free too. You don't report TFSA income on your tax return.",
+      "Withdrawals don't affect benefits that depend on your income, such as the Canada Child Benefit or the Canada Groceries and Essentials Benefit."
+     ]
+    },
+    {
+     "h": "Who can open one",
+     "items": [
+      "You are a resident of Canada for tax purposes. For most newcomers this starts the day you arrive and set up ties here, such as a home, or a spouse or children living with you.",
+      "You are 18 or older. In provinces and territories where the age of majority is 19 (British Columbia, New Brunswick, Newfoundland and Labrador, Nova Scotia, the Northwest Territories, Nunavut and Yukon), you can open a TFSA only at 19, but the room from the year you turned 18 is kept for you.",
+      "You have a valid Social Insurance Number (SIN). Temporary residents with a 9-series SIN can open one if they are tax residents.",
+      "Permanent residents, protected persons, and many workers and students can qualify. What matters is tax residency, not your immigration status."
+     ]
+    },
+    {
+     "h": "How much you can put in",
+     "items": [
+      "Your room starts in the year you become a resident of Canada. You get no room for the years before you arrived, even if you are older than 18.",
+      "In your first year you get the full annual limit. It is not reduced because you arrived late in the year. For 2026 the limit is $7,000.",
+      "The CRA has announced a limit of $7,500 for 2027. It is added to your room on January 1, 2027.",
+      "Unused room carries forward with no end date. If you arrived in 2026 and put nothing in, you can contribute $14,500 from January 1, 2027.",
+      "Gains and losses inside the account don't change your room, and neither do account fees."
+     ]
+    },
+    {
+     "h": "Withdrawals and putting money back",
+     "items": [
+      "You can withdraw at any time, and you pay no tax on it.",
+      "The amount you withdraw is added back to your room on January 1 of the next year, not right away.",
+      "Example: you put in $7,000 in 2026 and take out $3,000 in December. You can't put that $3,000 back in December. On January 1, 2027 your room is $3,000 + $7,500 = $10,500.",
+      "Moving money between your own TFSAs, for example from one bank to another, is not a withdrawal if the institutions do a direct transfer. If you withdraw it yourself and deposit it again, it counts as a new contribution."
+     ]
+    },
+    {
+     "h": "The over-contribution penalty",
+     "items": [
+      "If you put in more than your room, the CRA charges a tax of 1% per month on the highest excess amount in each month, until you withdraw it or new room covers it.",
+      "This is the most common newcomer mistake. People read that \"the total TFSA limit is $109,000\" and deposit far more than their real room, which only counts the years since they arrived.",
+      "Room is per person, not per account. Deposits in all your TFSAs at every bank count together.",
+      "CRA My Account shows your room as of January 1, based on what banks report. It doesn't include this year's deposits, and new records can take months to appear. Keep your own simple record of every deposit and withdrawal.",
+      "If you over-contribute, withdraw the excess as soon as possible and contact the CRA. You may have to file Form RC243."
+     ]
+    },
+    {
+     "h": "TFSA, RRSP or FHSA?",
+     "items": [
+      "TFSA: the most flexible. Good for an emergency fund and medium-term goals, and you can use it from your first year.",
+      "RRSP: contributions reduce your taxable income, but your room is based on income you earned in Canada the year before. Most newcomers have little or no RRSP room in their first year.",
+      "FHSA (First Home Savings Account): if you are a first-time home buyer (you have not lived in a home you or your spouse owned in the current year or the previous four years), you can save $8,000 a year, up to $40,000 in total. Contributions are tax-deductible, and withdrawals for a qualifying first home are tax-free.",
+      "Many newcomers start with a TFSA for an emergency fund of three to six months of expenses, then add an FHSA or RRSP once their income is settled."
+     ]
+    },
+    {
+     "h": "Before you open one",
+     "items": [
+      "Ask what the account will hold. A \"TFSA savings account\" at a low interest rate is safe but grows slowly. GICs lock your money for a fixed term. Funds and stocks can lose value.",
+      "Compare fees. Some mutual funds charge 2% a year or more, which takes a large part of your growth.",
+      "Deposits in a TFSA at a CDIC member are protected separately up to $100,000. Investments such as stocks and funds are not covered by CDIC.",
+      "If you are a US citizen, or still a tax resident of another country, that country may tax your TFSA income. Get advice before you invest.",
+      "Avoid anyone promising guaranteed high returns in a TFSA, or asking you to buy crypto through them. Check that an adviser or firm is registered before you invest."
+     ]
+    },
+    {
+     "h": "If you leave Canada",
+     "items": [
+      "You can keep your TFSA, and withdrawals stay tax-free in Canada.",
+      "You don't get new room for the years you are a non-resident.",
+      "Contributions made while you are a non-resident are taxed at 1% per month, so stop depositing before you leave.",
+      "Your new country may tax the income earned in the account."
+     ]
+    },
+    {
+     "h": "Common questions",
+     "items": [
+      "I arrived in Canada in 2026. How much TFSA room do I have? $7,000 for 2026, the full year's limit, as long as you were 18 or older and a resident. On January 1, 2027 you get another $7,500.",
+      "Can I contribute the full $109,000 like other Canadians? No. That figure is for people who were 18 and resident every year since 2009. Your room only counts the years you have been a resident.",
+      "Is the TFSA limit reduced if I arrived in December? No. The annual limit is not prorated. You get the full amount for the year you became a resident.",
+      "Do I need to file a tax return to have TFSA room? Room builds up whether or not you file, but filing every year keeps your CRA records and your benefits up to date.",
+      "Can international students or workers open a TFSA? Yes, if they are 18 or older, have a valid SIN and are residents of Canada for tax purposes.",
+      "What happens if I put in too much by mistake? The CRA charges 1% per month on the excess. Withdraw it right away and follow the CRA's instructions."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Tax-Free Savings Account (CRA)",
+     "tfsa"
+    ],
+    [
+     "Before you contribute to a TFSA (CRA)",
+     "tfsa_before"
+    ],
+    [
+     "CRA My Account",
+     "cra_myaccount"
+    ],
+    [
+     "First Home Savings Account (CRA)",
+     "fhsa"
+    ],
+    [
+     "Deposit insurance (CDIC)",
+     "cdic"
+    ],
+    [
+     "Check if an adviser is registered",
+     "csa_check"
+    ],
+    [
+     "Newcomers to Canada and the CRA",
+     "cra_newcomers"
+    ]
+   ]
   }
  }
 }
