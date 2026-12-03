@@ -18,8 +18,8 @@ REVIEWED = "2026-11-09"
 LANG_ORDER = ["en", "fr", "ar", "zh", "hi", "fa"]
 GUIDES = ["first-steps", "housing", "work", "health", "money"]
 CITIES = ["toronto", "montreal", "vancouver", "calgary", "ottawa", "edmonton", "winnipeg", "halifax"]
-ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa"]
-ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money"}
+ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa", "winter-car"]
+ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money", "winter-car": "transit"}
 CALC = "pay-calculator"
 PAGES = ["index"] + GUIDES + ["about", "privacy", "cities"] + CITIES + ["articles"] + [f"articles/{a}" for a in ARTICLES] + [CALC]
 CONTACT_EMAIL = "hello@maplesteps.ca"
@@ -87,6 +87,8 @@ LINKS = {
     "icbc": {"en": "https://www.icbc.com/driver-licensing"},
     "saaq": {"en": "https://saaq.gouv.qc.ca/en/", "fr": "https://saaq.gouv.qc.ca/"},
     "abdl": {"en": "https://www.alberta.ca/exchange-non-alberta-licences"},
+    "saaq_winter": {"en": "https://saaq.gouv.qc.ca/en/road-safety/modes-transportation/automobile/maintenance-safety/winter-preparation"},
+    "bc_wintertires": {"en": "https://www2.gov.bc.ca/gov/content/transportation/driving-and-cycling/traveller-information/seasonal/winter-driving/about-winter-tires"},
     "weather": {"en": "https://weather.gc.ca", "fr": "https://meteo.gc.ca"},
     "windchill": {"en": "https://www.canada.ca/content/dam/eccc/migration/main/meteo-weather/80b0f2af-9697-4bee-ab17-d401ebba5b4b/windchill_factsheet_en.pdf"},
     "climate": {"en": "https://www.canada.ca/en/immigration-refugees-citizenship/services/settle-canada/land-climate.html"},

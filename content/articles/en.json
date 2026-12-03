@@ -899,6 +899,97 @@
      "cra_newcomers"
     ]
    ]
+  },
+  "winter-car": {
+   "related": "first-steps",
+   "title": "How to prepare your car for your first Canadian winter (checklist) | MapleSteps",
+   "desc": "Get your car ready for a Canadian winter: winter tires and the rules in Quebec and BC, battery, fluids, block heater, an emergency kit and safe winter driving tips for newcomers.",
+   "h1": "Getting your car ready for your first Canadian winter",
+   "sub": "Winter tires, a checkup, an emergency kit and the rules you need to know",
+   "summary": "A simple checklist for winter tires, the battery, fluids and an emergency kit, plus the winter tire laws in Quebec and British Columbia.",
+   "lead": "Driving in a Canadian winter is very different from driving where most newcomers come from. Snow, ice, short days and temperatures far below zero are hard on cars and drivers. A few steps in the fall make winter driving much safer, and in some provinces they are the law.",
+   "sections": [
+    {
+     "h": "Winter tires: the most important step",
+     "p": "Winter tires stay soft in the cold and grip snow and ice far better than all-season tires. Look for the three-peaked mountain and snowflake symbol on the side of the tire. Put them on when temperatures stay around 7°C or colder, usually from late October or November, and use four matching tires, not two.",
+     "items": [
+      "Quebec: winter tires are required by law on cars registered in Quebec from December 1 to March 15, and fines apply",
+      "British Columbia: winter tires or chains are required on most highways from October 1 to March 31, or April 30 on mountain and high-snow routes",
+      "Other provinces: not required by law, but strongly recommended",
+      "Ontario: insurers must offer a discount if you use winter tires, so ask your insurance company",
+      "Many tire shops store your other set of tires for a small fee"
+     ]
+    },
+    {
+     "h": "A quick fall checkup",
+     "items": [
+      "Battery: cold weather is the most common reason cars don't start. Have it tested for free at many garages, and replace it if it is weak or more than 4 to 5 years old",
+      "Washer fluid: use winter fluid rated to -40°C. Summer fluid freezes and you won't be able to see",
+      "Wipers: replace worn blades; winter blades resist ice better",
+      "Antifreeze (coolant): check that it protects to the temperatures in your area",
+      "Lights: make sure all of them work, because days are short",
+      "Tire pressure: it drops when the temperature falls, so check it once a month"
+     ]
+    },
+    {
+     "h": "Block heaters and starting in the cold",
+     "p": "In the Prairies, northern Ontario and other very cold places, many cars have a block heater: a small heater for the engine that you plug into an outdoor outlet. Plugging it in a few hours before you leave on days around -15°C or colder makes the car start more easily. Many apartment and workplace parking spots have outlets for this. Remote starters are popular too, but check your city's rules on idling."
+    },
+    {
+     "h": "Your winter emergency kit",
+     "p": "If you get stuck, you may wait a long time for help in the cold. Keep these in your car all winter:",
+     "items": [
+      "Ice scraper and snow brush, and a small shovel",
+      "Warm blanket, extra hat, mittens and socks",
+      "Booster cables",
+      "Sand, salt or kitty litter to help your tires grip",
+      "Flashlight with spare batteries, and a phone charger",
+      "Water and food that won't spoil, such as granola bars"
+     ]
+    },
+    {
+     "h": "Driving safely on snow and ice",
+     "items": [
+      "Clear all the snow and ice off your car before you drive: windows, lights, roof and hood. Snow flying off a roof can blind other drivers, and you can be fined",
+      "Slow down and leave much more space between you and the car in front. Stopping on ice can take several times longer",
+      "Brake, steer and accelerate gently. If you start to skid, look and steer where you want to go",
+      "Watch for black ice, a thin clear layer of ice that is hard to see, especially on bridges and in shaded areas",
+      "Keep your gas tank at least half full",
+      "Check the weather and road conditions before long trips, and stay home in a storm if you can"
+     ]
+    },
+    {
+     "h": "If you get stuck or slide off the road",
+     "p": "Stay in your car: it protects you from the cold and makes you easier to find. Call 911 in an emergency, or your roadside assistance number. Run the engine for about 10 minutes every hour to stay warm, open a window a little, and keep the exhaust pipe clear of snow so dangerous gas doesn't enter the car."
+    },
+    {
+     "h": "Common questions",
+     "items": [
+      "Are all-season tires enough for a Canadian winter? They work poorly below about 7°C and on snow and ice. In Quebec they are not legal in winter. All-weather tires with the mountain and snowflake symbol are a middle option.",
+      "How much do winter tires cost? Prices vary with the size of your tires. Buying them on rims costs more at first but makes changing them cheaper every season.",
+      "When should I book a tire change? Early: garages get very busy after the first snowfall, often with waits of a week or more.",
+      "My licence is from another country. Can I drive in winter? Yes, if your licence is valid in your province, but take it slowly at first. Some driving schools offer short winter driving lessons."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Winter tire rules (SAAQ, Quebec)",
+     "saaq_winter"
+    ],
+    [
+     "Winter tire and chain requirements (BC)",
+     "bc_wintertires"
+    ],
+    [
+     "Weather forecasts (Government of Canada)",
+     "weather"
+    ],
+    [
+     "211: local community services",
+     "211"
+    ]
+   ]
   }
  }
 }
