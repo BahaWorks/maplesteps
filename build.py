@@ -642,7 +642,7 @@ def render_root(langs):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{BRAND}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Free guides for newcomers to Canada in English, French, Arabic, Chinese, Hindi and Persian.">
+<meta name="description" content="Free, plain-language guides for newcomers and immigrants to Canada in English, French, Arabic, Chinese, Hindi and Persian. Choose your language to start.">
 <link rel="canonical" href="{SITE_URL}/">
 {alts}
 <link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
