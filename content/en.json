@@ -30,7 +30,17 @@
   "email": "Email",
   "tool_try": "How much will you actually take home? Try our free pay calculator.",
   "in_page": "On this page",
-  "see_h": "Also on MapleSteps"
+  "see_h": "Also on MapleSteps",
+  "fc_h": "Fact check",
+  "fc_date": "Last reviewed: {date}",
+  "fc_applies": "Applies to: {scope}",
+  "scope_ca": "all of Canada",
+  "scope_prov": "all of Canada, but rules differ by province or territory",
+  "fc_sources": "Sources: the official government pages linked on this page.",
+  "fc_report": "Found a mistake? Tell us",
+  "fc_how": "How we check information",
+  "editorial_link": "How we check information",
+  "updated_on": "Updated {date}"
  },
  "pages": {
   "index": {
@@ -728,6 +738,49 @@
      "aboutads"
     ]
    ]
+  },
+  "editorial": {
+   "nav": "How we check information",
+   "title": "How we check information: editorial and corrections policy | MapleSteps",
+   "desc": "How MapleSteps researches, writes, reviews and corrects its guides for newcomers to Canada, which sources we trust, how we stay independent and how to report a mistake.",
+   "eyebrow": "Editorial policy",
+   "h1": "How we check information",
+   "lead": "Newcomers make real decisions about money, health and housing with what they read here. This page explains how we research, review and correct our guides.",
+   "sections": [
+    {
+     "h": "Official sources first",
+     "items": [
+      "Every rule, amount, date and deadline comes from an official source: the Government of Canada (canada.ca, IRCC, CRA), provincial and territorial governments, or the agency that runs the program",
+      "We link to those sources on each page so you can check them yourself",
+      "News articles and other websites can point us to a change, but we confirm it on an official page before we write it"
+     ]
+    },
+    {
+     "h": "How we review pages",
+     "items": [
+      "Each page shows the date it was last reviewed and whether it applies across Canada or differs by province",
+      "We check pages again when a rule, benefit amount or limit changes, and review every page at least once a year",
+      "When we update a page in one language, we update the same page in all six languages"
+     ]
+    },
+    {
+     "h": "What we don't do",
+     "items": [
+      "We don't give legal, immigration, tax or medical advice for your personal situation",
+      "We don't accept payment to change what a page says or to rank one company above another",
+      "If a page ever includes an affiliate link or ad, it is clearly separate from our guidance"
+     ]
+    },
+    {
+     "h": "Corrections",
+     "p": "If you find a mistake or something out of date, email hello@maplesteps.ca with the page address. We check every report against official sources, fix confirmed errors in all languages as quickly as we can, and update the review date on the page."
+    },
+    {
+     "h": "Translations",
+     "p": "Pages are written in English and French and translated into Arabic, Chinese, Hindi and Persian. Translations follow the same facts and sources. If something reads strangely in your language, please tell us so we can improve it."
+    }
+   ],
+   "links": []
   }
  }
 }
