@@ -111,7 +111,7 @@ LINKS = {
     "partnersites": {"en": "https://policies.google.com/technologies/partner-sites"},
     "youradchoices": {"en": "https://youradchoices.ca/en/", "fr": "https://youradchoices.ca/fr/"},
     "aboutads": {"en": "https://www.aboutads.info/choices"},
-    "ohip": {"en": "https://www.ontario.ca/page/apply-ohip-and-get-health-card", "fr": "https://www.ontario.ca/fr/page/demande-de-carte-sante-et-dassurance-sante"},
+    "ohip": {"en": "https://www.ontario.ca/page/apply-ohip-and-get-health-card", "fr": "https://www.ontario.ca/page/apply-ohip-and-get-health-card?lang=fr"},
     "bcmsp": {"en": "https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp"},
     "ramq": {"en": "https://www.ramq.gouv.qc.ca/en", "fr": "https://www.ramq.gouv.qc.ca/fr"},
     "ahcip": {"en": "https://www.alberta.ca/ahcip"},
