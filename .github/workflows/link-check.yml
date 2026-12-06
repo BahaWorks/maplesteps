@@ -1,0 +1,52 @@
+# Checks every external link on the built MapleSteps site once a week.
+# If any link is broken, it opens a GitHub issue listing them.
+name: Check links
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"   # Mondays, 9 AM Toronto time (EDT) / 8 AM (EST)
+  workflow_dispatch:       # lets you run it any time from the Actions tab
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the site
+        run: python3 build.py
+
+      - name: Check external links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --accept 200,206,403,429
+            --max-retries 3
+            --timeout 30
+            --exclude "maplesteps\.ca"
+            --exclude "x\.com"
+            --exclude "facebook\.com"
+            --exclude "wa\.me"
+            --exclude "t\.me"
+            --exclude "fonts\.(googleapis|gstatic)\.com"
+            "dist/**/*.html"
+
+      - name: Open an issue if links are broken
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Broken links found on maplesteps.ca
+          content-filepath: ./lychee/out.md
+          labels: broken-links

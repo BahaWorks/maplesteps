@@ -43,3 +43,10 @@ python3 build.py --preview  # builds preview/ that opens directly from your comp
 ## Important
 Translations were written carefully but should be checked by a native speaker of each language before launch.
 Rules (health waiting periods, benefits, licences) change, so review the guides every few months.
+
+## Link check
+A GitHub Action (`.github/workflows/link-check.yml`) rebuilds the site every Monday and checks all external links.
+If any are broken, it opens an issue in this repository listing them. To run it now: **Actions → Check links → Run workflow**.
+
+## License
+Code (`build.py`, `assets/`) is MIT-licensed. The guide text and the MapleSteps brand are all rights reserved. See [LICENSE](LICENSE).
