@@ -30,7 +30,17 @@
   "email": "Courriel",
   "tool_try": "Combien vous restera-t-il vraiment? Essayez notre calculateur de salaire gratuit.",
   "in_page": "Sur cette page",
-  "see_h": "Aussi sur MapleSteps"
+  "see_h": "Aussi sur MapleSteps",
+  "fc_h": "Vérification",
+  "fc_date": "Dernière révision : {date}",
+  "fc_applies": "S'applique à : {scope}",
+  "scope_ca": "tout le Canada",
+  "scope_prov": "tout le Canada, mais les règles varient selon la province ou le territoire",
+  "fc_sources": "Sources : les pages gouvernementales officielles indiquées sur cette page.",
+  "fc_report": "Vous avez trouvé une erreur ? Écrivez-nous",
+  "fc_how": "Comment nous vérifions l'information",
+  "editorial_link": "Notre méthode",
+  "updated_on": "Mis à jour le {date}"
  },
  "pages": {
   "index": {
@@ -728,6 +738,49 @@
      "aboutads"
     ]
    ]
+  },
+  "editorial": {
+   "nav": "Notre méthode",
+   "title": "Comment nous vérifions l'information : politique éditoriale et corrections | MapleSteps",
+   "desc": "Comment MapleSteps recherche, rédige, révise et corrige ses guides pour les nouveaux arrivants au Canada, nos sources, notre indépendance et comment signaler une erreur.",
+   "eyebrow": "Politique éditoriale",
+   "h1": "Comment nous vérifions l'information",
+   "lead": "Les nouveaux arrivants prennent de vraies décisions sur l'argent, la santé et le logement à partir de ce qu'ils lisent ici. Voici comment nous recherchons, révisons et corrigeons nos guides.",
+   "sections": [
+    {
+     "h": "Les sources officielles d'abord",
+     "items": [
+      "Chaque règle, montant, date et échéance provient d'une source officielle : le gouvernement du Canada (canada.ca, IRCC, ARC), les gouvernements provinciaux et territoriaux, ou l'organisme qui gère le programme",
+      "Nous indiquons ces sources sur chaque page pour que vous puissiez les vérifier vous-même",
+      "Les articles de presse et d'autres sites peuvent nous signaler un changement, mais nous le confirmons sur une page officielle avant de l'écrire"
+     ]
+    },
+    {
+     "h": "Comment nous révisons les pages",
+     "items": [
+      "Chaque page indique sa date de dernière révision et si elle s'applique à tout le Canada ou varie selon la province",
+      "Nous revérifions les pages quand une règle, un montant de prestation ou un plafond change, et révisons chaque page au moins une fois par année",
+      "Quand nous modifions une page dans une langue, nous modifions la même page dans les six langues"
+     ]
+    },
+    {
+     "h": "Ce que nous ne faisons pas",
+     "items": [
+      "Nous ne donnons pas de conseils juridiques, d'immigration, fiscaux ou médicaux pour votre situation personnelle",
+      "Nous n'acceptons aucun paiement pour modifier le contenu d'une page ou favoriser une entreprise",
+      "Si une page contient un jour un lien affilié ou une publicité, il est clairement séparé de nos conseils"
+     ]
+    },
+    {
+     "h": "Corrections",
+     "p": "Si vous trouvez une erreur ou une information dépassée, écrivez à hello@maplesteps.ca en indiquant l'adresse de la page. Nous vérifions chaque signalement auprès des sources officielles, corrigeons les erreurs confirmées dans toutes les langues le plus vite possible et mettons à jour la date de révision."
+    },
+    {
+     "h": "Traductions",
+     "p": "Les pages sont rédigées en anglais et en français, puis traduites en arabe, chinois, hindi et persan. Les traductions reprennent les mêmes faits et sources. Si une formulation vous semble étrange dans votre langue, dites-le-nous pour que nous l'améliorions."
+    }
+   ],
+   "links": []
   }
  }
 }

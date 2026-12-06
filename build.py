@@ -21,8 +21,51 @@ CITIES = ["toronto", "montreal", "vancouver", "calgary", "ottawa", "edmonton", "
 ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa", "winter-car"]
 ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money", "winter-car": "transit"}
 CALC = "pay-calculator"
-PAGES = ["index"] + GUIDES + ["about", "privacy", "cities"] + CITIES + ["articles"] + [f"articles/{a}" for a in ARTICLES] + [CALC]
+PAGES = ["index"] + GUIDES + ["about", "privacy", "editorial", "cities"] + CITIES + ["articles"] + [f"articles/{a}" for a in ARTICLES] + [CALC]
 CONTACT_EMAIL = "hello@maplesteps.ca"
+
+# Per-page review dates (ISO) and scope: "ca" = all of Canada, "prov" = differs by province.
+# A dict value means per-language dates, with "*" as the default.
+PAGE_META = {
+    "first-steps": ("2026-11-22", "ca"), "housing": ("2026-11-16", "prov"), "work": ("2026-11-16", "prov"),
+    "health": ("2026-11-16", "prov"), "money": ("2026-11-22", "ca"), "pay-calculator": ("2026-11-22", "prov"),
+    "about": ("2026-12-05", None), "privacy": ("2026-11-09", None), "editorial": ("2026-12-05", None),
+    "cities": ("2026-11-15", None),
+    "articles/credit-history": ("2026-11-15", "ca"), "articles/send-money": ("2026-11-15", "ca"),
+    "articles/switch-banks": ("2026-11-11", "ca"), "articles/health-card": ("2026-11-09", "prov"),
+    "articles/bank-account": ({"*": "2026-11-09", "fr": "2026-11-22"}, "ca"), "articles/drivers-licence": ("2026-11-09", "prov"),
+    "articles/first-winter": ("2026-11-09", "ca"), "articles/winter-clothing": ("2026-11-17", "ca"),
+    "articles/groceries-benefit": ("2026-11-22", "ca"), "articles/tfsa": ("2026-11-29", "ca"),
+    "articles/winter-car": ("2026-12-02", "prov"),
+}
+MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], 'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], 'ar': ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], 'hi': ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'], 'fa': ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر']}
+
+def page_date(slug, code="en"):
+    if slug in ("index", "articles"):
+        return max(page_date("articles/" + a, code) for a in ARTICLES)
+    d = PAGE_META.get(slug, (REVIEWED, None))[0] if slug not in CITIES else PAGE_META["cities"][0]
+    if isinstance(d, dict):
+        d = d.get(code, d["*"])
+    return d
+
+def fmt_date(iso, code):
+    y, m, dd = (int(x) for x in iso.split("-"))
+    if code == "zh":
+        return f"{y}年{m}月{dd}日"
+    name = MONTHS[code][m - 1]
+    return f"{name} {dd}, {y}" if code == "en" else f"{dd} {name} {y}"
+
+def fact_box(L, slug):
+    code, ui = L["code"], L["ui"]
+    scope = PAGE_META.get(slug, (None, None))[1]
+    lis = [ui["fc_date"].replace("{date}", fmt_date(page_date(slug, code), code))]
+    if scope:
+        lis.append(ui["fc_applies"].replace("{scope}", ui["scope_" + scope]))
+    lis.append(ui["fc_sources"])
+    items = "".join(f"<li>{e(x)}</li>" for x in lis)
+    return (f'<aside class="factbox small"><p class="fb-h">{e(ui["fc_h"])}</p><ul>{items}</ul>'
+            f'<p><a href="mailto:{CONTACT_EMAIL}?subject=MapleSteps%20correction">{e(ui["fc_report"])}</a> · '
+            f'<a href="{href(code, code, "editorial")}">{e(ui["fc_how"])}</a></p></aside>')
 # city slug -> (official city website, transit agency name, transit website)
 CITY_LINKS = {
     "toronto": ("https://www.toronto.ca", "TTC", "https://www.ttc.ca"),
@@ -192,6 +235,20 @@ def ad_slot(name):
     # Paste an AdSense ad unit inside this aside when approved. Empty slots stay hidden.
     return f'<aside class="ad-slot" data-slot="{name}" aria-label="Advertisement"><!-- AD SLOT: {name} --></aside>'
 
+def breadcrumbs(L, slug, P):
+    code = L["code"]
+    if slug == "index":
+        return ""
+    trail = [(L["ui"]["home"], canonical(code, "index"))]
+    if slug in CITIES:
+        trail.append((L["cities"]["ui"]["nav"], canonical(code, "cities")))
+    elif slug.startswith("articles/"):
+        trail.append((L["articles"]["ui"]["nav"], canonical(code, "articles")))
+    trail.append((P["h1"], canonical(code, slug)))
+    ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(trail)]}
+    return f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+
 def head(L, slug, P, langs):
     code = L["code"]
     disp, body, fam = FONTS[code]
@@ -208,7 +265,7 @@ def head(L, slug, P, langs):
               "url": canonical(code, slug), "inLanguage": L["hreflang"], "description": P["desc"]}
     else:
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": P["h1"],
-              "description": P["desc"], "inLanguage": L["hreflang"], "dateModified": REVIEWED,
+              "description": P["desc"], "inLanguage": L["hreflang"], "dateModified": page_date(slug, code),
               "mainEntityOfPage": canonical(code, slug),
               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/icon-512.png"}},
               "image": f"{SITE_URL}/assets/og.png"}
@@ -239,7 +296,7 @@ def head(L, slug, P, langs):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?{BRAND_FONT}&{fam}&display=swap">
 <link rel="stylesheet" href="{up()}../assets/style.css?v={V}">
 <style>:root{{--font-display:{disp},'Bricolage Grotesque',system-ui,sans-serif;--font-body:{body},system-ui,-apple-system,'Segoe UI',sans-serif;--tracking:{tracking};--lh:{lh}}}</style>
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{breadcrumbs(L, slug, P)}
 <!-- Google AdSense: once approved, paste your AdSense <script> tag here, on every page (it's in build.py). -->
 </head>"""
 
@@ -276,7 +333,7 @@ def footer(L):
     </div>
     <div>
       <p class="muted small">{e(ui['disclaimer'])}</p>
-      <p class="small foot-links"><a href="{href(code, code, 'about')}">{e(ui['about_link'])}</a> · <a href="{href(code, code, 'privacy')}">{e(ui['privacy_link'])}</a> · <a href="{href(code, code, CALC)}">{e(L['tools']['nav'])}</a> · <a href="mailto:{CONTACT_EMAIL}">{e(ui['contact_link'])}: <span dir="ltr">{CONTACT_EMAIL}</span></a></p>
+      <p class="small foot-links"><a href="{href(code, code, 'about')}">{e(ui['about_link'])}</a> · <a href="{href(code, code, 'privacy')}">{e(ui['privacy_link'])}</a> · <a href="{href(code, code, 'editorial')}">{e(ui['editorial_link'])}</a> · <a href="{href(code, code, CALC)}">{e(L['tools']['nav'])}</a> · <a href="mailto:{CONTACT_EMAIL}">{e(ui['contact_link'])}: <span dir="ltr">{CONTACT_EMAIL}</span></a></p>
       <p class="small muted">© {year} {BRAND}</p>
     </div>
   </div>
@@ -411,7 +468,7 @@ def render_guide(L, slug, langs):
     {mid}
     {tool_cta(L) if slug in ("work", "money") else ""}
     {official_links(L, P)}
-    {('<p class="small muted reviewed">' + e(ui['reviewed']) + '</p>') if slug in GUIDES else ''}
+    {fact_box(L, slug) if slug in GUIDES else ''}
     {share_bar(L, slug, P['title']) if slug in GUIDES else ''}
     {nxt}
   </article>
@@ -443,7 +500,7 @@ def render_cities_index(L, langs):
   <article class="wrap narrow article">
     <section class="sec"><h2>{e(P['travel_h'])}</h2><ul class="ticks">{travel}</ul></section>
     <section class="official"><h2>{e(L["ui"]["official"])}</h2><ul><li><a href="{link_url('via', code)}" target="_blank" rel="noopener">{e(P['travel_link'])}{EXT}</a></li></ul></section>
-    <p class="small muted reviewed">{e(L['ui']['reviewed'])}</p>
+    {fact_box(L, "cities")}
   </article>
 </main>"""
     return head(L, "cities", P, langs) + header(L, "cities", langs) + body + footer(L)
@@ -481,7 +538,7 @@ def render_city(L, slug, langs):
       <li><a href="{city_url}" target="_blank" rel="noopener">{e(U['city_site'].replace('{name}', P['name']))}{EXT}</a></li>
       <li><a href="{transit_url}" target="_blank" rel="noopener">{e(U['transit_site'].replace('{agency}', agency))}{EXT}</a></li>
     </ul></section>
-    <p class="small muted reviewed">{e(L['ui']['reviewed'])}</p>
+    {fact_box(L, slug)}
     {share_bar(L, slug, P['title'])}
     <div class="next-row">
       <a class="next" href="{href(code, code, n)}"><span class="small muted">{e(L['ui']['next'])}</span><span class="next-title">{icon("pin")}{e(C['cities'][n]['name'])}{ARROW}</span></a>
@@ -535,13 +592,13 @@ def render_article(L, slug, langs):
     <h1>{e(P['h1'])}</h1>
     {('<p class="h1-sub">' + e(P['sub']) + '</p>') if P.get('sub') else ''}
     <p class="lead">{e(P['lead'])}</p>
-    <p class="small muted">{e(A['ui']['updated'])}</p>
+    <p class="small muted">{e(L['ui']['updated_on'].replace('{date}', fmt_date(page_date(slug, code), code)))}</p>
   </div></section>
   <article class="wrap narrow article">
     <nav class="toc" aria-label="{e(A['ui']['in_this'])}"><p class="toc-h">{e(A['ui']['in_this'])}</p><ol>{toc}</ol></nav>
     {"".join(secs)}
     {official_links(L, P)}
-    <p class="small muted reviewed">{e(L['ui']['reviewed'])}</p>
+    {fact_box(L, slug)}
     {tool_cta(L) if rel in ("work", "money") else ""}
     {share_bar(L, slug, P['title'])}
     <a class="next" href="{href(code, code, rel)}"><span class="small muted">{e(A['ui']['related'])}</span><span class="next-title">{icon(rel_icon)}{e(rel_name)}{ARROW}</span></a>
@@ -620,7 +677,7 @@ def render_calc(L, langs):
     {secs}
     {ad_slot('calc-mid')}
     {official_links(L, T)}
-    <p class="small muted reviewed">{e(L['ui']['reviewed'])}</p>
+    {fact_box(L, CALC)}
     {share_bar(L, CALC, T['title'])}
   </article>
 </main>
@@ -728,10 +785,10 @@ def build():
     (OUT / "index.html").write_text(render_root(langs), encoding="utf-8")
     if not PREVIEW:
         (OUT / "404.html").write_text(render_404(langs), encoding="utf-8")
-        urls = [f"{SITE_URL}/"] + [canonical(c, s) for c in LANG_ORDER for s in PAGES]
+        urls = [(f"{SITE_URL}/", max(page_date(p) for p in PAGES))] + [(canonical(c, s), page_date(s, c)) for c in LANG_ORDER for s in PAGES]
         sm = ['<?xml version="1.0" encoding="UTF-8"?>',
               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-        sm += [f"  <url><loc>{u}</loc><lastmod>{REVIEWED}</lastmod></url>" for u in urls]
+        sm += [f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls]
         sm.append("</urlset>")
         (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
         (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")

@@ -341,3 +341,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 }
 
 .h1-sub { font-size: clamp(1.05rem, 1rem + 0.3vw, 1.2rem); font-weight: 600; color: var(--muted); margin-top: -4px; }
+.factbox { margin: 28px 0 18px; padding: 16px 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--spruce-soft); }
+.factbox .fb-h { margin: 0 0 6px; font-weight: 700; color: var(--spruce); }
+.factbox ul { margin: 0 0 8px; padding-inline-start: 18px; }
+.factbox p { margin: 0; }
