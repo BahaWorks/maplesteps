@@ -595,6 +595,7 @@ def render_article(L, slug, langs):
     <p class="small muted">{e(L['ui']['updated_on'].replace('{date}', fmt_date(page_date(slug, code), code)))}</p>
   </div></section>
   <article class="wrap narrow article">
+    {('<aside class="inshort"><p class="is-h">' + e(A['ui']['in_short']) + '</p><p>' + e(P['short']) + '</p></aside>') if P.get('short') else ''}
     <nav class="toc" aria-label="{e(A['ui']['in_this'])}"><p class="toc-h">{e(A['ui']['in_this'])}</p><ol>{toc}</ol></nav>
     {"".join(secs)}
     {official_links(L, P)}
@@ -791,8 +792,31 @@ def build():
         sm += [f"  <url><loc>{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls]
         sm.append("</urlset>")
         (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
-        (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+        (OUT / "robots.txt").write_text(f"User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+        (OUT / "llms.txt").write_text(render_llms(), encoding="utf-8")
     print(f"Built {count} pages + root into {OUT}")
+
+def render_llms():
+    """Plain-Markdown site map for AI tools (https://llmstxt.org)."""
+    L = json.loads((ROOT / "content" / "en.json").read_text(encoding="utf-8"))
+    A = json.loads((ROOT / "content" / "articles" / "en.json").read_text(encoding="utf-8"))
+    T = json.loads((ROOT / "content" / "tools" / "en.json").read_text(encoding="utf-8"))
+    others = ", ".join(f"/{c}/" for c in LANG_ORDER if c != "en")
+    out = [f"# {BRAND}", "",
+           "> Free, plain-language guides for newcomers and immigrants to Canada, based on official government sources. "
+           "Available in English, French, Arabic, Chinese, Hindi and Persian.", "",
+           f"Every page below also exists in the other languages: replace /en/ with {others}. "
+           f"How we check information: {canonical('en', 'editorial')}", "",
+           "## Guides", ""]
+    out += [f"- [{L['pages'][g]['title'].split(' · ')[0]}]({canonical('en', g)}): {L['pages'][g]['desc']}" for g in GUIDES]
+    out += ["", "## Articles", "", f"- [All articles]({canonical('en', 'articles')})"]
+    for a in ARTICLES:
+        it = A["items"][a]
+        out.append(f"- [{it['h1']}]({canonical('en', 'articles/' + a)}): {it.get('short') or it['summary']}")
+    out += ["", "## Tools", "", f"- [{T['title'].split(' · ')[0] if 'title' in T else 'Pay calculator'}]({canonical('en', CALC)}): {T.get('desc', '')}".rstrip(": "),
+            "", "## Cities", "", f"- [Settling in Canadian cities]({canonical('en', 'cities')})"]
+    out += ["", "## About", "", f"- [About]({canonical('en', 'about')})", f"- [Privacy]({canonical('en', 'privacy')})", ""]
+    return "\n".join(out)
 
 if __name__ == "__main__":
     build()

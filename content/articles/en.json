@@ -6,7 +6,8 @@
   "related": "Related guide",
   "all": "All articles",
   "in_this": "In this article",
-  "more": "More articles"
+  "more": "More articles",
+  "in_short": "In short"
  },
  "home": {
   "h": "Latest articles",
@@ -91,7 +92,8 @@
      "Alberta: Health Care Insurance Plan",
      "ahcip"
     ]
-   ]
+   ],
+   "short": "Apply for your provincial health card in your first days in Canada: permanent residents and many work and study permit holders qualify. Some provinces, including British Columbia, Quebec and Alberta, can make you wait up to about three months, so buy private insurance for that gap."
   },
   "bank-account": {
    "related": "money",
@@ -158,7 +160,8 @@
      "How money works in Canada (IRCC)",
      "money"
     ]
-   ]
+   ],
+   "short": "You have the right to open a bank account in Canada with two pieces of ID, even without a job or money to deposit. Deposits at member banks are insured by CDIC up to $100,000 per category, per bank."
   },
   "drivers-licence": {
    "related": "first-steps",
@@ -225,7 +228,8 @@
      "Alberta: driver's licences",
      "abdl"
     ]
-   ]
+   ],
+   "short": "Exchange or replace your foreign driver's licence soon after you arrive: Ontario gives new residents 60 days, and other provinces often about 90. Licences from countries with an exchange agreement can be swapped directly; others mean taking road tests."
   },
   "first-winter": {
    "related": "cities",
@@ -289,7 +293,8 @@
      "Land and climate (IRCC)",
      "climate"
     ]
-   ]
+   ],
+   "short": "Dress in three layers: a thermal base, a fleece or wool middle and a windproof, waterproof coat that covers your hips. Watch the wind chill in the forecast; frostbite risk rises quickly below -27."
   },
   "switch-banks": {
    "related": "money",
@@ -373,7 +378,8 @@
      "Deposit insurance (CDIC)",
      "cdic"
     ]
-   ]
+   ],
+   "short": "When your free newcomer banking year ends, first ask your bank for a cheaper plan: since December 1, 2025, most large banks must offer a low-cost chequing account for $4 a month or less. If that doesn't suit you, compare banks with the FCAC's free Account Comparison Tool before you switch."
   },
   "credit-history": {
    "related": "money",
@@ -468,7 +474,8 @@
      "How money works in Canada (IRCC)",
      "money"
     ]
-   ]
+   ],
+   "short": "Most newcomers start with no Canadian credit, so get a credit card (a secured one if you are refused), pay it on time every month and keep the balance under 30% of the limit. Done steadily, this builds a fair record within six months to a year."
   },
   "send-money": {
    "related": "money",
@@ -557,7 +564,8 @@
      "Using a money services business safely (FINTRAC)",
      "fintrac_tx"
     ]
-   ]
+   ],
+   "short": "Compare the total cost of a transfer, not just the fee: the exchange rate is often the biggest hidden cost. Use only a service registered with FINTRAC, which you can check in its public Money Services Business Registry."
   },
   "winter-clothing": {
    "related": "cities",
@@ -660,7 +668,8 @@
      "Find free newcomer services near you",
      "finder"
     ]
-   ]
+   ],
+   "short": "Spend most of your winter budget on a windproof coat that covers your hips and insulated, waterproof boots with a good grip, and buy them in Canada. Save on the rest with thrift stores, free coat drives and end-of-season sales."
   },
   "groceries-benefit": {
    "related": "money",
@@ -771,7 +780,8 @@
      "Free tax clinics",
      "taxhelp"
     ]
-   ]
+   ],
+   "short": "The Canada Groceries and Essentials Benefit (the former GST/HST credit) is tax-free money for people with low or modest incomes, and newcomers can apply before their first tax return. Use Form RC151, or RC66 for the Canada Child Benefit if you have children under 19."
   },
   "tfsa": {
    "related": "money",
@@ -898,7 +908,8 @@
      "Newcomers to Canada and the CRA",
      "cra_newcomers"
     ]
-   ]
+   ],
+   "short": "Your TFSA room starts in the year you became a resident of Canada, not from 2009: $7,000 for 2026, with unused room carried forward. Over-contributing costs 1% a month, so check your room in CRA My Account before you deposit."
   },
   "winter-car": {
    "related": "first-steps",
@@ -989,7 +1000,8 @@
      "211: local community services",
      "211"
     ]
-   ]
+   ],
+   "short": "Put four winter tires on when temperatures stay around 7°C or colder: they are required by law in Quebec from December 1 to March 15, and on most British Columbia highways from October 1. Add a fall checkup and an emergency kit, and if you get stuck, stay in your car."
   }
  }
 }
