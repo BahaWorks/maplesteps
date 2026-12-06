@@ -46,7 +46,7 @@ Rules (health waiting periods, benefits, licences) change, so review the guides 
 
 ## Link check
 A GitHub Action (`.github/workflows/link-check.yml`) rebuilds the site every Monday and checks all external links.
-If any are broken, it opens an issue in this repository listing them. To run it now: **Actions → Check links → Run workflow**.
+If any are broken, it opens an issue in this repository listing them. www.canada.ca, Job Bank and 211.ca block automated checks, so check those links by hand when you review a guide. To run it now: **Actions → Check links → Run workflow**.
 
 ## License
 Code (`build.py`, `assets/`) is MIT-licensed. The guide text and the MapleSteps brand are all rights reserved. See [LICENSE](LICENSE).
