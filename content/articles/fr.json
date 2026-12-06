@@ -6,7 +6,8 @@
   "related": "Guide lié",
   "all": "Tous les articles",
   "in_this": "Dans cet article",
-  "more": "Autres articles"
+  "more": "Autres articles",
+  "in_short": "En bref"
  },
  "home": {
   "h": "Derniers articles",
@@ -91,7 +92,8 @@
      "Alberta : régime d'assurance-maladie",
      "ahcip"
     ]
-   ]
+   ],
+   "short": "Demandez votre carte santé provinciale dès vos premiers jours au Canada : les résidents permanents et de nombreux titulaires de permis de travail ou d'études y ont droit. Certaines provinces, dont la Colombie-Britannique, le Québec et l'Alberta, peuvent imposer un délai d'environ trois mois; prenez une assurance privée pour cette période."
   },
   "bank-account": {
    "related": "money",
@@ -190,7 +192,8 @@
      "money"
     ]
    ],
-   "sub": "Pourquoi l'ouvrir tôt, les étapes et le bon compte pour vous"
+   "sub": "Pourquoi l'ouvrir tôt, les étapes et le bon compte pour vous",
+   "short": "Vous avez le droit d'ouvrir un compte bancaire au Canada avec deux pièces d'identité, même sans emploi ni argent à déposer. Les dépôts dans les banques membres sont assurés par la SADC jusqu'à 100 000 $ par catégorie, par banque."
   },
   "drivers-licence": {
    "related": "first-steps",
@@ -257,7 +260,8 @@
      "Alberta : permis de conduire",
      "abdl"
     ]
-   ]
+   ],
+   "short": "Échangez ou remplacez votre permis de conduire étranger peu après votre arrivée : l'Ontario donne 60 jours aux nouveaux résidents, et d'autres provinces souvent environ 90. Les permis des pays ayant une entente d'échange s'échangent directement; les autres exigent des examens."
   },
   "first-winter": {
    "related": "cities",
@@ -321,7 +325,8 @@
      "Territoire et climat (IRCC)",
      "climate"
     ]
-   ]
+   ],
+   "short": "Habillez-vous en trois couches : une couche thermique, une couche de laine polaire ou de laine, et un manteau coupe-vent et imperméable qui couvre les hanches. Surveillez le refroidissement éolien dans les prévisions : le risque d'engelures augmente vite sous -27."
   },
   "switch-banks": {
    "related": "money",
@@ -405,7 +410,8 @@
      "Assurance-dépôts (SADC)",
      "cdic"
     ]
-   ]
+   ],
+   "short": "Quand votre année bancaire gratuite pour nouveaux arrivants se termine, demandez d'abord un forfait moins cher à votre banque : depuis le 1er décembre 2025, la plupart des grandes banques doivent offrir un compte à frais modiques de 4 $ par mois ou moins. Sinon, comparez avec l'outil gratuit de l'ACFC avant de changer."
   },
   "credit-history": {
    "related": "money",
@@ -500,7 +506,8 @@
      "L'argent au Canada (IRCC)",
      "money"
     ]
-   ]
+   ],
+   "short": "La plupart des nouveaux arrivants n'ont aucun historique de crédit canadien : obtenez une carte de crédit (garantie si on vous refuse), payez-la à temps chaque mois et gardez le solde sous 30 % de la limite. Avec de la régularité, vous aurez un bon dossier en six mois à un an."
   },
   "send-money": {
    "related": "money",
@@ -589,7 +596,8 @@
      "Faire affaire avec une entreprise de services monétaires (CANAFE)",
      "fintrac_tx"
     ]
-   ]
+   ],
+   "short": "Comparez le coût total d'un transfert, pas seulement les frais : le taux de change est souvent le plus grand coût caché. Utilisez seulement un service inscrit auprès du CANAFE, ce que vous pouvez vérifier dans son registre public des entreprises de services monétaires."
   },
   "winter-clothing": {
    "related": "cities",
@@ -692,7 +700,8 @@
      "Trouver des services gratuits pour nouveaux arrivants",
      "finder"
     ]
-   ]
+   ],
+   "short": "Consacrez l'essentiel de votre budget d'hiver à un manteau coupe-vent qui couvre les hanches et à des bottes isolées, imperméables et antidérapantes, achetés au Canada. Économisez sur le reste grâce aux friperies, aux collectes de manteaux gratuites et aux soldes de fin de saison."
   },
   "groceries-benefit": {
    "related": "money",
@@ -803,7 +812,8 @@
      "Comptoirs d'impôts gratuits",
      "taxhelp"
     ]
-   ]
+   ],
+   "short": "L'Allocation canadienne pour l'épicerie et les besoins essentiels (l'ancien crédit de TPS/TVH) est un montant non imposable pour les personnes à revenu faible ou modeste, et les nouveaux arrivants peuvent la demander avant leur première déclaration de revenus. Utilisez le formulaire RC151, ou le RC66 pour l'Allocation canadienne pour enfants si vous avez des enfants de moins de 19 ans."
   },
   "tfsa": {
    "related": "money",
@@ -930,7 +940,8 @@
      "Les nouveaux arrivants au Canada et l'ARC",
      "cra_newcomers"
     ]
-   ]
+   ],
+   "short": "Vos droits de cotisation au CELI commencent l'année où vous êtes devenu résident du Canada, pas en 2009 : 7 000 $ pour 2026, et les droits inutilisés sont reportés. Une cotisation excédentaire coûte 1 % par mois; vérifiez vos droits dans Mon dossier de l'ARC avant de déposer."
   },
   "winter-car": {
    "related": "first-steps",
@@ -1021,7 +1032,8 @@
      "211 : services communautaires locaux",
      "211"
     ]
-   ]
+   ],
+   "short": "Posez quatre pneus d'hiver quand la température reste autour de 7 °C ou moins : ils sont obligatoires au Québec du 1er décembre au 15 mars, et sur la plupart des routes de la Colombie-Britannique à partir du 1er octobre. Faites une vérification d'automne, gardez une trousse d'urgence et, si vous êtes coincé, restez dans votre voiture."
   }
  }
 }

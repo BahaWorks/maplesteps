@@ -345,3 +345,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .factbox .fb-h { margin: 0 0 6px; font-weight: 700; color: var(--spruce); }
 .factbox ul { margin: 0 0 8px; padding-inline-start: 18px; }
 .factbox p { margin: 0; }
+.inshort { margin: 0 0 24px; padding: 14px 18px; border-inline-start: 4px solid var(--spruce); border-radius: var(--radius); background: var(--spruce-soft); }
+.inshort .is-h { margin: 0 0 4px; font-weight: 700; color: var(--spruce); }
+.inshort p { margin: 0; }
