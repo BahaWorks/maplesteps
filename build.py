@@ -149,7 +149,7 @@ LINKS = {
     "tfsa_before": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot/cotiser/avant.html"},
     "cra_myaccount": {"en": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/account-individuals.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/services-electroniques/services-numeriques-particuliers/dossier-particuliers.html"},
     "fhsa": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html"},
-    "csa_check": {"en": "https://www.aretheyregistered.ca/", "fr": "https://www.sontilsinscrits.ca/"},
+    "csa_check": {"en": "https://info.securities-administrators.ca/nrsmobile/nrssearch.aspx", "fr": "https://info.autorites-valeurs-mobilieres.ca/nrsmobile/nrssearch.aspx"},
 }
 
 FONTS = {
