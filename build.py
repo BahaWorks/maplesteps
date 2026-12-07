@@ -18,8 +18,8 @@ REVIEWED = "2026-11-09"
 LANG_ORDER = ["en", "fr", "ar", "zh", "hi", "fa"]
 GUIDES = ["first-steps", "housing", "work", "health", "money"]
 CITIES = ["toronto", "montreal", "vancouver", "calgary", "ottawa", "edmonton", "winnipeg", "halifax"]
-ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa", "winter-car"]
-ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money", "winter-car": "transit"}
+ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa", "winter-car", "never-pay-for", "public-transit", "bank-account-permit", "quebec-parental-leave"]
+ARTICLE_ICONS = {"credit-history": "money", "send-money": "money", "switch-banks": "money", "health-card": "health", "bank-account": "money", "drivers-licence": "first-steps", "first-winter": "info", "winter-clothing": "info", "groceries-benefit": "money", "tfsa": "money", "winter-car": "transit", "never-pay-for": "money", "public-transit": "transit", "bank-account-permit": "money", "quebec-parental-leave": "work"}
 CALC = "pay-calculator"
 PAGES = ["index"] + GUIDES + ["about", "privacy", "editorial", "cities"] + CITIES + ["articles"] + [f"articles/{a}" for a in ARTICLES] + [CALC]
 CONTACT_EMAIL = "hello@maplesteps.ca"
@@ -36,7 +36,8 @@ PAGE_META = {
     "articles/bank-account": ({"*": "2026-11-09", "fr": "2026-11-22"}, "ca"), "articles/drivers-licence": ("2026-11-09", "prov"),
     "articles/first-winter": ("2026-11-09", "ca"), "articles/winter-clothing": ("2026-11-17", "ca"),
     "articles/groceries-benefit": ("2026-11-22", "ca"), "articles/tfsa": ("2026-11-29", "ca"),
-    "articles/winter-car": ("2026-12-02", "prov"),
+    "articles/winter-car": ("2026-12-02", "prov"), "articles/never-pay-for": ("2026-12-06", "ca"),
+    "articles/public-transit": ("2026-12-07", "prov"), "articles/bank-account-permit": ("2026-12-07", "ca"), "articles/quebec-parental-leave": ("2026-12-07", "prov"),
 }
 MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], 'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], 'ar': ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], 'hi': ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'], 'fa': ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر']}
 
@@ -150,6 +151,25 @@ LINKS = {
     "cra_myaccount": {"en": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/account-individuals.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/services-electroniques/services-numeriques-particuliers/dossier-particuliers.html"},
     "fhsa": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/sujets/compte-epargne-libre-impot-achat-premiere-propriete.html"},
     "csa_check": {"en": "https://info.securities-administrators.ca/nrsmobile/nrssearch.aspx", "fr": "https://info.autorites-valeurs-mobilieres.ca/nrsmobile/nrssearch.aspx"},
+    "fraud_newcomers": {"en": "https://www.canada.ca/en/immigration-refugees-citizenship/services/protect-fraud/newcomers.html", "fr": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/proteger-fraude/nouveaux-arrivants.html"},
+    "rep_penalties": {"en": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/new-penalties-for-fraudulent-and-unauthorized-immigration-and-citizenship-representatives.html", "fr": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/2026/10/nouvelles-sanctions-visant-les-representants-frauduleux-et-non-autorises-en-immigration-et-en-citoyennete.html"},
+    "newcomer_services": {"en": "https://www.canada.ca/en/immigration-refugees-citizenship/campaigns/newcomer-services.html", "fr": "https://www.canada.ca/fr/immigration-refugies-citoyennete/campagnes/services-nouveaux-arrivants.html"},
+    "sin_apply": {"en": "https://www.canada.ca/en/employment-social-development/services/sin/apply.html", "fr": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale/demande.html"},
+    "tax_clinics": {"en": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/community-volunteer-income-tax-program/need-a-hand-complete-your-tax-return.html", "fr": "https://www.canada.ca/fr/agence-revenu/services/impot/particuliers/programme-communautaire-benevoles-matiere-impot/besoin-coup-main-remplir-votre-declaration-revenus.html"},
+    "cra_scam": {"en": "https://www.canada.ca/en/revenue-agency/corporate/scams-fraud/recognize-scam.html", "fr": "https://www.canada.ca/fr/agence-revenu/organisation/arnaques-fraudes/reconnaitre-arnaque.html"},
+    "cafc": {"en": "https://antifraudcentre-centreantifraude.ca/report-signalez-eng.htm", "fr": "https://antifraudcentre-centreantifraude.ca/report-signalez-fra.htm"},
+    "tfw_fees": {"en": "https://www.canada.ca/en/employment-social-development/news/2022/09/new-amendments-to-the-immigration-and-refugee-protection-regulations-temporary-foreign-workers.html"},
+    "ttc_fares": {"en": "https://www.ttc.ca/Fares-and-passes"},
+    "fairpass": {"en": "https://www.toronto.ca/community-people/employment-social-support/support-for-people-in-financial-need/assistance-through-ontario-works/fair-pass-transit-discount-program/"},
+    "stm_fares": {"en": "https://stm.info/en/fares"},
+    "translink_compass": {"en": "https://www.translink.ca/transit-fares/compass-card"},
+    "calgary_lowincome": {"en": "https://www.calgarytransit.com/fares---passes/passes/low-income-monthly-pass.html"},
+    "ets_arc": {"en": "https://www.edmonton.ca/ets/arc"},
+    "octranspo_fares": {"en": "https://www.octranspo.com/en/fares/"},
+    "ircc_funds": {"en": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html"},
+    "qpip": {"en": "https://www.quebec.ca/en/family-and-support-for-individuals/pregnancy-parenthood/financial-support-pregnant-women-families/quebec-parental-insurance-plan/pregnancy-childbirth", "fr": "https://www.quebec.ca/famille-et-soutien-aux-personnes/grossesse-parentalite/aide-financiere-prestations/regime-quebecois-assurance-parentale/grossesse-naissance/choix-regime"},
+    "qpip_elig": {"en": "https://www.quebec.ca/en/family-and-support-for-individuals/pregnancy-parenthood/financial-support-pregnant-women-families/quebec-parental-insurance-plan/pregnancy-childbirth/eligibility-conditions"},
+    "ei_parental": {"en": "https://www.canada.ca/en/services/benefits/ei/ei-maternity-parental.html"},
 }
 
 FONTS = {
