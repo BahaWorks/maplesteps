@@ -1,11 +1,11 @@
 {
  "nav": "Pay calculator",
  "title": "Take-home pay calculator for Canada (2026)",
- "desc": "Estimate your 2026 take-home pay after income tax, CPP or QPP and EI in Ontario, Quebec, BC, Alberta, Manitoba and Nova Scotia. Free, in six languages.",
+ "desc": "Estimate your 2026 take-home pay after income tax, CPP or QPP and EI in any province or territory. Enter a salary or hourly wage. Free, in six languages.",
  "eyebrow": "Free tool",
  "h1": "Take-home pay calculator",
  "lead": "Enter your salary or hourly wage to see roughly how much reaches your bank account after tax and payroll deductions in 2026.",
- "f_prov": "Province where you work",
+ "f_prov": "Province or territory where you work",
  "f_pay": "Your pay before deductions ($)",
  "f_per": "Paid",
  "per": {
@@ -22,7 +22,14 @@
   "BC": "British Columbia",
   "AB": "Alberta",
   "MB": "Manitoba",
-  "NS": "Nova Scotia"
+  "SK": "Saskatchewan",
+  "NS": "Nova Scotia",
+  "NB": "New Brunswick",
+  "NL": "Newfoundland and Labrador",
+  "PE": "Prince Edward Island",
+  "YT": "Yukon",
+  "NT": "Northwest Territories",
+  "NU": "Nunavut"
  },
  "r_h": "Your estimated take-home pay",
  "r_per": {
@@ -62,7 +69,7 @@
     "Other tax credits, such as tuition, medical expenses or child care",
     "RRSP or FHSA contributions, union dues and workplace benefits, which change your pay",
     "Benefits you may receive, such as the Canada Child Benefit or the Canada Groceries and Essentials Benefit (formerly the GST/HST credit)",
-    "Provinces and territories not listed here; use the CRA's official calculator for those"
+    "Provincial low-income tax reductions and refundable credits, such as the GST/HST credit (CGEB), which can lower your tax or be paid to you separately"
    ]
   },
   {
@@ -92,5 +99,6 @@
  "home_h": "Free tools",
  "home_lead": "Quick answers to the money questions newcomers ask most.",
  "card": "Enter your salary or hourly wage and see what you keep after tax in your province.",
- "cta": "Open the calculator"
+ "cta": "Open the calculator",
+ "f_pay_ph": "e.g. 60000"
 }
