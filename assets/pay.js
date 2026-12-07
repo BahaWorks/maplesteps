@@ -124,6 +124,11 @@
     var amount = num(f.pay.value), hours = num(f.hours.value) || 40;
     var gross = per === 'hour' ? amount * hours * 52 : amount * (FACT[per] || 1);
     var prov = f.prov.value;
+    var head = root.querySelector('.c-h');
+    if (head) {
+      if (!head.getAttribute('data-base')) head.setAttribute('data-base', head.textContent);
+      head.textContent = head.getAttribute('data-base') + ' · ' + f.prov.options[f.prov.selectedIndex].text;
+    }
     root.querySelectorAll('tr[data-row]').forEach(function (tr) {
       var k = tr.getAttribute('data-row');
       tr.hidden = (prov === 'QC' && k === 'cpp') || (prov !== 'QC' && (k === 'qpp' || k === 'qpip'));
