@@ -28,7 +28,7 @@ CONTACT_EMAIL = "hello@maplesteps.ca"
 # A dict value means per-language dates, with "*" as the default.
 PAGE_META = {
     "first-steps": ("2026-11-22", "ca"), "housing": ("2026-11-16", "prov"), "work": ("2026-11-16", "prov"),
-    "health": ("2026-11-16", "prov"), "money": ("2026-11-22", "ca"), "pay-calculator": ("2026-11-22", "prov"),
+    "health": ("2026-11-16", "prov"), "money": ("2026-11-22", "ca"), "pay-calculator": ("2026-12-07", "prov"),
     "about": ("2026-12-05", None), "privacy": ("2026-11-09", None), "editorial": ("2026-12-05", None),
     "cities": ("2026-11-15", None),
     "articles/credit-history": ("2026-11-15", "ca"), "articles/send-money": ("2026-11-15", "ca"),

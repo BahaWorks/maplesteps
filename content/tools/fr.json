@@ -1,11 +1,11 @@
 {
  "nav": "Calculateur de salaire",
  "title": "Calculateur de salaire annuel net au Canada (2026)",
- "desc": "Calculez votre salaire annuel net en 2026 : convertissez un taux horaire en salaire annuel et voyez ce qui reste après l'impôt, le RRQ ou le RPC et l'AE au Québec, en Ontario et dans quatre autres provinces. Gratuit.",
+ "desc": "Calculez votre salaire net en 2026 après l'impôt, le RRQ ou le RPC et l'AE, dans toutes les provinces et tous les territoires. Entrez un salaire annuel ou un taux horaire. Gratuit, en six langues.",
  "eyebrow": "Outil gratuit",
  "h1": "Calculateur de salaire net",
  "lead": "Entrez votre salaire annuel ou votre taux horaire. Le calculateur convertit le taux horaire en salaire annuel et montre à peu près combien vous recevrez dans votre compte bancaire après l'impôt et les retenues sur la paie en 2026.",
- "f_prov": "Province où vous travaillez",
+ "f_prov": "Province ou territoire où vous travaillez",
  "f_pay": "Votre salaire avant retenues ($)",
  "f_per": "Versé",
  "per": {
@@ -22,7 +22,14 @@
   "BC": "Colombie-Britannique",
   "AB": "Alberta",
   "MB": "Manitoba",
-  "NS": "Nouvelle-Écosse"
+  "SK": "Saskatchewan",
+  "NS": "Nouvelle-Écosse",
+  "NB": "Nouveau-Brunswick",
+  "NL": "Terre-Neuve-et-Labrador",
+  "PE": "Île-du-Prince-Édouard",
+  "YT": "Yukon",
+  "NT": "Territoires du Nord-Ouest",
+  "NU": "Nunavut"
  },
  "r_h": "Votre salaire net estimé",
  "r_per": {

@@ -1,6 +1,7 @@
 // MapleSteps take-home pay calculator — 2026 estimate.
 // Sources: CRA T4127 (Jan 2026), CRA 2026 tax rates, Revenu Québec 2026 changes,
-// BC Budget 2026 (lowest rate 5.6%, BC tax reduction $690), Manitoba Budget 2026 (indexation paused).
+// BC Budget 2026 (lowest rate 5.6%, BC tax reduction $690). Brackets for all 13 provinces and territories
+// checked against the CRA 2026 provincial/territorial rates page (Dec 2026). Low-income reductions are not modelled.
 (function () {
   var INF = Infinity;
   var R = {
@@ -16,8 +17,15 @@
       BC: { br: [[50363, .056], [100728, .077], [115648, .105], [140430, .1229], [190405, .147], [265545, .168], [INF, .205]], bpa: 13216,
             red: 690, redLo: 25570, redRate: .0356 },
       AB: { br: [[61200, .08], [154259, .10], [185111, .12], [246813, .13], [370220, .14], [INF, .15]], bpa: 22769, supp: 4896 },
-      MB: { br: [[47000, .108], [100000, .1275], [INF, .174]], bpa: 15780, bpaLo: 200000, bpaHi: 400000 },
-      NS: { br: [[30995, .0879], [61991, .1495], [97417, .1667], [157124, .175], [INF, .21]], bpa: 11932 }
+      MB: { br: [[47564, .108], [101200, .1275], [INF, .174]], bpa: 15780, bpaLo: 200000, bpaHi: 400000 },
+      NS: { br: [[30995, .0879], [61991, .1495], [97417, .1667], [157124, .175], [INF, .21]], bpa: 11932 },
+      SK: { br: [[54532, .105], [155805, .125], [INF, .145]], bpa: 20381 },
+      NB: { br: [[52333, .094], [104666, .14], [193861, .16], [INF, .195]], bpa: 13664 },
+      NL: { br: [[44678, .087], [89354, .145], [159528, .158], [223340, .178], [285319, .198], [570638, .208], [1141275, .213], [INF, .218]], bpa: 11188 },
+      PE: { br: [[33928, .095], [65820, .1347], [106890, .166], [142520, .1762], [200000, .19], [INF, .20]], bpa: 15000 },
+      YT: { br: [[58523, .064], [117045, .09], [181440, .109], [500000, .128], [INF, .15]], bpa: 16452, bpaFed: true },
+      NT: { br: [[53003, .059], [106009, .086], [172346, .122], [INF, .1405]], bpa: 18198, payroll: .02 },
+      NU: { br: [[55801, .04], [111602, .07], [181439, .09], [INF, .115]], bpa: 19659 }
     }
   };
 
@@ -57,7 +65,7 @@
       var qTaxable = Math.max(0, taxable - Math.min(P.workerMax, gross * P.workerRate));
       pt = Math.max(0, bracket(qTaxable, P.br) - low * P.bpa);
     } else {
-      var pbpa = P.bpa;
+      var pbpa = P.bpaFed ? bpa : P.bpa;
       if (P.bpaLo && taxable > P.bpaLo) pbpa = Math.max(0, P.bpa * (1 - (taxable - P.bpaLo) / (P.bpaHi - P.bpaLo)));
       var credits = low * (pbpa + pBase + ei);
       if (P.supp && credits > P.supp) credits += (credits - P.supp) * 0.25;
@@ -70,6 +78,7 @@
         pt = Math.max(0, pt - Math.max(0, 2 * 300 - pt));
         pt += onHealth(taxable);
       }
+      if (P.payroll) pt += gross * P.payroll;
       if (prov === 'BC') {
         var red = taxable <= P.redLo ? P.red : Math.max(0, P.red - (taxable - P.redLo) * P.redRate);
         pt = Math.max(0, pt - red);
