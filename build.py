@@ -661,7 +661,7 @@ def render_calc(L, langs):
       <form class="c-form" onsubmit="return false">
         <label class="c-field"><span>{e(T['f_prov'])}</span><select name="prov">{provs}</select></label>
         <div class="c-pair">
-          <label class="c-field"><span>{e(T['f_pay'])}</span><input name="pay" type="text" inputmode="decimal" autocomplete="off" dir="ltr" placeholder="60000"></label>
+          <label class="c-field"><span>{e(T['f_pay'])}</span><input name="pay" type="text" inputmode="decimal" autocomplete="off" dir="ltr" placeholder="{e(T.get('f_pay_ph', '60000'))}"></label>
           <label class="c-field"><span>{e(T['f_per'])}</span><select name="per">{pers}</select></label>
         </div>
         <label class="c-field c-hours" hidden><span>{e(T['f_hours'])}</span><input name="hours" type="text" inputmode="decimal" value="40" dir="ltr"></label>

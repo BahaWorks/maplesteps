@@ -69,7 +69,7 @@
     "Other tax credits, such as tuition, medical expenses or child care",
     "RRSP or FHSA contributions, union dues and workplace benefits, which change your pay",
     "Benefits you may receive, such as the Canada Child Benefit or the Canada Groceries and Essentials Benefit (formerly the GST/HST credit)",
-    "Provinces and territories not listed here; use the CRA's official calculator for those"
+    "Provincial low-income tax reductions and refundable credits, such as the GST/HST credit (CGEB), which can lower your tax or be paid to you separately"
    ]
   },
   {
@@ -99,5 +99,6 @@
  "home_h": "Free tools",
  "home_lead": "Quick answers to the money questions newcomers ask most.",
  "card": "Enter your salary or hourly wage and see what you keep after tax in your province.",
- "cta": "Open the calculator"
+ "cta": "Open the calculator",
+ "f_pay_ph": "e.g. 60000"
 }

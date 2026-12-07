@@ -69,7 +69,7 @@
     "Les autres crédits d'impôt, comme les frais de scolarité, les frais médicaux ou les frais de garde d'enfants",
     "Les cotisations à un REER ou à un CELIAPP, les cotisations syndicales et les avantages sociaux, qui modifient votre paie",
     "Les prestations que vous pourriez recevoir, comme l'Allocation canadienne pour enfants ou l'Allocation canadienne pour l'épicerie et les besoins essentiels (anciennement le crédit pour la TPS/TVH)",
-    "Les provinces et territoires qui ne figurent pas ici; pour ceux-ci, utilisez le calculateur officiel de l'ARC"
+    "Les réductions d'impôt provinciales pour faible revenu et les crédits remboursables, comme l'Allocation pour l'épicerie et les besoins essentiels (ancien crédit de TPS/TVH), qui peuvent réduire votre impôt ou vous être versés à part"
    ]
   },
   {
@@ -99,5 +99,6 @@
  "home_h": "Outils gratuits",
  "home_lead": "Des réponses rapides aux questions d'argent que les nouveaux arrivants posent le plus souvent.",
  "card": "Entrez votre salaire ou votre taux horaire et voyez ce qui vous reste après l'impôt dans votre province.",
- "cta": "Ouvrir le calculateur"
+ "cta": "Ouvrir le calculateur",
+ "f_pay_ph": "ex. 60000"
 }
