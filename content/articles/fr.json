@@ -97,10 +97,10 @@
   },
   "bank-account": {
    "related": "money",
-   "title": "Ouvrir un compte bancaire au Canada : compte chèques, documents et frais (nouveaux arrivants) | MapleSteps",
-   "desc": "Comment ouvrir un compte bancaire au Canada quand on est nouvel arrivant : pourquoi l'ouvrir tôt, les étapes, les pièces d'identité, compte chèques (compte courant) ou épargne, banques ou caisses Desjardins, frais et protection de vos dépôts.",
-   "h1": "Ouvrir un compte bancaire au Canada",
-   "summary": "Vos droits, les pièces d'identité requises, les offres pour nouveaux arrivants et la protection de votre argent.",
+   "title": "Ouvrir un compte bancaire au Canada : en ligne, sans frais, documents requis | MapleSteps",
+   "desc": "Comment ouvrir un compte bancaire (compte courant ou compte chèques) au Canada : en ligne ou en succursale, sans frais la première année, pièces d'identité requises, et ouvrir un compte depuis la France avant d'arriver.",
+   "h1": "Ouvrir un compte bancaire au Canada : en ligne, sans frais et étape par étape",
+   "summary": "Ouvrir un compte en ligne ou en succursale, les comptes sans frais, les pièces d'identité requises et la protection de votre argent.",
    "lead": "Un compte bancaire canadien est l'une des premières choses dont vous aurez besoin. Les employeurs versent les salaires par dépôt direct, les propriétaires demandent souvent le loyer par virement Interac et le gouvernement verse les prestations dans votre compte.",
    "sections": [
     {
@@ -138,6 +138,24 @@
      "p": "Ce qu'on appelle un « compte courant » en France ou au Maghreb s'appelle un compte chèques (ou compte de dépôt) au Canada : c'est le compte des dépenses quotidiennes, relié à votre carte de débit. Le compte d'épargne sert à mettre de l'argent de côté et rapporte un peu d'intérêt, mais il limite souvent les retraits. La plupart des nouveaux arrivants ouvrent les deux le même jour, souvent sans frais la première année."
     },
     {
+     "h": "Ouvrir un compte bancaire en ligne",
+     "items": [
+      "La plupart des grandes banques et des caisses permettent de commencer l'ouverture d'un compte en ligne, souvent en quelques minutes.",
+      "Pour terminer, la banque doit vérifier votre identité : selon la banque, en succursale, par l'application ou par vidéo.",
+      "Les banques en ligne, sans succursales, sont pratiques et souvent sans frais, mais certaines demandent une adresse au Canada, un NAS ou un historique au Canada. Une grande banque est souvent plus simple pour un premier compte.",
+      "Méfiez-vous des sites qui imitent une banque. Tapez vous-même l'adresse du site officiel de la banque."
+     ]
+    },
+    {
+     "h": "Ouvrir un compte bancaire sans frais",
+     "items": [
+      "Nouveaux arrivants : depuis le 1er décembre 2025, la plupart des grandes banques doivent vous offrir un compte sans frais pendant votre première année au Canada. Demandez-le explicitement.",
+      "Étudiants, jeunes, aînés qui reçoivent le Supplément de revenu garanti et bénéficiaires d'un REEI : ces mêmes banques doivent aussi offrir un compte sans frais.",
+      "Pour tous : un compte à faible coût d'au plus 4 $ par mois, avec au moins 18 opérations de débit et sans solde minimum.",
+      "Les banques en ligne offrent souvent des comptes sans frais mensuels. Vérifiez les frais par opération, de virement Interac et de guichet automatique."
+     ]
+    },
+    {
      "h": "Choisir un compte",
      "items": [
       "La plupart des grandes banques et beaucoup de caisses offrent des forfaits pour nouveaux arrivants, souvent sans frais mensuels la première année et avec une première carte de crédit.",
@@ -167,10 +185,12 @@
     {
      "h": "Questions fréquentes",
      "items": [
-      "Puis-je ouvrir un compte bancaire canadien avant d'arriver ? Certaines grandes banques permettent de commencer la demande depuis l'étranger, mais vous devrez généralement confirmer votre identité en succursale après votre arrivée.",
+      "Puis-je ouvrir un compte bancaire canadien depuis la France ou avant d'arriver ? Certaines grandes banques permettent de commencer la demande depuis l'étranger, mais vous devrez généralement confirmer votre identité en succursale ou par vidéo après votre arrivée.",
       "Faut-il un NAS pour ouvrir un compte ? Non pour un compte sans intérêts. La banque le demandera pour les comptes qui rapportent des intérêts, car ces intérêts sont déclarés à l'ARC.",
       "Puis-je ouvrir un compte avec un permis d'études ou de travail ? Oui. Votre permis et votre passeport sont généralement acceptés comme pièces d'identité.",
-      "Combien coûte un compte bancaire au Canada ? Souvent rien la première année avec une offre pour nouveaux arrivants. Ensuite, comptez de 0 $ (banques en ligne) à environ 4 $ par mois pour un compte à faible coût, et davantage pour les forfaits illimités."
+      "Combien coûte un compte bancaire au Canada ? Souvent rien la première année avec une offre pour nouveaux arrivants. Ensuite, comptez de 0 $ (banques en ligne) à environ 4 $ par mois pour un compte à faible coût, et davantage pour les forfaits illimités.",
+      "Puis-je ouvrir un compte bancaire en ligne quand je suis nouvel arrivant ? Oui, vous pouvez souvent commencer en ligne. Il faudra ensuite prouver votre identité, et certaines banques en ligne exigent un NAS ou une adresse au Canada.",
+      "Quelle est la différence entre un compte courant et un compte chèques ? C'est la même chose : au Canada, on dit « compte chèques » ou « compte de dépôt » pour le compte du quotidien."
      ]
     }
    ],
@@ -178,6 +198,10 @@
     [
      "Comparer les frais des comptes bancaires (Outil de comparaison de comptes de l'ACFC)",
      "fcac_act"
+    ],
+    [
+     "Comptes à faibles frais et sans frais (ACFC)",
+     "lowcost"
     ],
     [
      "Ouvrir un compte bancaire (ACFC)",
@@ -192,8 +216,8 @@
      "money"
     ]
    ],
-   "sub": "Pourquoi l'ouvrir tôt, les étapes et le bon compte pour vous",
-   "short": "Vous avez le droit d'ouvrir un compte bancaire au Canada avec deux pièces d'identité, même sans emploi ni argent à déposer. Les dépôts dans les banques membres sont assurés par la SADC jusqu'à 100 000 $ par catégorie, par banque."
+   "sub": "Compte courant ou compte chèques, pièces d'identité, comptes sans frais et ouverture en ligne",
+   "short": "Vous avez le droit d'ouvrir un compte bancaire au Canada avec deux pièces d'identité, même sans emploi ni argent à déposer. Vous pouvez souvent commencer en ligne, et la plupart des grandes banques doivent offrir aux nouveaux arrivants un compte sans frais pendant leur première année."
   },
   "drivers-licence": {
    "related": "first-steps",
