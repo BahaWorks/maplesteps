@@ -15,7 +15,7 @@
   "saved": "Vos cases cochées sont enregistrées sur cet appareil seulement.",
   "next": "Guide suivant",
   "about_link": "À propos",
-  "tagline": "Des guides gratuits pour vos premiers mois au Canada, en six langues.",
+  "tagline": "Des guides gratuits pour vos premiers mois au Canada, en sept langues.",
   "home": "Accueil",
   "guides": "Guides",
   "official_page": "Page officielle",
@@ -658,7 +658,7 @@
    "desc": "À propos de MapleSteps : qui gère ce guide gratuit et indépendant pour les nouveaux arrivants au Canada, comment il est financé et comment nous protégeons vos données.",
    "eyebrow": "À propos",
    "h1": "À propos de MapleSteps",
-   "lead": "MapleSteps est un guide gratuit et indépendant pour les nouveaux arrivants au Canada, écrit en langage simple et offert en six langues.",
+   "lead": "MapleSteps est un guide gratuit et indépendant pour les nouveaux arrivants au Canada, écrit en langage simple et offert en sept langues.",
    "sections": [
     {
      "h": "Qui nous sommes",
@@ -760,7 +760,7 @@
      "items": [
       "Chaque page indique sa date de dernière révision et si elle s'applique à tout le Canada ou varie selon la province",
       "Nous revérifions les pages quand une règle, un montant de prestation ou un plafond change, et révisons chaque page au moins une fois par année",
-      "Quand nous modifions une page dans une langue, nous modifions la même page dans les six langues"
+      "Quand nous modifions une page dans une langue, nous modifions la même page dans les sept langues"
      ]
     },
     {
@@ -777,7 +777,7 @@
     },
     {
      "h": "Traductions",
-     "p": "Les pages sont rédigées en anglais et en français, puis traduites en arabe, chinois, hindi et persan. Les traductions reprennent les mêmes faits et sources. Si une formulation vous semble étrange dans votre langue, dites-le-nous pour que nous l'améliorions."
+     "p": "Les pages sont rédigées en anglais et en français, puis traduites en espagnol, arabe, chinois, hindi et persan. Les traductions reprennent les mêmes faits et sources. Si une formulation vous semble étrange dans votre langue, dites-le-nous pour que nous l'améliorions."
     }
    ],
    "links": []

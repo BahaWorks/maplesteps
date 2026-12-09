@@ -1,0 +1,104 @@
+{
+ "nav": "Calculadora de salario",
+ "title": "Calculadora de salario neto para Canadá (2026)",
+ "desc": "Calcule su salario neto de 2026 después del impuesto sobre la renta, el CPP o QPP y el EI en cualquier provincia o territorio. Ingrese un salario anual o por hora. Gratis, en siete idiomas.",
+ "eyebrow": "Herramienta gratuita",
+ "h1": "Calculadora de salario neto",
+ "lead": "Ingrese su salario anual o por hora para ver aproximadamente cuánto llega a su cuenta después de impuestos y descuentos de nómina en 2026.",
+ "f_prov": "Provincia o territorio donde trabaja",
+ "f_pay": "Su salario antes de descuentos ($)",
+ "f_per": "Pago",
+ "per": {
+  "year": "Por año",
+  "month": "Por mes",
+  "biweek": "Cada 2 semanas",
+  "week": "Por semana",
+  "hour": "Por hora"
+ },
+ "f_hours": "Horas por semana",
+ "provs": {
+  "ON": "Ontario",
+  "QC": "Quebec",
+  "BC": "Columbia Británica",
+  "AB": "Alberta",
+  "MB": "Manitoba",
+  "SK": "Saskatchewan",
+  "NS": "Nueva Escocia",
+  "NB": "Nuevo Brunswick",
+  "NL": "Terranova y Labrador",
+  "PE": "Isla del Príncipe Eduardo",
+  "YT": "Yukón",
+  "NT": "Territorios del Noroeste",
+  "NU": "Nunavut"
+ },
+ "r_h": "Su salario neto estimado",
+ "r_per": {
+  "year": "por año",
+  "month": "por mes",
+  "biweek": "cada 2 semanas",
+  "week": "por semana"
+ },
+ "rows": {
+  "gross": "Salario bruto",
+  "fed": "Impuesto federal sobre la renta",
+  "prov": "Impuesto provincial sobre la renta",
+  "cpp": "Plan de Pensiones de Canadá (CPP)",
+  "qpp": "Plan de Pensiones de Quebec (QPP)",
+  "ei": "Seguro de Empleo (EI)",
+  "qpip": "Régimen de Seguro Parental de Quebec (QPIP)",
+  "net": "Salario neto"
+ },
+ "col_year": "Por año",
+ "col_period": "Por pago",
+ "avg": "Cerca del {pct} de su salario se va en impuestos y contribuciones.",
+ "empty": "Ingrese un monto para ver su estimación.",
+ "note": "Estimación para 2026 usando solo los créditos básicos que recibe todo empleado. Su salario real puede variar unos pocos puntos porcentuales. El cálculo se hace en su navegador; nada de lo que escribe se envía ni se guarda.",
+ "sections": [
+  {
+   "h": "Cómo funciona",
+   "items": [
+    "Su empleador descuenta de cada pago el impuesto sobre la renta, las contribuciones de pensión (CPP, o QPP en Quebec) y el Seguro de Empleo (EI).",
+    "El impuesto sobre la renta tiene dos partes, federal y provincial. Ambas suben por tramos a medida que gana más.",
+    "La calculadora usa las tasas de impuestos de 2026 y el monto personal básico, lo que significa que la primera parte de sus ingresos no paga impuestos.",
+    "En Quebec también paga primas del Régimen de Seguro Parental de Quebec, y su impuesto federal se reduce un 16,5 %."
+   ]
+  },
+  {
+   "h": "Lo que esta estimación no incluye",
+   "items": [
+    "Otros créditos fiscales, como matrícula, gastos médicos o cuidado infantil",
+    "Contribuciones a un RRSP o FHSA, cuotas sindicales y beneficios laborales, que cambian su salario",
+    "Beneficios que podría recibir, como la Prestación Canadiense por Hijos o el Canada Groceries and Essentials Benefit (antes crédito de GST/HST)",
+    "Reducciones provinciales de impuestos para bajos ingresos y créditos reembolsables, como el crédito de GST/HST (CGEB), que pueden bajar su impuesto o pagársele por separado"
+   ]
+  },
+  {
+   "h": "Consejos para recién llegados",
+   "items": [
+    "Llene un formulario TD1 cuando empiece un empleo para que su empleador descuente el impuesto correcto",
+    "Presente una declaración de impuestos cada primavera, aunque tenga ingresos bajos; podría recibir dinero de vuelta y calificar para beneficios",
+    "Si empezó a trabajar a mitad de año, su empleador quizá le descontó más impuesto del que debe, así que podría recibir un reembolso",
+    "Revise su comprobante de pago: debe mostrar el salario bruto, cada descuento y su salario neto"
+   ]
+  }
+ ],
+ "links": [
+  [
+   "Calculadora de descuentos de nómina en línea de la CRA",
+   "pdoc"
+  ],
+  [
+   "CRA: tasas de impuestos federales y provinciales de 2026",
+   "taxrates"
+  ],
+  [
+   "Revenu Québec: cambios de 2026 para la nómina en Quebec",
+   "rq_changes"
+  ]
+ ],
+ "home_h": "Herramientas gratuitas",
+ "home_lead": "Respuestas rápidas a las preguntas de dinero más frecuentes de los recién llegados.",
+ "card": "Ingrese su salario anual o por hora y vea cuánto le queda después de impuestos en su provincia.",
+ "cta": "Abrir la calculadora",
+ "f_pay_ph": "ej. 60000"
+}

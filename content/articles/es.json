@@ -1,0 +1,1425 @@
+{
+ "ui": {
+  "nav": "Artículos",
+  "updated": "Actualizado en noviembre de 2026",
+  "read": "Leer artículo",
+  "related": "Related guide",
+  "all": "Todos los artículos",
+  "in_this": "En este artículo",
+  "more": "Más artículos",
+  "in_short": "En resumen"
+ },
+ "home": {
+  "h": "Artículos recientes",
+  "lead": "Respuestas paso a paso a las preguntas más frecuentes de los recién llegados."
+ },
+ "index": {
+  "title": "Artículos para recién llegados a Canadá | MapleSteps",
+  "desc": "Artículos paso a paso para recién llegados a Canadá: cuentas bancarias, crédito, impuestos y beneficios, TFSA, tarjetas de salud, licencias de conducir y cómo prepararse para el invierno.",
+  "eyebrow": "Artículos",
+  "h1": "Artículos para recién llegados",
+  "lead": "Respuestas detalladas a preguntas frecuentes, con los pasos exactos y las páginas oficiales que debe usar."
+ },
+ "items": {
+  "health-card": {
+   "related": "health",
+   "title": "Cómo obtener su tarjeta de salud provincial siendo recién llegado | MapleSteps",
+   "desc": "Cómo obtienen los recién llegados una tarjeta de salud provincial en Canadá: quién califica, períodos de espera por provincia, qué llevar y cómo estar cubierto mientras espera.",
+   "h1": "Cómo obtener su tarjeta de salud provincial",
+   "summary": "Quién califica, qué provincias imponen espera, qué llevar y cómo estar cubierto mientras tanto.",
+   "lead": "En Canadá, el seguro médico público lo administra cada provincia y territorio. Su tarjeta de salud le permite ver a un médico o ir al hospital sin pagar por la atención médicamente necesaria. Solicítela en los primeros días después de llegar.",
+   "sections": [
+    {
+     "h": "Quién puede obtener una tarjeta de salud",
+     "items": [
+      "Residentes permanentes y ciudadanos canadienses que viven en la provincia",
+      "Muchos titulares de permisos de trabajo, según la provincia y la duración del permiso",
+      "Algunos estudiantes internacionales, según la provincia (otros deben comprar el seguro médico de su institución)",
+      "Personas protegidas y refugiados reasentados"
+     ]
+    },
+    {
+     "h": "Períodos de espera",
+     "items": [
+      "Ontario no tiene período de espera. La cobertura puede empezar en cuanto cumpla los requisitos y presente la solicitud.",
+      "La mayoría de las demás provincias, incluidas Columbia Británica, Quebec y Alberta, pueden imponer a los recién llegados una espera de hasta unos tres meses.",
+      "Durante la espera, usted paga cualquier atención, y una visita al hospital puede costar miles de dólares.",
+      "Compre un seguro médico privado para recién llegados o visitantes que cubra este período. Algunos planes deben comprarse pocos días después de llegar, así que hágalo pronto."
+     ]
+    },
+    {
+     "h": "Qué llevar",
+     "items": [
+      "Su documento de inmigración: Confirmación de Residencia Permanente (COPR), tarjeta de RP o permiso de trabajo o de estudios vigente",
+      "Un comprobante de su dirección en la provincia, como un contrato de alquiler, un estado de cuenta bancario o una factura de servicios",
+      "Una segunda identificación con su nombre y firma, como su pasaporte",
+      "Cada provincia publica su lista exacta. Revísela antes de ir, porque Ontario, por ejemplo, pide tres documentos originales."
+     ]
+    },
+    {
+     "h": "Dónde presentar la solicitud",
+     "items": [
+      "Ontario: en persona en un centro ServiceOntario",
+      "Columbia Británica: en línea con Health Insurance BC",
+      "Quebec: con la RAMQ (Régie de l'assurance maladie du Québec)",
+      "Alberta: en una oficina de registry agent o en línea",
+      "Otras provincias: en el sitio web del ministerio de salud provincial"
+     ]
+    },
+    {
+     "h": "Refugiados y solicitantes de asilo",
+     "p": "Los refugiados reasentados y los solicitantes de asilo que aún no tienen cobertura provincial pueden recibir cobertura temporal del gobierno federal mediante el Programa Federal de Salud Provisional (IFHP). Pida a su trabajador de establecimiento o a la clínica que verifique si califica."
+    }
+   ],
+   "links": [
+    [
+     "Atención médica para recién llegados (IRCC)",
+     "healthcare"
+    ],
+    [
+     "Ontario: solicitar el OHIP",
+     "ohip"
+    ],
+    [
+     "Columbia Británica: Medical Services Plan",
+     "bcmsp"
+    ],
+    [
+     "Quebec: RAMQ",
+     "ramq"
+    ],
+    [
+     "Alberta: Health Care Insurance Plan",
+     "ahcip"
+    ]
+   ],
+   "short": "Solicite su tarjeta de salud provincial en sus primeros días en Canadá: los residentes permanentes y muchos titulares de permisos de trabajo y de estudios califican. Algunas provincias, como Columbia Británica, Quebec y Alberta, pueden imponer una espera de hasta unos tres meses, así que compre un seguro privado para ese período."
+  },
+  "bank-account": {
+   "related": "money",
+   "title": "Cómo abrir su primera cuenta bancaria en Canadá siendo recién llegado | MapleSteps",
+   "desc": "Cómo abren los recién llegados una cuenta bancaria en Canadá: sus derechos, la identificación necesaria, las ofertas para recién llegados, el seguro de depósitos y cómo evitar cargos y estafas.",
+   "h1": "Cómo abrir su primera cuenta bancaria en Canadá",
+   "summary": "Sus derechos, la identificación que necesita, qué ofrecen los paquetes para recién llegados y cómo está protegido su dinero.",
+   "lead": "Una cuenta bancaria canadiense es una de las primeras cosas que necesita. Los empleadores pagan los salarios por depósito directo, los arrendadores suelen pedir el alquiler por transferencia electrónica y el gobierno deposita los beneficios en su cuenta.",
+   "sections": [
+    {
+     "h": "Tiene derecho a una cuenta",
+     "items": [
+      "No necesita trabajo, historial de crédito ni dinero para depositar para abrir una cuenta bancaria personal.",
+      "No necesita ser ciudadano canadiense ni residente permanente, pero quizá deba ir en persona a una sucursal.",
+      "Un banco solo puede negarse por motivos específicos, como fraude. Si se niega, debe decírselo por escrito y explicarle cómo presentar una queja."
+     ]
+    },
+    {
+     "h": "La identificación que necesita",
+     "items": [
+      "Opción 1: dos documentos originales de la lista del banco, por ejemplo su pasaporte y su Confirmación de Residencia Permanente o su permiso.",
+      "Opción 2: un documento con su nombre y fecha de nacimiento, más una persona de buena reputación (por ejemplo, un cliente del banco) que confirme su identidad.",
+      "Lleve originales, no copias. Su Número de Seguro Social (SIN) se necesita para las cuentas que generan intereses."
+     ]
+    },
+    {
+     "h": "Cómo elegir una cuenta",
+     "items": [
+      "La mayoría de los grandes bancos y muchas cooperativas de crédito ofrecen paquetes para recién llegados, a menudo sin cargo mensual el primer año y con una tarjeta de crédito inicial.",
+      "Desde el 1 de diciembre de 2025, la mayoría de los grandes bancos deben ofrecer a los recién llegados una cuenta sin costo durante su primer año en Canadá, y cualquier persona puede obtener una cuenta de bajo costo por 4 $ al mes o menos.",
+      "Revise qué pasa después del primer año: el cargo mensual, el número de transacciones gratuitas y el costo de las transferencias electrónicas.",
+      "La cuenta corriente (chequing) es para los gastos diarios. La cuenta de ahorros genera un poco de interés.",
+      "Los bancos en línea a menudo no cobran cargo mensual, pero pueden tener menos servicios para recién llegados.",
+      "Use la herramienta gratuita de comparación de cuentas de la Agencia del Consumidor en Materia Financiera de Canadá (FCAC) para comparar cargos mensuales, transacciones gratuitas e intereses entre bancos."
+     ]
+    },
+    {
+     "h": "Su dinero está protegido",
+     "items": [
+      "Los depósitos en bancos miembro están asegurados por la Corporación Canadiense de Seguro de Depósitos (CDIC) hasta 100 000 $ por categoría y por banco.",
+      "Las categorías incluyen cuentas a su nombre, cuentas conjuntas, TFSA y RRSP. Las cooperativas de crédito están protegidas por aseguradoras provinciales.",
+      "Nunca comparta su NIP, su contraseña de banca en línea ni sus códigos de un solo uso. Los bancos nunca los piden por teléfono ni por mensaje de texto."
+     ]
+    },
+    {
+     "h": "Enviar dinero a su país",
+     "p": "Las transferencias bancarias internacionales pueden ser caras. Compare el costo total, incluido el tipo de cambio, con los servicios de envío de dinero antes de enviar. Use siempre una empresa autorizada y nunca envíe dinero a alguien que solo conoce en línea."
+    }
+   ],
+   "links": [
+    [
+     "Compare cargos de cuentas bancarias (herramienta de la FCAC)",
+     "fcac_act"
+    ],
+    [
+     "Abrir una cuenta bancaria (FCAC)",
+     "fcac_open"
+    ],
+    [
+     "Seguro de depósitos (CDIC)",
+     "cdic"
+    ],
+    [
+     "Cómo funciona el dinero en Canadá (IRCC)",
+     "money"
+    ]
+   ],
+   "short": "Tiene derecho a abrir una cuenta bancaria en Canadá con dos documentos de identidad, aunque no tenga trabajo ni dinero para depositar. Los depósitos en bancos miembro están asegurados por la CDIC hasta 100 000 $ por categoría y por banco."
+  },
+  "drivers-licence": {
+   "related": "first-steps",
+   "title": "Cómo obtener su licencia de conducir siendo recién llegado a Canadá | MapleSteps",
+   "desc": "Cómo obtienen los recién llegados una licencia de conducir en Canadá: canje de una licencia extranjera, reconocimiento de experiencia, la regla de 60 días de Ontario y consejos sobre el seguro de auto.",
+   "h1": "Cómo obtener su licencia de conducir en Canadá",
+   "summary": "Cómo canjear su licencia extranjera, obtener reconocimiento por su experiencia y por qué debe actuar en pocas semanas.",
+   "lead": "Cada provincia emite sus propias licencias de conducir, y las reglas para recién llegados varían. Las licencias de algunos países se pueden canjear directamente; otras requieren exámenes. Empiece pronto, porque su licencia extranjera solo es válida por poco tiempo una vez que vive aquí.",
+   "sections": [
+    {
+     "h": "Actúe rápido",
+     "items": [
+      "En Ontario, los nuevos residentes deben solicitar una licencia de Ontario dentro de los 60 días. Después, la licencia extranjera ya no se puede usar.",
+      "Otras provincias tienen plazos similares, a menudo de unos 90 días. Revise la regla de su provincia en cuanto llegue."
+     ]
+    },
+    {
+     "h": "Acuerdos de canje (ejemplo de Ontario)",
+     "items": [
+      "Ontario canjea licencias de otras provincias, de estados de EE. UU. y de algunos países, como Alemania, Australia, Corea del Sur, Francia, Irlanda, Japón, el Reino Unido, Suiza, Taiwán y Ucrania.",
+      "Para una licencia G completa, necesita comprobar al menos dos años de experiencia de manejo en los últimos tres años.",
+      "Sin suficiente comprobante, recibe una licencia de principiante y pasa por las etapas de licencia graduada de Ontario."
+     ]
+    },
+    {
+     "h": "Si su país no tiene acuerdo",
+     "items": [
+      "Puede obtener reconocimiento por hasta 12 meses de experiencia, lo que puede acortar la etapa de principiante.",
+      "En Ontario, desde el 1 de julio de 2026, los conductores de este grupo hacen el examen práctico G2 y luego el examen práctico G al menos 12 meses después.",
+      "Igual debe hacer el examen teórico escrito y un examen de la vista."
+     ]
+    },
+    {
+     "h": "Compruebe su experiencia",
+     "items": [
+      "Obtenga una carta de autenticación de la oficina de licencias de su país, de su embajada o de su consulado.",
+      "En Ontario debe haberse emitido en los últimos seis meses y mostrar la fecha de su primera licencia, la clase, el estado y la fecha de vencimiento.",
+      "Los documentos que no estén en inglés o francés necesitan una traducción de un traductor reconocido. Lleve los originales, porque la oficina puede quedárselos."
+     ]
+    },
+    {
+     "h": "Seguro de auto",
+     "p": "El seguro es obligatorio y puede ser muy caro para conductores sin historial canadiense. Pregunte a las aseguradoras si aceptan una carta de su aseguradora en su país que muestre sus años sin siniestros, y compare varias cotizaciones antes de comprar un auto."
+    }
+   ],
+   "links": [
+    [
+     "Manejar en Canadá (IRCC)",
+     "driving"
+    ],
+    [
+     "Ontario: canjear una licencia (DriveTest)",
+     "drivetest"
+    ],
+    [
+     "Columbia Británica: licencias de ICBC",
+     "icbc"
+    ],
+    [
+     "Quebec: SAAQ",
+     "saaq"
+    ],
+    [
+     "Alberta: licencias de conducir",
+     "abdl"
+    ]
+   ],
+   "short": "Canjee o reemplace su licencia de conducir extranjera poco después de llegar: Ontario da a los nuevos residentes 60 días, y otras provincias a menudo unos 90. Las licencias de países con acuerdo de canje se cambian directamente; las demás requieren exámenes de manejo."
+  },
+  "first-winter": {
+   "related": "cities",
+   "title": "Su primer invierno en Canadá: qué comprar y qué no | MapleSteps",
+   "desc": "Guía para el primer invierno canadiense de los recién llegados: cómo vestirse en capas, qué botas y abrigos comprar, la sensación térmica, cómo ahorrar y cómo cuidarse.",
+   "h1": "Su primer invierno en Canadá",
+   "summary": "Cómo vestirse para el frío, qué vale la pena comprar, qué puede omitir y cómo mantenerse seguro y bien.",
+   "lead": "Los inviernos canadienses son largos y, en la mayoría de las ciudades, muy fríos. Con la ropa adecuada, la vida sigue normal: los autobuses funcionan, los niños van a la escuela y la gente sale. El secreto son las capas, no un abrigo enorme.",
+   "sections": [
+    {
+     "h": "Vístase en tres capas",
+     "items": [
+      "Capa base: camiseta y mallas térmicas delgadas que alejen la humedad de la piel. Evite el algodón, que se queda mojado.",
+      "Capa intermedia: un suéter de lana o polar para mantener el calor.",
+      "Capa exterior: un abrigo impermeable y contra el viento que cubra las caderas. Una capucha ayuda mucho.",
+      "Las capas le permiten quitarse una en interiores, donde los edificios están calientes."
+     ]
+    },
+    {
+     "h": "Qué vale la pena comprar",
+     "items": [
+      "Botas aislantes e impermeables con buen agarre. Los pies mojados y fríos arruinan un día de invierno, y las aceras se congelan.",
+      "Un gorro abrigado que cubra las orejas, una bufanda o cuello térmico, y guantes o mitones aislantes (los mitones abrigan más).",
+      "Calcetines de lana, dos o tres pares.",
+      "Si maneja: llantas de invierno, un raspador de hielo y un cepillo para nieve. Quebec exige por ley llantas de invierno del 1 de diciembre al 15 de marzo."
+     ]
+    },
+    {
+     "h": "Qué puede omitir o comprar barato",
+     "items": [
+      "Parkas caras de diseñador: un abrigo de precio medio con capas debajo basta para la mayoría de las ciudades.",
+      "Compre la ropa de invierno de los niños de segunda mano. Les queda chica cada año.",
+      "Las tiendas de segunda mano y los mercados en línea venden buenos abrigos y botas por mucho menos, sobre todo en otoño.",
+      "Pregunte en su agencia de establecimiento por programas de ropa de invierno gratuita. Muchas comunidades organizan colectas de abrigos."
+     ]
+    },
+    {
+     "h": "Entienda la sensación térmica",
+     "items": [
+      "Los pronósticos del tiempo muestran una temperatura y una sensación térmica por el viento (wind chill), que es el frío que se siente en la piel.",
+      "Environment Canada advierte que el riesgo de congelación aumenta rápido cuando la sensación térmica es inferior a -27.",
+      "En días muy fríos, cubra la piel expuesta y limite el tiempo afuera. Esté atento a manchas blancas o adormecidas en dedos, orejas y nariz.",
+      "Revise cada mañana el pronóstico en el sitio o la aplicación del tiempo del Gobierno de Canadá."
+     ]
+    },
+    {
+     "h": "Cuídese en los meses oscuros",
+     "p": "Los días son cortos de noviembre a febrero. Salga a la luz del día cuando pueda, manténgase activo y en contacto con amigos y familia. Sentirse decaído en invierno es común. Si dura, hable con un médico, o llame o envíe un mensaje al 988 si está en crisis."
+    }
+   ],
+   "links": [
+    [
+     "Pronóstico del tiempo (Gobierno de Canadá)",
+     "weather"
+    ],
+    [
+     "Sensación térmica y congelación (Environment Canada)",
+     "windchill"
+    ],
+    [
+     "Territorio y clima (IRCC)",
+     "climate"
+    ]
+   ],
+   "short": "Vístase en tres capas: una base térmica, una capa intermedia de lana o polar y un abrigo impermeable y contra el viento que cubra las caderas. Vigile la sensación térmica en el pronóstico: el riesgo de congelación aumenta rápido por debajo de -27."
+  },
+  "switch-banks": {
+   "related": "money",
+   "title": "Cómo cambiar de banco en Canadá cuando termina su oferta para recién llegados | MapleSteps",
+   "desc": "Cómo cambiar de banco en Canadá cuando termina su paquete gratuito para recién llegados: revise la fecha, obtenga una cuenta gratuita o de 4 $, compare bancos sin cargos y mueva su dinero paso a paso.",
+   "h1": "Termina su oferta bancaria para recién llegados: cómo evitar cargos o cambiar de banco",
+   "sub": "Qué hacer de 6 a 12 meses después de abrir su primera cuenta",
+   "summary": "Revise cuándo termina su período gratuito, pida un plan más barato o mueva su dinero paso a paso sin pagos perdidos.",
+   "lead": "Muchos paquetes bancarios para recién llegados son gratis el primer año. Después empiezan los cargos mensuales, a menudo sin mucho aviso. Así puede mantener sus costos bajos, ya sea que se quede con su banco o se cambie.",
+   "sections": [
+    {
+     "h": "Averigüe cuándo termina su oferta",
+     "items": [
+      "Mire la carta de bienvenida o el contrato de cuando abrió la cuenta. La mayoría de los paquetes para recién llegados duran unos 12 meses.",
+      "Cuando termina la oferta, la cuenta suele pasar a un plan normal, que puede costar entre 10 $ y 30 $ al mes.",
+      "Ponga un recordatorio un mes antes de la fecha de fin y revise su estado de cuenta por si aparece un nuevo cargo mensual."
+     ]
+    },
+    {
+     "h": "Primero pida a su banco un plan más barato",
+     "items": [
+      "Desde el 1 de diciembre de 2025, la mayoría de los grandes bancos deben ofrecer a cualquier persona una cuenta corriente de bajo costo por 4 $ al mes o menos, con al menos 18 transacciones de débito y sin saldo mínimo.",
+      "Esos mismos bancos deben ofrecer una cuenta sin costo a recién llegados en su primer año en Canadá, estudiantes, jóvenes, personas mayores que reciben el Suplemento de Ingreso Garantizado y beneficiarios de un RDSP.",
+      "Pregunte si mantener un saldo mínimo elimina su cargo mensual, y de cuánto es.",
+      "Cambiar a otra cuenta en el mismo banco suele ser más sencillo que cambiar de banco, y las reglas de las cuentas de bajo costo dicen que no hay cargo por hacerlo."
+     ]
+    },
+    {
+     "h": "Compare otras opciones",
+     "items": [
+      "Los bancos en línea a menudo no cobran cargo mensual, pero pueden tener menos sucursales y servicios para recién llegados.",
+      "Las cooperativas de crédito (credit unions) son instituciones locales propiedad de sus miembros. Muchas ofrecen cuentas con cargos bajos y atención personal.",
+      "Compare los costos que realmente pagará: transferencias electrónicas, retiros en cajeros, tarjetas usadas en el extranjero y envíos de dinero a su país.",
+      "Verifique que el banco sea miembro de la CDIC, o que la cooperativa esté cubierta por su aseguradora provincial de depósitos.",
+      "Use la herramienta gratuita de comparación de cuentas de la Agencia del Consumidor en Materia Financiera de Canadá (FCAC) para comparar cargos mensuales, transacciones gratuitas e intereses entre bancos."
+     ]
+    },
+    {
+     "h": "Cómo cambiar de banco, paso a paso",
+     "items": [
+      "Abra primero la cuenta nueva. No cierre la anterior hasta que todo se haya trasladado.",
+      "Dé los datos de su nueva cuenta a su empleador para el depósito directo y actualice su información bancaria con la Agencia de Ingresos de Canadá para reembolsos y beneficios.",
+      "Haga una lista de los pagos preautorizados, como alquiler, teléfono, internet, seguros, gimnasio y suscripciones, y cambie cada uno.",
+      "Deje de emitir cheques de la cuenta anterior y espere a que se cobren los que ya emitió.",
+      "Vigile ambas cuentas durante uno o dos meses. Cuando ya no quede nada, mueva el dinero restante, cierre la cuenta anterior y pida una confirmación por escrito."
+     ]
+    },
+    {
+     "h": "A qué prestar atención",
+     "items": [
+      "Algunos bancos cobran un cargo si cierra una cuenta poco después de abrirla. Pregunte antes de cerrarla.",
+      "Si recibió un bono en efectivo, revise sus condiciones. Cerrar la cuenta demasiado pronto puede obligarle a devolverlo.",
+      "Un pago cargado a una cuenta vacía o cerrada puede generar un cargo por fondos insuficientes (NSF).",
+      "Las cuentas bancarias no afectan su puntaje de crédito, pero las tarjetas de crédito sí. Si su paquete para recién llegados incluía una tarjeta sin cuota anual, mantenerla abierta puede ayudar a su historial de crédito.",
+      "Nunca comparta su NIP, sus contraseñas ni sus códigos de un solo uso, aunque alguien diga que le está ayudando a cambiar de banco."
+     ]
+    },
+    {
+     "h": "Próximos cambios",
+     "p": "En el Presupuesto 2025, el gobierno federal dijo que trabajará con los bancos para simplificar el traslado de una cuenta corriente a otra institución y que revisará cargos como los de transferencias electrónicas y cajeros. Aún no hay fechas, así que consulte las novedades en la Agencia del Consumidor en Materia Financiera de Canadá."
+    }
+   ],
+   "links": [
+    [
+     "Compare cargos de cuentas bancarias (herramienta de la FCAC)",
+     "fcac_act"
+    ],
+    [
+     "Cuentas de bajo costo y sin costo (FCAC)",
+     "lowcost"
+    ],
+    [
+     "Depósito directo para pagos de la CRA",
+     "cra_dd"
+    ],
+    [
+     "Cómo cerrar una cuenta bancaria (GetSmarterAboutMoney)",
+     "close_acct"
+    ],
+    [
+     "Seguro de depósitos (CDIC)",
+     "cdic"
+    ]
+   ],
+   "short": "Cuando termine su año bancario gratuito para recién llegados, primero pida a su banco un plan más barato: desde el 1 de diciembre de 2025, la mayoría de los grandes bancos deben ofrecer una cuenta corriente de bajo costo por 4 $ al mes o menos. Si no le conviene, compare bancos con la herramienta gratuita de la FCAC antes de cambiarse."
+  },
+  "credit-history": {
+   "related": "money",
+   "title": "Cómo crear un historial de crédito en Canadá siendo recién llegado | MapleSteps",
+   "desc": "Su historial de crédito de su país normalmente no cuenta en Canadá. Cómo funcionan los puntajes, cómo obtener su primera tarjeta de crédito y los hábitos que crean buen crédito en su primer año.",
+   "h1": "Cómo crear un historial de crédito en Canadá",
+   "summary": "Por qué su crédito de su país no cuenta, cómo funcionan los puntajes y los hábitos que crean buen crédito en su primer año.",
+   "lead": "En Canadá, los arrendadores, las compañías telefónicas, los concesionarios de autos y los prestamistas suelen revisar su crédito antes de aceptarle. El historial de crédito de otro país normalmente no se traslada, así que la mayoría de los recién llegados empiezan de cero. Con unos hábitos sencillos, puede crear un buen historial en su primer año.",
+   "sections": [
+    {
+     "h": "Por qué importa el crédito",
+     "items": [
+      "Los arrendadores pueden revisar su crédito antes de alquilarle. Un historial escaso puede significar un depósito mayor o que le pidan un aval.",
+      "Los planes de teléfono, los préstamos de auto, las hipotecas y algunos precios de seguros pueden depender de su crédito.",
+      "Algunos empleadores revisan el crédito para puestos que manejan dinero, pero solo con su permiso.",
+      "Cuanto antes empiece, mejor, porque la antigüedad de su historial cuenta."
+     ]
+    },
+    {
+     "h": "Cómo funcionan los puntajes de crédito",
+     "items": [
+      "Canadá tiene dos burós de crédito, Equifax y TransUnion. Cada uno lleva su propio informe sobre usted, así que pueden diferir.",
+      "Los puntajes van de 300 a 900. Más alto es mejor.",
+      "No tener historial canadiense no es lo mismo que tener mal crédito. Simplemente aún no tiene puntaje, hasta que los prestamistas empiecen a reportar sus cuentas.",
+      "Su puntaje depende principalmente de pagar a tiempo, cuánto usa de su límite de crédito, cuánto tiempo lleva con crédito y con qué frecuencia solicita crédito nuevo.",
+      "Una cuenta bancaria por sí sola no crea crédito. Solo los productos de crédito, como tarjetas y préstamos, se reportan a los burós."
+     ]
+    },
+    {
+     "h": "Su primera tarjeta de crédito",
+     "items": [
+      "Muchos grandes bancos ofrecen tarjetas de crédito para recién llegados que no requieren historial canadiense, a menudo como parte de un paquete bancario para recién llegados. Pregunte primero en su banco.",
+      "Si se la niegan, una tarjeta de crédito garantizada es un buen comienzo. Usted deja un depósito, por ejemplo 500 $, que se convierte en su límite. Recupera el depósito cuando cierra la tarjeta o pasa a una tarjeta normal.",
+      "Elija una tarjeta sin cuota anual. No necesita recompensas para crear crédito.",
+      "Las tarjetas prepagadas parecen tarjetas de crédito, pero no crean crédito. Verifique que su tarjeta reporte a Equifax y TransUnion."
+     ]
+    },
+    {
+     "h": "Hábitos que crean buen crédito",
+     "items": [
+      "Pague a tiempo, siempre. Los pagos atrasados pueden quedar en su informe de crédito por años.",
+      "Pague el saldo completo cada mes si puede. Si no, pague siempre al menos el mínimo. El interés de las tarjetas de crédito suele rondar el 20 % anual.",
+      "Use menos del 30 % de su límite. Con un límite de 1000 $, intente mantener el saldo por debajo de 300 $.",
+      "Programe un pago automático de al menos el mínimo, para no olvidar nunca una fecha de pago.",
+      "No solicite muchas tarjetas o préstamos a la vez. Cada solicitud puede bajar un poco su puntaje por un tiempo.",
+      "Mantenga abierta su tarjeta más antigua, aunque la use poco. Las cuentas antiguas ayudan a su puntaje."
+     ]
+    },
+    {
+     "h": "Revise su informe de crédito gratis",
+     "items": [
+      "Puede ver su informe de crédito en línea gratis tanto en Equifax como en TransUnion, actualizado cada mes. Equifax también muestra su puntaje gratis.",
+      "Revisar su propio informe o puntaje no lo baja.",
+      "La Agencia del Consumidor en Materia Financiera de Canadá recomienda revisar su informe de ambos burós al menos una vez al año.",
+      "Busque cuentas que no reconozca o información incorrecta. Tiene derecho a impugnar los errores, y los burós deben corregirlos gratis.",
+      "Muchas aplicaciones bancarias también muestran un puntaje de crédito gratuito."
+     ]
+    },
+    {
+     "h": "Trampas que debe evitar",
+     "items": [
+      "Los préstamos de día de pago (payday loans) y los préstamos a plazos con intereses altos son muy caros y no son una buena forma de crear crédito.",
+      "Desconfíe de empresas que prometen arreglar o crear su crédito rápido a cambio de un pago. Nadie puede eliminar información correcta de su informe.",
+      "Nunca deje que otra persona use su nombre o su Número de Seguro Social para un préstamo o un contrato de teléfono. Si no paga, su crédito sufre.",
+      "Ser aval de un préstamo le hace totalmente responsable si la otra persona deja de pagar."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Cuenta en Canadá mi puntaje de crédito de mi país? Por lo general, no. Los prestamistas canadienses miran su informe de crédito canadiense, así que su historial empieza con su primer producto de crédito canadiense.",
+      "¿Tengo que dar mi Número de Seguro Social para una verificación de crédito? Muchos prestamistas lo piden, pero suele ser opcional para una verificación de crédito. Pregunte qué otra identificación aceptan.",
+      "¿Pagar el alquiler o el teléfono crea crédito? Por lo general, no por sí solo. La mayoría de las facturas cotidianas solo aparecen en su informe si deja de pagar y la deuda pasa a una agencia de cobranza.",
+      "¿Mi pareja y yo podemos compartir un historial de crédito? No. Cada persona tiene su propio informe de crédito, así que cada uno debe crear crédito a su nombre."
+     ]
+    },
+    {
+     "h": "Cuánto tarda",
+     "p": "La mayoría de los recién llegados que usan una tarjeta de crédito con responsabilidad ven aparecer un puntaje en pocos meses y crean un historial aceptable en seis meses a un año. Tenga paciencia: los pagos constantes y a tiempo importan más que cualquier otra cosa."
+    }
+   ],
+   "links": [
+    [
+     "Cómo obtener su informe y puntaje de crédito (FCAC)",
+     "fcac_report"
+    ],
+    [
+     "Conceptos básicos del informe y el puntaje de crédito (FCAC)",
+     "fcac_creditbasics"
+    ],
+    [
+     "Cómo funciona el dinero en Canadá (IRCC)",
+     "money"
+    ]
+   ],
+   "short": "La mayoría de los recién llegados empiezan sin crédito canadiense: obtenga una tarjeta de crédito (una garantizada si se la niegan), pague a tiempo cada mes y mantenga el saldo por debajo del 30 % del límite. Con constancia, creará un historial aceptable en seis meses a un año."
+  },
+  "send-money": {
+   "related": "money",
+   "title": "Cómo enviar dinero a su país desde Canadá pagando menos | MapleSteps",
+   "desc": "Enviar dinero al extranjero desde Canadá: compare bancos y servicios de envío, detecte los costos ocultos del tipo de cambio, verifique que la empresa esté registrada ante FINTRAC y evite estafas.",
+   "h1": "Cómo enviar dinero a su país desde Canadá",
+   "summary": "Cómo comparar el costo real, elegir un servicio seguro y asegurarse de que su familia reciba el dinero.",
+   "lead": "Enviar dinero a la familia es una de las primeras cosas que hacen muchos recién llegados. El costo puede variar mucho entre servicios, y el mayor costo suele estar oculto en el tipo de cambio, no en la comisión. Así puede comparar y enviar con seguridad.",
+   "sections": [
+    {
+     "h": "Sus opciones",
+     "items": [
+      "Los bancos y las cooperativas de crédito pueden enviar una transferencia internacional. Es segura, pero las comisiones suelen ser más altas.",
+      "Las empresas de envío de dinero mandan dinero mediante aplicaciones, sitios web y agentes a una cuenta bancaria, una billetera móvil o para retiro en efectivo. Suelen ser más baratas y rápidas para los destinos comunes.",
+      "Algunas empresas de envío de dinero también tienen mostradores en supermercados, farmacias, oficinas de correo y tiendas de conveniencia.",
+      "Elija según cómo puede recibir realmente el dinero su familia: un depósito bancario, una billetera móvil o un punto de retiro en efectivo cerca de ellos."
+     ]
+    },
+    {
+     "h": "Compare el costo real",
+     "items": [
+      "El costo total tiene tres partes: la comisión de envío, el tipo de cambio y cualquier cargo que pague su familia para cobrar el dinero.",
+      "Un envío sin comisión no siempre es más barato. Algunas empresas ganan dándole un tipo de cambio peor.",
+      "La forma más fácil de comparar: pregunte a cada servicio cuánto recibirá su familia, en su moneda, por el mismo monto que usted envía.",
+      "Compare el tipo ofrecido con el que aparece en un sitio de divisas o de noticias. Cuanto más cerca esté, menos paga.",
+      "Las comisiones pueden cambiar según el monto, y algunos servicios dan descuentos por envíos grandes o frecuentes."
+     ]
+    },
+    {
+     "h": "Cómo paga importa",
+     "items": [
+      "Pagar desde su cuenta bancaria, por ejemplo con Interac e-Transfer o débito, suele ser lo más barato.",
+      "Pagar con tarjeta de crédito puede costar más. Puede tratarse como un adelanto de efectivo, con intereses desde el primer día a una tasa más alta.",
+      "La entrega más rápida suele costar más. Si no es urgente, una opción más lenta puede ahorrarle dinero.",
+      "Pregunte si el tipo de cambio se fija cuando usted paga o cuando su familia recoge el dinero."
+     ]
+    },
+    {
+     "h": "Elija un servicio seguro",
+     "items": [
+      "Las empresas de envío de dinero en Canadá deben registrarse ante FINTRAC, la agencia federal de inteligencia financiera. Antes de enviar, busque el nombre y el estado de la empresa en el registro público de empresas de servicios monetarios de FINTRAC.",
+      "El registro no garantiza un buen servicio, así que pregunte también a familiares, amigos y su comunidad por su experiencia con la empresa.",
+      "Los bancos y las cooperativas de crédito están regulados y deben tener un proceso de quejas.",
+      "Algunos países están bajo sanciones canadienses o tienen restricciones bancarias. Pregunte al proveedor antes de enviar: puede negarse o pedirle más información."
+     ]
+    },
+    {
+     "h": "Guarde registros y protéjase",
+     "items": [
+      "Pida siempre un recibo y un número de transacción, para poder rastrear el envío si algo sale mal.",
+      "Pregunte cómo sabrá que llegó el dinero, y dé a su familia el número de transacción y el nombre exacto del remitente.",
+      "Nunca envíe dinero a alguien que solo conoce en línea o por teléfono, ni para pagar una tarifa que libere un premio, un empleo, un préstamo o un documento de inmigración. Son estafas comunes.",
+      "Las agencias del gobierno como la CRA e IRCC nunca le pedirán pagar con envíos de dinero, tarjetas de regalo ni criptomonedas.",
+      "FINTRAC nunca contacta al público para pedir información financiera o personal."
+     ]
+    },
+    {
+     "h": "Formas de ahorrar",
+     "items": [
+      "Si las necesidades de su familia lo permiten, envíe montos más grandes con menos frecuencia para pagar menos comisiones.",
+      "Compare dos o tres servicios cada vez. El más barato puede cambiar según el país y el monto.",
+      "Los servicios con oficinas o socios en ambos países pueden ofrecer opciones más baratas.",
+      "Guarde sus recibos. Le ayudan si alguna vez necesita mostrar adónde fue su dinero."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Hay un impuesto por enviar dinero al extranjero desde Canadá? Canadá no cobra impuesto por enviar su propio dinero al extranjero. Su familia puede tener cargos o reglas en su país.",
+      "¿Hay un límite de cuánto puedo enviar? Cada servicio fija sus propios límites. Para montos grandes, el proveedor puede preguntar de dónde viene el dinero. Es normal según las reglas canadienses contra el lavado de dinero.",
+      "¿Cuánto tarda un envío? De unos minutos a unos días, según el servicio, el país y cómo recibe el dinero su familia.",
+      "¿Puedo cancelar un envío? A veces, si el dinero aún no se ha cobrado ni depositado. Comuníquese con el servicio de inmediato y tenga a mano su número de transacción."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Enviar dinero a alguien en otro país (FCAC)",
+     "fcac_remit"
+    ],
+    [
+     "Registro de empresas de servicios monetarios (FINTRAC)",
+     "fintrac_reg"
+    ],
+    [
+     "Cómo usar con seguridad una empresa de servicios monetarios (FINTRAC)",
+     "fintrac_tx"
+    ]
+   ],
+   "short": "Compare el costo total de un envío, no solo la comisión: el tipo de cambio suele ser el mayor costo oculto. Use solo un servicio registrado ante FINTRAC, lo que puede verificar en su registro público de empresas de servicios monetarios."
+  },
+  "winter-clothing": {
+   "related": "cities",
+   "title": "Lista de ropa de invierno para recién llegados a Canadá (y cómo ahorrar) | MapleSteps",
+   "desc": "Lista de ropa de invierno para recién llegados a Canadá: qué necesita cada miembro de la familia, cuánto presupuestar, dónde comprar más barato y cuándo son las grandes rebajas.",
+   "h1": "Lista de ropa de invierno para recién llegados",
+   "sub": "Qué comprar, cuánto cuesta y dónde ahorrar",
+   "summary": "Una lista para adultos y niños, un presupuesto realista y dónde y cuándo comprar más barato.",
+   "lead": "No necesita gastar una fortuna para mantenerse abrigado en un invierno canadiense. Use esta lista para comprar las pocas cosas que de verdad importan, encontrarlas más baratas y omitir lo que no necesita.",
+   "sections": [
+    {
+     "h": "Antes de comprar",
+     "items": [
+      "Averigüe qué tan frío es su ciudad. Vancouver y Victoria son templadas y lluviosas, mientras que Winnipeg, Edmonton, Montreal y Ottawa a menudo bajan de -20 °C",
+      "Espere a llegar. Los abrigos que se venden en países cálidos rara vez abrigan lo suficiente, y las tiendas canadienses tienen la ropa adecuada",
+      "Compre las botas en persona, para probárselas con calcetines gruesos",
+      "Pregunte primero en su agencia de establecimiento. Muchas comunidades organizan colectas gratuitas de abrigos para familias recién llegadas"
+     ]
+    },
+    {
+     "h": "Lista para cada adulto",
+     "items": [
+      "Un abrigo de invierno contra el viento, que cubra las caderas y tenga capucha",
+      "Botas aislantes e impermeables con suela gruesa y antideslizante",
+      "Un gorro abrigado (toque) que cubra las orejas",
+      "Mitones o guantes aislantes. Los mitones abrigan más",
+      "Una bufanda o cuello térmico",
+      "Dos o tres pares de calcetines de lana o térmicos",
+      "Una capa base térmica (camiseta y mallas) para los días más fríos",
+      "Un suéter de lana o polar para usar debajo del abrigo"
+     ]
+    },
+    {
+     "h": "Lista para cada niño",
+     "items": [
+      "Un traje de nieve de una pieza para niños pequeños, o abrigo y pantalón de nieve para los mayores. Las escuelas esperan que los niños jueguen afuera en el recreo salvo con frío extremo",
+      "Botas de invierno impermeables, una talla más grande para que quepan calcetines gruesos",
+      "Dos pares de mitones, porque siempre hay un par mojado",
+      "Un gorro (toque) y un cuello térmico. Muchas escuelas y guarderías piden cuellos térmicos en lugar de bufandas largas por seguridad",
+      "Zapatos para interiores: muchas escuelas piden a los niños que se quiten las botas",
+      "Marque todo con el nombre de su hijo"
+     ]
+    },
+    {
+     "h": "Cuánto presupuestar",
+     "p": "Los precios varían mucho, pero como referencia para artículos nuevos en tiendas de gama media: un buen abrigo de invierno suele costar entre 100 $ y 250 $, unas botas de invierno entre 70 $ y 180 $, y gorro, mitones y bufanda juntos entre 30 $ y 60 $. Los trajes de nieve y las botas de niños suelen costar menos, y la ropa de segunda mano puede reducir estas cifras a la mitad o más. Gaste la mayor parte de su presupuesto en botas y abrigo, y ahorre en todo lo demás."
+    },
+    {
+     "h": "Dónde comprar más barato",
+     "items": [
+      "Tiendas de segunda mano y de beneficencia, que reciben muchos abrigos de invierno en otoño",
+      "Mercados en línea y grupos locales de compraventa, sobre todo para ropa de niños",
+      "Tiendas de descuento y grandes almacenes, que tienen gorros, mitones y capas térmicas básicos",
+      "Tiendas outlet y liquidaciones de fin de temporada",
+      "Intercambios comunitarios de ropa en escuelas, bibliotecas y lugares de culto"
+     ]
+    },
+    {
+     "h": "Cuándo son las grandes rebajas",
+     "items": [
+      "Black Friday a finales de noviembre, cuando muchas tiendas bajan los precios de abrigos y botas",
+      "Boxing Day, el 26 de diciembre, y la semana siguiente, uno de los mayores períodos de rebajas del año",
+      "De finales de enero a marzo, cuando las tiendas liquidan el inventario de invierno. Un gran momento para comprar las tallas del próximo año",
+      "Rebajas de regreso a clases en agosto para botas y zapatos de interior de los niños"
+     ]
+    },
+    {
+     "h": "Qué puede omitir",
+     "items": [
+      "Parkas de diseñador: un abrigo de precio medio con capas debajo funciona en la mayoría de las ciudades",
+      "Sudaderas y jeans de algodón como capas de invierno. El algodón se queda mojado y frío",
+      "Ropa de invierno pesada en Vancouver o Victoria, donde una chaqueta impermeable y capas abrigadas suelen bastar",
+      "Botas de moda sin agarre. Las aceras congeladas son el peligro invernal más común"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Debo comprar un abrigo de invierno antes de venir a Canadá? Por lo general, no. Los abrigos que se venden en países cálidos rara vez abrigan lo suficiente. Traiga un suéter abrigado para el viaje y compre su abrigo aquí.",
+      "¿Qué significa \"rated to -30\" en la etiqueta de un abrigo? Es la estimación de la propia marca de hasta qué temperatura no sentirá frío. No hay una norma oficial, así que lea reseñas y planee usar capas.",
+      "¿Es buena idea comprar abrigos y botas de segunda mano? Sí, para abrigos y ropa de niños. Para botas de adulto, revise que las suelas y la impermeabilidad estén en buen estado.",
+      "¿Dónde puede conseguir mi familia ropa de invierno gratis? Pregunte en su agencia de establecimiento, en un banco de alimentos local o llame al 211. Muchas ciudades organizan colectas de abrigos cada otoño."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Pronóstico del tiempo (Gobierno de Canadá)",
+     "weather"
+    ],
+    [
+     "Sensación térmica y congelación (Environment Canada)",
+     "windchill"
+    ],
+    [
+     "211: servicios comunitarios locales",
+     "211"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ]
+   ],
+   "short": "Gaste la mayor parte de su presupuesto de invierno en un abrigo contra el viento que cubra las caderas y en botas aislantes e impermeables con buen agarre, y cómprelos en Canadá. Ahorre en lo demás con tiendas de segunda mano, colectas gratuitas de abrigos y rebajas de fin de temporada."
+  },
+  "groceries-benefit": {
+   "related": "money",
+   "title": "Canada Groceries and Essentials Benefit (CGEB) para recién llegados: cómo solicitarlo | MapleSteps",
+   "desc": "El crédito de GST/HST ahora es el Canada Groceries and Essentials Benefit (CGEB). Cómo lo solicitan los recién llegados con RC151 o RC66, cuánto puede recibir y las próximas fechas de pago.",
+   "h1": "Canada Groceries and Essentials Benefit para recién llegados",
+   "sub": "El nuevo nombre del crédito de GST/HST: quién puede recibirlo, cómo solicitarlo con RC151 o RC66 y cuándo se paga",
+   "summary": "El crédito de GST/HST ahora se llama CGEB. Los recién llegados deben solicitarlo una vez: quién califica, cuánto paga, qué formulario usar y las próximas fechas de pago.",
+   "lead": "Desde julio de 2026, el crédito de GST/HST tiene un nuevo nombre: Canada Groceries and Essentials Benefit (CGEB). Es dinero gratuito del gobierno para personas con ingresos bajos o modestos, y los recién llegados pueden recibirlo incluso antes de su primera declaración de impuestos canadiense. Pero hay que solicitarlo. Así se hace.",
+   "sections": [
+    {
+     "h": "Qué cambió",
+     "items": [
+      "El Canada Groceries and Essentials Benefit (CGEB) reemplazó al crédito de GST/HST a partir del pago de julio de 2026. Es un pago libre de impuestos de la Agencia de Ingresos de Canadá (CRA) cada tres meses.",
+      "Si ya recibía el crédito de GST/HST, no tiene que hacer nada. Sus pagos continúan con el nuevo nombre.",
+      "Como recién llegado, no lo recibe automáticamente. Lo solicita una vez, para el año en que se convirtió en residente de Canadá.",
+      "No necesita presentar su primera declaración de impuestos antes de solicitarlo."
+     ]
+    },
+    {
+     "h": "Quién puede recibirlo",
+     "items": [
+      "Es residente de Canadá a efectos fiscales. Para la mayoría de los recién llegados, esto empieza el día en que llegan y establecen vínculos aquí, como una vivienda, o un cónyuge o hijos que viven con usted en Canadá.",
+      "Tiene 19 años o más. Si es menor, debe tener (o haber tenido) cónyuge o pareja de hecho, o ser padre o madre y vivir con su hijo.",
+      "Usted y su cónyuge o pareja tienen un Número de Seguro Social (SIN). Si Service Canada no puede darle uno, la CRA explica cómo solicitarlo de todos modos con una nota adjunta al formulario RC151.",
+      "Lo que importa es la residencia fiscal, no su tipo de estatus migratorio. Residentes permanentes, personas protegidas y muchos estudiantes y trabajadores pueden calificar. Si no está seguro de ser residente, la CRA puede decidirlo con el formulario NR74."
+     ]
+    },
+    {
+     "h": "Cuánto puede recibir",
+     "p": "De julio de 2026 a junio de 2027, el máximo es de 679 $ al año para una persona sola, 890 $ para una pareja casada o de hecho y 234 $ por cada hijo menor de 19 años. El monto baja a medida que sube el ingreso familiar, y se paga en cuatro partes. Si su pago fuera menor de 50 $ por trimestre, la CRA paga todo el año de una vez en julio. Muchas provincias y territorios añaden sus propios pagos, como el Ontario Trillium Benefit o el crédito fiscal para bajos ingresos de Saskatchewan, y puede recibirlos automáticamente una vez inscrito en el CGEB."
+    },
+    {
+     "h": "Cómo solicitarlo",
+     "items": [
+      "Sin hijos: use el formulario RC151 en línea de la CRA. Es rápido y no necesita enviar nada por correo.",
+      "Con hijos menores de 19 años: solicite la Prestación Canadiense por Hijos (CCB) con el formulario RC66 o en CRA My Account (\"Apply for child benefits\"). La misma solicitud sirve para el CGEB, así que no necesita un RC151 aparte.",
+      "Con hijos, pero sin derecho a la CCB: imprima el RC151 en papel y envíelo por correo a su centro fiscal con un comprobante de nacimiento de cada hijo.",
+      "Solo una persona del hogar necesita solicitarlo.",
+      "Tenga a mano: la fecha en que entró a Canadá, su estado civil, su estatus migratorio y sus ingresos de todas las fuentes de hasta dos años antes de llegar, convertidos a dólares canadienses. No paga impuestos canadienses por el dinero ganado antes de convertirse en residente. La CRA lo usa solo para calcular sus beneficios."
+     ]
+    },
+    {
+     "h": "Prestación Canadiense por Hijos para familias recién llegadas",
+     "items": [
+      "La CCB es un pago mensual libre de impuestos por cada hijo menor de 18 años. Para la mayoría de las familias es el beneficio más grande.",
+      "De julio de 2025 a junio de 2026, el máximo fue de 7997 $ al año por cada hijo menor de 6 años y 6748 $ por cada hijo de 6 a 17 años. Los montos se ajustan por inflación cada julio.",
+      "Los residentes temporales pueden empezar a recibir la CCB en su 19.º mes en Canadá, si tienen un permiso válido y cumplen las demás reglas.",
+      "La CRA reporta demoras en el procesamiento de las solicitudes RC66, así que preséntela lo antes posible después de llegar."
+     ]
+    },
+    {
+     "h": "Fechas de pago",
+     "items": [
+      "El CGEB se paga el día 5 de julio, octubre, enero y abril. El próximo pago se espera el 5 de enero de 2027, y luego en abril de 2027.",
+      "La CCB se paga cada mes, normalmente alrededor del día 20. El pago de diciembre de 2026 llega antes, el 11 de diciembre.",
+      "Si una fecha de pago cae en fin de semana o feriado, se le paga el último día hábil anterior.",
+      "Inscríbase en el depósito directo de la CRA para que los pagos lleguen directo a su cuenta bancaria."
+     ]
+    },
+    {
+     "h": "Mantenga los pagos",
+     "items": [
+      "Presente una declaración de impuestos cada año, aunque no haya tenido ingresos. Si llegó en 2026, su primera declaración (de 2026) vence el 30 de abril de 2027. En Quebec, también declara ante Revenu Québec.",
+      "Las clínicas fiscales gratuitas pueden presentar una declaración sencilla por usted si sus ingresos son modestos.",
+      "Residentes temporales: envíen a la CRA su nuevo permiso antes de que venza el anterior, o sus pagos se detendrán.",
+      "Avise a la CRA cuando se mude, se case, se separe o tenga un bebé.",
+      "Cuidado con las estafas. La CRA no pide pagos con tarjetas de regalo ni criptomonedas, y no amenaza con arresto por mensaje de texto."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿El CGEB es lo mismo que el crédito de GST/HST? Sí. Lo reemplazó en julio de 2026. Si recibía el crédito, sus pagos continúan con el nuevo nombre.",
+      "¿Tengo que presentar una declaración de impuestos antes de recibirlo? No. Los recién llegados pueden solicitarlo con el RC151, o el RC66 para familias, antes de su primera declaración. Después, debe declarar cada año para seguir recibiéndolo.",
+      "Soy estudiante internacional. ¿Puedo recibir el CGEB? Posiblemente. Si es residente de Canadá a efectos fiscales y cumple las reglas de edad, puede solicitarlo con el RC151. Los estudiantes que mantienen fuertes vínculos en el extranjero quizá no cuenten como residentes.",
+      "¿Cuándo es el próximo pago del CGEB? Se espera el 5 de enero de 2027. Solicítelo pronto: la CRA le paga en la siguiente fecha programada después de procesar su solicitud.",
+      "¿El CGEB es imponible? No. El CGEB y la CCB están libres de impuestos, así que no los declara como ingresos."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Canada Groceries and Essentials Benefit (CRA)",
+     "cgeb"
+    ],
+    [
+     "Recién llegados a Canadá y la CRA",
+     "cra_newcomers"
+    ],
+    [
+     "Formulario RC151 para nuevos residentes",
+     "rc151"
+    ],
+    [
+     "Prestación Canadiense por Hijos (CCB)",
+     "ccb"
+    ],
+    [
+     "Formulario RC66 (prestaciones por hijos)",
+     "rc66"
+    ],
+    [
+     "Fechas de pago de beneficios",
+     "benefit_dates"
+    ],
+    [
+     "Clínicas fiscales gratuitas",
+     "taxhelp"
+    ]
+   ],
+   "short": "El Canada Groceries and Essentials Benefit (antes crédito de GST/HST) es dinero libre de impuestos para personas con ingresos bajos o modestos, y los recién llegados pueden solicitarlo antes de su primera declaración. Use el formulario RC151, o el RC66 para la Prestación Canadiense por Hijos si tiene hijos menores de 19 años."
+  },
+  "tfsa": {
+   "related": "money",
+   "title": "TFSA para recién llegados a Canadá: espacio de contribución, límite de 2027 y reglas | MapleSteps",
+   "desc": "Cómo funciona una Cuenta de Ahorro Libre de Impuestos (TFSA) para recién llegados: cuándo empieza su espacio, el límite de 7500 $ para 2027, retiros, multas por exceso y dónde abrir una.",
+   "h1": "TFSA para recién llegados a Canadá",
+   "sub": "Cuándo empieza su espacio de contribución, cuánto puede aportar en 2026 y 2027, y los errores que les cuestan dinero a los recién llegados",
+   "summary": "Una TFSA hace crecer sus ahorros libres de impuestos. Los recién llegados acumulan espacio solo desde el año en que se vuelven residentes. Cuánto puede aportar, cómo funcionan los retiros y cómo evitar la multa del 1 % mensual.",
+   "lead": "Una Cuenta de Ahorro Libre de Impuestos (TFSA) es una de las mejores herramientas para ahorrar en Canadá: los intereses, dividendos y ganancias que obtiene dentro de ella nunca pagan impuestos, y puede retirar dinero en cualquier momento. Pero los recién llegados a menudo calculan mal su espacio de contribución. Los canadienses nacidos aquí pueden tener más de 100 000 $ de espacio, mientras que usted empieza desde el año en que llegó. Así funciona para usted.",
+   "sections": [
+    {
+     "h": "Qué es una TFSA",
+     "items": [
+      "Una TFSA es una cuenta registrada que se abre en un banco, una cooperativa de crédito, una correduría en línea o una aseguradora. No es un tipo de inversión: dentro puede tener ahorros en efectivo, GIC, fondos mutuos, ETF, acciones y bonos.",
+      "Usted aporta dinero por el que ya pagó impuestos. Las contribuciones no se deducen de sus ingresos.",
+      "Todo lo que el dinero gana dentro de la TFSA está libre de impuestos, y los retiros también. No declara los ingresos de la TFSA en su declaración.",
+      "Los retiros no afectan los beneficios que dependen de sus ingresos, como la Prestación Canadiense por Hijos o el Canada Groceries and Essentials Benefit."
+     ]
+    },
+    {
+     "h": "Quién puede abrir una",
+     "items": [
+      "Es residente de Canadá a efectos fiscales. Para la mayoría de los recién llegados, esto empieza el día en que llegan y establecen vínculos aquí, como una vivienda, o un cónyuge o hijos que viven con usted.",
+      "Tiene 18 años o más. En las provincias y territorios donde la mayoría de edad es 19 (Columbia Británica, Nuevo Brunswick, Terranova y Labrador, Nueva Escocia, los Territorios del Noroeste, Nunavut y Yukón), solo puede abrir una TFSA a los 19, pero se le conserva el espacio del año en que cumplió 18.",
+      "Tiene un Número de Seguro Social (SIN) válido. Los residentes temporales con un SIN de la serie 9 pueden abrir una si son residentes fiscales.",
+      "Residentes permanentes, personas protegidas y muchos trabajadores y estudiantes pueden calificar. Lo que importa es la residencia fiscal, no su estatus migratorio."
+     ]
+    },
+    {
+     "h": "Cuánto puede aportar",
+     "items": [
+      "Su espacio empieza el año en que se convierte en residente de Canadá. No recibe espacio por los años anteriores a su llegada, aunque tenga más de 18 años.",
+      "En su primer año recibe el límite anual completo. No se reduce por haber llegado tarde en el año. Para 2026, el límite es de 7000 $.",
+      "La CRA anunció un límite de 7500 $ para 2027. Se suma a su espacio el 1 de enero de 2027.",
+      "El espacio no usado se acumula sin fecha límite. Si llegó en 2026 y no aportó nada, puede aportar 14 500 $ a partir del 1 de enero de 2027.",
+      "Las ganancias y pérdidas dentro de la cuenta no cambian su espacio, ni tampoco los cargos de la cuenta."
+     ]
+    },
+    {
+     "h": "Retiros y volver a aportar",
+     "items": [
+      "Puede retirar en cualquier momento, sin pagar impuestos.",
+      "El monto que retira se suma de nuevo a su espacio el 1 de enero del año siguiente, no de inmediato.",
+      "Ejemplo: aporta 7000 $ en 2026 y retira 3000 $ en diciembre. No puede volver a poner esos 3000 $ en diciembre. El 1 de enero de 2027 su espacio es de 3000 $ + 7500 $ = 10 500 $.",
+      "Mover dinero entre sus propias TFSA, por ejemplo de un banco a otro, no es un retiro si las instituciones hacen una transferencia directa. Si usted lo retira y lo vuelve a depositar, cuenta como una nueva contribución."
+     ]
+    },
+    {
+     "h": "La multa por exceso de contribución",
+     "items": [
+      "Si aporta más que su espacio, la CRA cobra un impuesto del 1 % mensual sobre el mayor monto excedente de cada mes, hasta que lo retire o un nuevo espacio lo cubra.",
+      "Este es el error más común de los recién llegados. Leen que \"el límite total de la TFSA es de 109 000 $\" y depositan mucho más que su espacio real, que solo cuenta los años desde su llegada.",
+      "El espacio es por persona, no por cuenta. Los depósitos en todas sus TFSA, en cualquier banco, cuentan juntos.",
+      "CRA My Account muestra su espacio al 1 de enero, según lo que reportan los bancos. No incluye los depósitos de este año, y los nuevos registros pueden tardar meses en aparecer. Lleve su propio registro sencillo de cada depósito y retiro.",
+      "Si aporta de más, retire el exceso lo antes posible y comuníquese con la CRA. Quizá deba presentar el formulario RC243."
+     ]
+    },
+    {
+     "h": "¿TFSA, RRSP o FHSA?",
+     "items": [
+      "TFSA: la más flexible. Buena para un fondo de emergencia y metas a mediano plazo, y puede usarla desde su primer año.",
+      "RRSP: las contribuciones reducen su ingreso imponible, pero su espacio se basa en los ingresos que ganó en Canadá el año anterior. La mayoría de los recién llegados tienen poco o ningún espacio en RRSP su primer año.",
+      "FHSA (Cuenta de Ahorro para la Primera Vivienda): si compra su primera vivienda (no ha vivido en una vivienda propia o de su cónyuge en el año actual ni en los cuatro anteriores), puede ahorrar 8000 $ al año, hasta 40 000 $ en total. Las contribuciones son deducibles, y los retiros para una primera vivienda que califique están libres de impuestos.",
+      "Muchos recién llegados empiezan con una TFSA para un fondo de emergencia de tres a seis meses de gastos, y luego agregan una FHSA o un RRSP cuando sus ingresos se estabilizan."
+     ]
+    },
+    {
+     "h": "Antes de abrir una",
+     "items": [
+      "Pregunte qué tendrá la cuenta. Una \"cuenta de ahorros TFSA\" con interés bajo es segura pero crece despacio. Los GIC inmovilizan su dinero por un plazo fijo. Los fondos y las acciones pueden perder valor.",
+      "Compare los cargos. Algunos fondos mutuos cobran un 2 % anual o más, lo que se lleva una gran parte de su crecimiento.",
+      "Los depósitos en una TFSA de un miembro de la CDIC están protegidos por separado hasta 100 000 $. Las inversiones como acciones y fondos no están cubiertas por la CDIC.",
+      "Si es ciudadano estadounidense, o sigue siendo residente fiscal de otro país, ese país puede gravar los ingresos de su TFSA. Pida asesoría antes de invertir.",
+      "Evite a quien le prometa rendimientos altos garantizados en una TFSA o le pida comprar criptomonedas por medio de él. Verifique que el asesor o la empresa esté registrado antes de invertir."
+     ]
+    },
+    {
+     "h": "Si se va de Canadá",
+     "items": [
+      "Puede conservar su TFSA, y los retiros siguen libres de impuestos en Canadá.",
+      "No recibe nuevo espacio por los años en que es no residente.",
+      "Las contribuciones hechas siendo no residente pagan un impuesto del 1 % mensual, así que deje de depositar antes de irse.",
+      "Su nuevo país puede gravar los ingresos generados en la cuenta."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "Llegué a Canadá en 2026. ¿Cuánto espacio de TFSA tengo? 7000 $ para 2026, el límite completo del año, siempre que tuviera 18 años o más y fuera residente. El 1 de enero de 2027 recibe otros 7500 $.",
+      "¿Puedo aportar los 109 000 $ completos como otros canadienses? No. Esa cifra es para quienes tenían 18 años y fueron residentes cada año desde 2009. Su espacio solo cuenta los años en que ha sido residente.",
+      "¿Se reduce el límite de la TFSA si llegué en diciembre? No. El límite anual no es proporcional. Recibe el monto completo del año en que se convirtió en residente.",
+      "¿Necesito presentar una declaración de impuestos para tener espacio de TFSA? El espacio se acumula declare o no, pero declarar cada año mantiene al día sus registros de la CRA y sus beneficios.",
+      "¿Los estudiantes o trabajadores internacionales pueden abrir una TFSA? Sí, si tienen 18 años o más, un SIN válido y son residentes de Canadá a efectos fiscales.",
+      "¿Qué pasa si aporto de más por error? La CRA cobra un 1 % mensual sobre el exceso. Retírelo de inmediato y siga las instrucciones de la CRA."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Cuenta de Ahorro Libre de Impuestos (CRA)",
+     "tfsa"
+    ],
+    [
+     "Antes de aportar a una TFSA (CRA)",
+     "tfsa_before"
+    ],
+    [
+     "CRA My Account",
+     "cra_myaccount"
+    ],
+    [
+     "Cuenta de Ahorro para la Primera Vivienda (CRA)",
+     "fhsa"
+    ],
+    [
+     "Seguro de depósitos (CDIC)",
+     "cdic"
+    ],
+    [
+     "Verifique si un asesor está registrado",
+     "csa_check"
+    ],
+    [
+     "Recién llegados a Canadá y la CRA",
+     "cra_newcomers"
+    ]
+   ],
+   "short": "Su espacio de TFSA empieza el año en que se convirtió en residente de Canadá, no en 2009: 7000 $ para 2026, y el espacio no usado se acumula. Aportar de más cuesta un 1 % al mes, así que revise su espacio en CRA My Account antes de depositar."
+  },
+  "winter-car": {
+   "related": "first-steps",
+   "title": "Cómo preparar su auto para su primer invierno canadiense (lista) | MapleSteps",
+   "desc": "Prepare su auto para el invierno canadiense: llantas de invierno y las reglas de Quebec y Columbia Británica, batería, líquidos, calentador de motor, kit de emergencia y consejos para manejar con seguridad.",
+   "h1": "Cómo preparar su auto para su primer invierno canadiense",
+   "sub": "Llantas de invierno, una revisión, un kit de emergencia y las reglas que debe conocer",
+   "summary": "Una lista sencilla de llantas de invierno, batería, líquidos y kit de emergencia, más las leyes sobre llantas de invierno de Quebec y Columbia Británica.",
+   "lead": "Manejar en un invierno canadiense es muy distinto de manejar donde vienen la mayoría de los recién llegados. La nieve, el hielo, los días cortos y las temperaturas muy bajo cero son duros para los autos y los conductores. Unos pasos en otoño hacen mucho más seguro manejar en invierno, y en algunas provincias son obligatorios.",
+   "sections": [
+    {
+     "h": "Llantas de invierno: el paso más importante",
+     "p": "Las llantas de invierno se mantienen blandas con el frío y se agarran mucho mejor a la nieve y el hielo que las de todas las estaciones. Busque el símbolo de la montaña de tres picos con un copo de nieve en el costado de la llanta. Póngalas cuando la temperatura se mantenga alrededor de 7 °C o menos, normalmente desde finales de octubre o noviembre, y use cuatro llantas iguales, no dos.",
+     "items": [
+      "Quebec: las llantas de invierno son obligatorias por ley en autos registrados en Quebec del 1 de diciembre al 15 de marzo, y hay multas",
+      "Columbia Británica: se exigen llantas de invierno o cadenas en la mayoría de las carreteras del 1 de octubre al 31 de marzo, o hasta el 30 de abril en rutas de montaña y de mucha nieve",
+      "Otras provincias: no son obligatorias por ley, pero se recomiendan mucho",
+      "Ontario: las aseguradoras deben ofrecer un descuento si usa llantas de invierno, así que pregunte a su aseguradora",
+      "Muchos talleres de llantas guardan su otro juego por un pequeño cargo"
+     ]
+    },
+    {
+     "h": "Una revisión rápida en otoño",
+     "items": [
+      "Batería: el frío es la causa más común de que un auto no arranque. Hágala revisar gratis en muchos talleres y cámbiela si está débil o tiene más de 4 o 5 años",
+      "Líquido limpiaparabrisas: use líquido de invierno apto para -40 °C. El de verano se congela y no podrá ver",
+      "Limpiaparabrisas: cambie las plumas gastadas; las de invierno resisten mejor el hielo",
+      "Anticongelante (refrigerante): verifique que proteja hasta las temperaturas de su zona",
+      "Luces: asegúrese de que todas funcionen, porque los días son cortos",
+      "Presión de las llantas: baja cuando baja la temperatura, así que revísela una vez al mes"
+     ]
+    },
+    {
+     "h": "Calentadores de motor y arranque en frío",
+     "p": "En las Praderas, el norte de Ontario y otros lugares muy fríos, muchos autos tienen un calentador de motor (block heater): un pequeño calefactor que se conecta a un enchufe exterior. Conectarlo unas horas antes de salir en días de unos -15 °C o menos ayuda a que el auto arranque. Muchos estacionamientos de edificios y trabajos tienen enchufes para esto. Los arrancadores remotos también son populares, pero revise las reglas de su ciudad sobre dejar el motor encendido."
+    },
+    {
+     "h": "Su kit de emergencia de invierno",
+     "p": "Si se queda atascado, puede esperar mucho tiempo ayuda en el frío. Lleve esto en su auto todo el invierno:",
+     "items": [
+      "Raspador de hielo, cepillo para nieve y una pala pequeña",
+      "Una manta abrigada, y gorro, mitones y calcetines de repuesto",
+      "Cables para pasar corriente",
+      "Arena, sal o arena para gatos para ayudar a que las llantas agarren",
+      "Linterna con pilas de repuesto y un cargador de teléfono",
+      "Agua y comida que no se eche a perder, como barras de granola"
+     ]
+    },
+    {
+     "h": "Manejar con seguridad en nieve y hielo",
+     "items": [
+      "Quite toda la nieve y el hielo de su auto antes de manejar: ventanas, luces, techo y cofre. La nieve que sale volando del techo puede cegar a otros conductores, y pueden multarle",
+      "Reduzca la velocidad y deje mucha más distancia con el auto de adelante. Frenar sobre hielo puede tomar varias veces más",
+      "Frene, gire y acelere con suavidad. Si empieza a derrapar, mire y gire hacia donde quiere ir",
+      "Cuidado con el hielo negro (black ice), una capa delgada y transparente difícil de ver, sobre todo en puentes y zonas con sombra",
+      "Mantenga el tanque de gasolina al menos a la mitad",
+      "Revise el tiempo y el estado de las carreteras antes de viajes largos, y quédese en casa durante una tormenta si puede"
+     ]
+    },
+    {
+     "h": "Si se queda atascado o se sale del camino",
+     "p": "Quédese en su auto: le protege del frío y facilita que le encuentren. Llame al 911 en una emergencia, o a su número de asistencia en carretera. Encienda el motor unos 10 minutos cada hora para mantenerse caliente, abra un poco una ventana y mantenga el tubo de escape libre de nieve para que no entren gases peligrosos al auto."
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Las llantas de todas las estaciones bastan para un invierno canadiense? Funcionan mal por debajo de unos 7 °C y sobre nieve y hielo. En Quebec no son legales en invierno. Las llantas \"all-weather\" con el símbolo de montaña y copo de nieve son una opción intermedia.",
+      "¿Cuánto cuestan las llantas de invierno? El precio depende del tamaño de sus llantas. Comprarlas con rines cuesta más al principio, pero cambiarlas cada temporada sale más barato.",
+      "¿Cuándo debo reservar el cambio de llantas? Pronto: los talleres se llenan después de la primera nevada, a menudo con esperas de una semana o más.",
+      "Mi licencia es de otro país. ¿Puedo manejar en invierno? Sí, si su licencia es válida en su provincia, pero vaya despacio al principio. Algunas escuelas de manejo ofrecen clases cortas de manejo invernal."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Reglas de llantas de invierno (SAAQ, Quebec)",
+     "saaq_winter"
+    ],
+    [
+     "Requisitos de llantas de invierno y cadenas (Columbia Británica)",
+     "bc_wintertires"
+    ],
+    [
+     "Pronóstico del tiempo (Gobierno de Canadá)",
+     "weather"
+    ],
+    [
+     "211: servicios comunitarios locales",
+     "211"
+    ]
+   ],
+   "short": "Ponga cuatro llantas de invierno cuando la temperatura se mantenga alrededor de 7 °C o menos: son obligatorias por ley en Quebec del 1 de diciembre al 15 de marzo, y en la mayoría de las carreteras de Columbia Británica desde el 1 de octubre. Haga una revisión en otoño, lleve un kit de emergencia y, si se queda atascado, quédese en su auto."
+  },
+  "never-pay-for": {
+   "related": "first-steps",
+   "title": "Lo que los recién llegados a Canadá nunca deberían pagar: servicios gratuitos y estafas | MapleSteps",
+   "desc": "Ayuda gratuita por la que los recién llegados pagan por error: servicios de establecimiento, clases de idiomas, su SIN y clínicas fiscales. Además, la nueva multa de 5000 $ por asesoría migratoria sin licencia y cómo detectar falsas exigencias de IRCC y la CRA.",
+   "h1": "Lo que los recién llegados nunca deberían pagar",
+   "sub": "Servicios gratuitos del gobierno que algunos aún cobran a los recién llegados, quién puede cobrar legalmente por asesoría migratoria y las solicitudes de pago que siempre son estafa",
+   "summary": "La ayuda de establecimiento, las clases de idiomas, su SIN y las declaraciones de impuestos sencillas son gratuitas. Esto es lo que nunca necesita pagar, quién puede cobrar legalmente por asesoría migratoria y cómo detectar falsas exigencias de IRCC y la CRA.",
+   "lead": "En sus primeros meses en Canadá, mucha gente le ofrecerá ayuda a cambio de dinero: con trámites, un empleo, sus impuestos o su expediente de inmigración. Parte de esa ayuda es real. Pero mucho de lo que pagan los recién llegados lo ofrece gratis el gobierno o una organización financiada por él, y algunos \"servicios\" son estafas. Desde el 28 de octubre de 2026, también se puede multar a quien dé asesoría migratoria pagada sin licencia. Esto es lo que no debería pagar.",
+   "sections": [
+    {
+     "h": "Ayuda gratuita para establecerse",
+     "items": [
+      "Las organizaciones de establecimiento financiadas por el gobierno ayudan a los recién llegados sin costo. IRCC las llama \"servicios gratuitos\" que le dan las herramientas y los contactos que necesita para establecerse.",
+      "Incluyen clases de idiomas, ayuda para encontrar empleo, contactos con la comunidad, ayuda para que reconozcan sus credenciales extranjeras y apoyo como cuidado infantil, transporte y traducción mientras usa los servicios.",
+      "Fuera de Quebec, puede usarlos si es residente permanente (incluidos los refugiados reasentados), está aprobado para la residencia permanente, es persona protegida o está en algunos programas temporales como el Programa de Inmigración del Atlántico o el Programa de Inmigración Rural y del Norte. Quebec tiene sus propios servicios para recién llegados.",
+      "Encuentre una organización cerca de usted con el buscador de servicios para recién llegados de IRCC. Muchas ofrecen ayuda en su idioma.",
+      "Si alguien le pide dinero por inscribirle en clases de idiomas, explicarle cómo encontrar vivienda o escribir un currículum básico, pregunte primero en una organización de establecimiento local: a menudo la misma ayuda es gratuita."
+     ]
+    },
+    {
+     "h": "Documentos y tarifas del gobierno",
+     "items": [
+      "Número de Seguro Social (SIN): Service Canada dice que no hay ningún cargo por solicitar un SIN. Puede solicitarlo en línea, en persona en una oficina de Service Canada o por correo.",
+      "Las tarifas del gobierno, como las de procesamiento de IRCC, se pagan al gobierno, no a un agente. IRCC dice que sus tarifas son las mismas si solicita en Canadá o en el extranjero, y puede pagarlas en línea.",
+      "Algunos documentos sí tienen una tarifa oficial, como el pasaporte, la licencia de conducir o la evaluación de credenciales. Revise la tarifa en el sitio web oficial y pague directamente a la oficina del gobierno o a la organización oficial, no a un intermediario.",
+      "Su tarjeta de salud provincial la emite su provincia. Solicítela directamente a la provincia; nuestro artículo sobre la tarjeta de salud explica cómo."
+     ]
+    },
+    {
+     "h": "Impuestos: clínicas fiscales gratuitas",
+     "items": [
+      "A través del Programa Comunitario de Voluntarios en Materia de Impuestos, la CRA y organizaciones comunitarias ofrecen clínicas fiscales gratuitas en todo Canadá donde voluntarios presentan su declaración por usted.",
+      "Son para personas con ingresos modestos y una situación fiscal sencilla. Los límites de ingreso familiar sugeridos por la CRA son 40 000 $ para una persona, 55 000 $ para dos, 60 000 $ para tres, 65 000 $ para cuatro y 70 000 $ para cinco, más 5000 $ por cada persona adicional. Las clínicas pueden ajustarlos.",
+      "Una situación fiscal sencilla significa no tener ingresos, o tener ingresos solo de un empleo, pensiones, beneficios, RRSP, becas o intereses menores de 1200 $. Las clínicas en general no preparan declaraciones con ingresos de trabajo independiente, alquileres, ganancias de capital ni ingresos del extranjero.",
+      "Lleve una identificación con foto, su SIN, sus comprobantes fiscales y sus recibos.",
+      "Desconfíe de quien le prometa beneficios por los meses anteriores a su llegada a Canadá. IRCC advierte que eso es incorrecto."
+     ]
+    },
+    {
+     "h": "Asesoría migratoria: quién puede cobrarle",
+     "items": [
+      "Mucha gente presenta su solicitud a IRCC por su cuenta. Si paga a alguien para que le asesore o le represente, IRCC dice que debe tener licencia: un consultor de inmigración, un abogado o, en Quebec, un notario.",
+      "Desde el 28 de octubre de 2026, IRCC puede multar con 5000 $ a cualquiera que dé asesoría o representación migratoria pagada sin autorización. Dar a sabiendas información falsa o engañosa en la solicitud de alguien puede acarrear una multa de 15 000 $.",
+      "Las multas pueden subir por infracciones repetidas, hasta 1,5 millones de dólares en total. IRCC prevé publicar en 2027 un registro público de representantes sancionados.",
+      "Verifique que un representante esté autorizado antes de pagarle nada.",
+      "IRCC dice que nadie puede garantizarle un empleo, una visa ni la residencia permanente. Aléjese de quien le prometa algo así a cambio de dinero."
+     ]
+    },
+    {
+     "h": "Empleo: no debería pagar para que le contraten",
+     "items": [
+      "Si trabaja en Canadá como trabajador extranjero temporal, las reglas federales desde 2022 dicen que los empleadores no pueden cobrarle, ni descontarle, tarifas de reclutamiento, tarifas de la Evaluación del Impacto en el Mercado Laboral (LMIA) ni tarifas de cumplimiento del empleador. También deben asegurarse de que sus reclutadores no le cobren.",
+      "Usted sí paga sus propias tarifas del gobierno, por ejemplo por un permiso de trabajo o una visa de residente temporal.",
+      "En Ontario, un reclutador no puede cobrar ninguna tarifa a un extranjero, ni siquiera por un servicio \"opcional\", cuando la persona busca trabajo mediante un programa de inmigración o de trabajadores extranjeros temporales. Otras provincias tienen sus propias reglas.",
+      "Job Bank, el sitio de empleo del Gobierno de Canadá, es gratuito, y las organizaciones de establecimiento ofrecen ayuda gratuita para buscar trabajo.",
+      "Una oferta para venderle un empleo \"garantizado\", una LMIA o una carta de oferta de empleo es una señal de alerta."
+     ]
+    },
+    {
+     "h": "Solicitudes de pago que siempre son estafa",
+     "items": [
+      "Los empleados de IRCC nunca le pedirán depositar dinero en una cuenta bancaria personal, apurarle a pagar tarifas ni pagar con tarjetas de crédito prepagadas, tarjetas de regalo, Western Union o MoneyGram.",
+      "IRCC nunca le amenazará con arresto o deportación por tarifas impagas, ni le prometerá que su expediente será aprobado si envía más dinero.",
+      "La CRA no exige pagos inmediatos por Interac e-Transfer, criptomonedas, tarjetas de crédito prepagadas ni tarjetas de regalo, y no envía reembolsos por e-Transfer ni por mensaje de texto.",
+      "La CRA no le contacta por WhatsApp, Facebook Messenger ni otra mensajería instantánea. Solo envía mensajes de texto con códigos de inicio de sesión si usted eligió esa opción. Nunca cobra por hablar con un agente.",
+      "Si tiene dudas, cuelgue y llame a la agencia al número de su sitio web oficial."
+     ]
+    },
+    {
+     "h": "Cómo denunciar una estafa",
+     "items": [
+      "Denúnciela al Centro Canadiense Antifraude en línea o por teléfono al 1-888-495-8501 (de lunes a viernes, de 10:00 a 16:45, hora del Este). Denunciar ayuda aunque no haya perdido dinero.",
+      "Si perdió dinero o compartió información personal, comuníquese lo antes posible con la policía local y con su banco.",
+      "Reenvíe los mensajes de texto fraudulentos al 7726.",
+      "También puede denunciar fraudes de inmigración a IRCC en su página sobre fraude."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Tengo que pagar por los servicios de establecimiento en Canadá? No. Los servicios financiados por el gobierno, como las clases de idiomas, la ayuda para buscar empleo y los contactos comunitarios, son gratuitos para los recién llegados que cumplen los requisitos.",
+      "¿Cuánto cuesta un Número de Seguro Social? Nada. No hay ningún cargo por solicitar un SIN.",
+      "¿Alguien sin licencia puede cobrarme por asesoría migratoria? No. Los asesores pagados deben ser consultores con licencia, abogados o notarios de Quebec. Desde el 28 de octubre de 2026, la asesoría pagada no autorizada puede acarrear una multa de 5000 $.",
+      "¿Mi empleador puede hacerme pagar mi LMIA? No. Los empleadores no pueden cobrar a los trabajadores extranjeros temporales la LMIA ni tarifas de reclutamiento, ni descontarlas de su sueldo.",
+      "¿Dónde pueden hacerme la declaración de impuestos gratis? En una clínica fiscal gratuita, si tiene ingresos modestos y una situación fiscal sencilla.",
+      "Alguien de la \"CRA\" me pidió pagar con tarjetas de regalo. ¿Es real? No. La CRA no exige pagos con tarjetas de regalo, tarjetas de crédito prepagadas ni criptomonedas. Cuelgue y denúncielo."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Fraudes dirigidos a recién llegados (IRCC)",
+     "fraud_newcomers"
+    ],
+    [
+     "Nuevas multas para representantes no autorizados (IRCC, octubre de 2026)",
+     "rep_penalties"
+    ],
+    [
+     "Servicios gratuitos para recién llegados (IRCC)",
+     "newcomer_services"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ],
+    [
+     "Solicitar un SIN (Service Canada)",
+     "sin_apply"
+    ],
+    [
+     "Clínicas fiscales gratuitas (CRA)",
+     "tax_clinics"
+    ],
+    [
+     "Cómo reconocer una estafa de la CRA",
+     "cra_scam"
+    ],
+    [
+     "Denunciar un fraude (Centro Canadiense Antifraude)",
+     "cafc"
+    ],
+    [
+     "Tarifas de reclutamiento y trabajadores extranjeros temporales (ESDC)",
+     "tfw_fees"
+    ]
+   ],
+   "short": "Los servicios de establecimiento, las clases de idiomas, el Número de Seguro Social y las clínicas fiscales gratuitas no cuestan nada, así que no pague a un agente por ellos. Solo los consultores con licencia, los abogados o los notarios de Quebec pueden cobrar por asesoría migratoria, e IRCC y la CRA nunca piden pagos con tarjetas de regalo, criptomonedas ni en una cuenta personal."
+  },
+  "public-transit": {
+   "related": "cities",
+   "title": "Transporte público en Canadá para recién llegados: tarifas, tarjetas y descuentos por ciudad | MapleSteps",
+   "desc": "Cómo usar el autobús, el metro y el tren en Toronto, Montreal, Vancouver, Calgary, Edmonton y Ottawa: tarjetas PRESTO, OPUS, Compass y Arc, pago sin contacto, topes de tarifa y descuentos para personas de bajos ingresos.",
+   "h1": "Transporte público en Canadá: guía para recién llegados",
+   "sub": "Cómo pagar, qué tarjeta conseguir y cómo viajar por menos en las grandes ciudades",
+   "summary": "Tarjetas, pago sin contacto, viajes gratis para niños y descuentos para bajos ingresos en seis grandes ciudades.",
+   "short": "En la mayoría de las grandes ciudades canadienses puede pagar acercando una tarjeta de crédito o débito sin contacto, pero una tarjeta de transporte recargable (PRESTO, OPUS, Compass o Arc) suele costar menos y es necesaria para los descuentos. Los niños de 12 años o menos viajan gratis en Toronto y Vancouver, y Toronto, Ottawa, Calgary y Edmonton tienen descuentos para personas de bajos ingresos.",
+   "lead": "Para muchos recién llegados, el autobús, el metro o el tren es la forma principal de ir al trabajo, a la escuela y a las citas. Cada ciudad tiene su propio sistema, con su tarjeta y sus precios, pero funcionan de forma parecida. Esto es lo que debe saber antes de su primer viaje.",
+   "sections": [
+    {
+     "h": "Cómo funciona el transporte",
+     "items": [
+      "La mayoría de las ciudades tienen autobuses y una línea de tren: el metro en Toronto y Montreal, el SkyTrain en Vancouver, el CTrain en Calgary, el LRT en Edmonton y el O-Train en Ottawa",
+      "Paga una vez y recibe un transbordo válido por un tiempo determinado, para cambiar de autobús o de tren sin volver a pagar",
+      "En muchas líneas no hay torniquetes, pero hay inspectores que verifican que pagó, y viajar sin pagar puede costarle una multa",
+      "Aplicaciones gratuitas como Transit o Google Maps muestran rutas y horarios en tiempo real, y cada empresa de transporte tiene su propio planificador de viajes"
+     ]
+    },
+    {
+     "h": "Formas de pagar",
+     "items": [
+      "Pago sin contacto: en Toronto, Vancouver, Ottawa y Edmonton puede acercar al lector una tarjeta de crédito, de débito o su teléfono",
+      "Una tarjeta de transporte recargable: le carga dinero o un pase. Suele ser necesaria para las tarifas de jóvenes, personas mayores, estudiantes y bajos ingresos",
+      "Efectivo: la mayoría de los autobuses aceptan la tarifa exacta en monedas, pero los conductores no dan cambio",
+      "Tope de tarifa: en varias ciudades, cuando ya pagó cierto monto en un día o un mes, el resto de sus viajes de ese período son gratis, siempre que use la misma tarjeta o teléfono cada vez"
+     ]
+    },
+    {
+     "h": "Ciudad por ciudad",
+     "items": [
+      "Toronto (TTC): pague con una tarjeta PRESTO, que cuesta 4 $, o acerque una tarjeta de débito o crédito. Se aplica automáticamente un transbordo de dos horas y, desde septiembre de 2026, viaja gratis después de 47 viajes pagados en un mes calendario. Los niños de 12 años o menos viajan gratis",
+      "Montreal (STM): necesita una tarjeta OPUS. Puede recargarla en su teléfono con la aplicación Chrono. Los niños de 11 años o menos viajan gratis con un adulto que paga",
+      "Vancouver (TransLink): la tarjeta Compass tiene un depósito reembolsable de 6 $ y da tarifas más baratas que pagar con tarjeta bancaria. También puede acercar una tarjeta de crédito o débito sin contacto. Los niños de 12 años o menos viajan gratis",
+      "Calgary (Calgary Transit): compre boletos y pases en la aplicación My Fare, en tiendas o en máquinas expendedoras",
+      "Edmonton (ETS): use una tarjeta Arc o, desde diciembre de 2025, acerque una tarjeta de crédito o débito. Hay topes de tarifa diarios y mensuales",
+      "Ottawa (OC Transpo): pague con una tarjeta Presto o acerque una tarjeta de débito, de crédito o su teléfono. Nunca le cobran más que un pase diario (DayPass) en un día"
+     ]
+    },
+    {
+     "h": "Descuentos si tiene bajos ingresos",
+     "items": [
+      "Toronto: el programa Fair Pass Transit Discount baja la tarifa de adulto de la TTC de 3,30 $ a 2,10 $ en su tarjeta PRESTO",
+      "Ottawa: EquiPass da una tarifa reducida en una tarjeta Presto. Se solicita en persona o por correo",
+      "Calgary: el pase mensual para bajos ingresos cuesta 6,30 $, 44,10 $ o 63 $ al mes en 2026, según sus ingresos. Se solicita por medio del programa Fair Entry",
+      "Edmonton: el Ride Transit Program ofrece una tarjeta Arc de costo reducido a personas de bajos ingresos",
+      "La mayoría de las ciudades también tienen tarifas más baratas para jóvenes, personas mayores y estudiantes postsecundarios, así que pregunte en su institución por un pase estudiantil (U-Pass)"
+     ]
+    },
+    {
+     "h": "Consejos para sus primeras semanas",
+     "items": [
+      "Acerque solo la tarjeta con la que quiere pagar. Si acerca toda la billetera, se puede cobrar a la tarjeta equivocada",
+      "Use la misma tarjeta o el mismo teléfono en cada viaje, para que cuenten sus transbordos y topes de tarifa",
+      "Registre su tarjeta de transporte en línea, para recuperar su saldo si la pierde",
+      "En invierno, salga con más tiempo: los autobuses pueden retrasarse con la nieve, y esperará afuera en la parada",
+      "Las agencias de establecimiento suelen ayudar a los recién llegados a solicitar descuentos de transporte. Llame al 211 para encontrar una cerca de usted"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Puedo usar la tarjeta de crédito de mi país? A menudo sí, si es sin contacto. Su banco puede cobrar una comisión por transacción en el extranjero en cada viaje, así que una tarjeta de transporte local o una tarjeta de débito canadiense suele ser más barata.",
+      "¿Mis hijos necesitan tarjeta? Los niños pequeños viajan gratis en la mayoría de las ciudades, pero los mayores necesitan su propio boleto. Revise las reglas de su ciudad.",
+      "¿Es más barato comprar un pase mensual? Si viaja todos los días laborables, por lo general sí. Donde hay tope de tarifa, obtiene el mismo ahorro automáticamente usando siempre la misma tarjeta.",
+      "¿Puedo usar una tarjeta en otra ciudad? No. Cada región tiene su propia tarjeta, aunque PRESTO funciona en toda el área de Toronto y en Ottawa."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Tarifas y pases de la TTC (Toronto)",
+     "ttc_fares"
+    ],
+    [
+     "Fair Pass Transit Discount (Toronto)",
+     "fairpass"
+    ],
+    [
+     "Tarifas de la STM (Montreal)",
+     "stm_fares"
+    ],
+    [
+     "Tarjeta Compass (TransLink, Vancouver)",
+     "translink_compass"
+    ],
+    [
+     "Pase mensual para bajos ingresos (Calgary)",
+     "calgary_lowincome"
+    ],
+    [
+     "Tarjeta Arc (Edmonton)",
+     "ets_arc"
+    ],
+    [
+     "Tarifas de OC Transpo (Ottawa)",
+     "octranspo_fares"
+    ],
+    [
+     "211: servicios comunitarios locales",
+     "211"
+    ]
+   ]
+  },
+  "bank-account-permit": {
+   "related": "money",
+   "title": "Abrir una cuenta bancaria con permiso de trabajo o de estudios en Canadá | MapleSteps",
+   "desc": "Los trabajadores extranjeros temporales y los estudiantes internacionales pueden abrir una cuenta bancaria canadiense. La identificación que necesita, si necesita un SIN, los GIC para estudiantes, las tarjetas de crédito y qué hacer cuando termina su permiso.",
+   "h1": "Abrir una cuenta bancaria con permiso de trabajo o de estudios",
+   "sub": "Sus derechos, los documentos que necesita, los GIC para estudiantes y qué cambia cuando termina su permiso",
+   "summary": "Trabajadores temporales y estudiantes: la identificación necesaria, las reglas del SIN, los GIC, las tarjetas de crédito y la salida de Canadá.",
+   "short": "Tiene derecho a abrir una cuenta bancaria en Canadá con una identificación válida, aunque tenga un permiso de trabajo o de estudios y no tenga empleo ni dinero para depositar. El Número de Seguro Social (SIN) no se necesita para una cuenta básica, solo para una que genera intereses.",
+   "lead": "No necesita ser residente permanente para tener una cuenta en Canadá. Los trabajadores extranjeros temporales y los estudiantes internacionales pueden abrir una cuenta, recibir su sueldo por depósito directo y crear un historial de crédito. Esto es lo que debe llevar y lo que debe vigilar.",
+   "sections": [
+    {
+     "h": "Su derecho a una cuenta",
+     "items": [
+      "La ley canadiense le da derecho a abrir una cuenta bancaria personal en un banco si puede demostrar su identidad",
+      "Puede abrir una aunque no tenga trabajo, no tenga dinero para depositar de inmediato o haya estado en quiebra",
+      "Un banco solo puede negarse en casos limitados, como una identificación falsa o un fraude anterior contra ese banco",
+      "Si un banco se niega, pida el motivo por escrito y comuníquese con la Agencia del Consumidor en Materia Financiera de Canadá (FCAC)"
+     ]
+    },
+    {
+     "h": "Qué llevar",
+     "items": [
+      "Su pasaporte",
+      "Su permiso de trabajo o de estudios",
+      "Un comprobante de su dirección en Canadá, como un contrato de alquiler, si lo tiene. Si no, una carta de una agencia de establecimiento puede ayudar",
+      "Su SIN, si ya lo tiene. Los residentes temporales reciben un SIN que empieza con 9, y los bancos lo aceptan"
+     ]
+    },
+    {
+     "h": "¿Necesita un SIN?",
+     "items": [
+      "No, no para una cuenta corriente básica que no paga intereses",
+      "Sí, para cuentas que generan intereses, como las de ahorro, porque el banco debe declarar los intereses a la Agencia de Ingresos de Canadá",
+      "Su empleador necesitará su SIN para pagarle, así que solicítelo en Service Canada poco después de llegar. Es gratis"
+     ]
+    },
+    {
+     "h": "Para estudiantes: GIC y prueba de fondos",
+     "items": [
+      "Para obtener un permiso de estudios, debe demostrar que puede pagar la matrícula, el costo de vida y el viaje sin trabajar en Canadá",
+      "Para solicitudes presentadas a partir del 1 de septiembre de 2026, el monto de costo de vida para un estudiante soltero que estudia fuera de Quebec es de 23 448 $. Quebec tiene sus propios montos",
+      "Un certificado de inversión garantizada (GIC) de una institución financiera canadiense participante es una forma aceptada de demostrar este dinero. Su banco le abre una cuenta y le entrega el dinero según las condiciones del GIC",
+      "Lea las condiciones antes de comprar uno: cargos, cómo se le entrega el dinero y cómo recuperarlo si le niegan el permiso"
+     ]
+    },
+    {
+     "h": "Ofertas para recién llegados y cargos",
+     "items": [
+      "Muchos bancos tienen paquetes para estudiantes internacionales o trabajadores temporales, pero algunas ofertas son solo para residentes permanentes. Verifique quién califica antes de inscribirse",
+      "Los períodos gratuitos terminan. Anote cuándo termina su oferta y cuál será el cargo mensual después",
+      "La mayoría de los grandes bancos deben ofrecer una cuenta de bajo costo por 4 $ al mes o menos, así que pídala si los cargos son un problema"
+     ]
+    },
+    {
+     "h": "Tarjetas de crédito",
+     "items": [
+      "Los bancos suelen dar a los residentes temporales una tarjeta de crédito con un límite bajo, o una que vence cuando termina su permiso",
+      "Si se la niegan, una tarjeta de crédito garantizada, respaldada por un depósito, es una buena forma de empezar un historial de crédito",
+      "Pague el saldo completo a tiempo cada mes: un buen historial le ayuda a alquilar, conseguir un plan de teléfono y, más adelante, obtener préstamos"
+     ]
+    },
+    {
+     "h": "Cuando su permiso cambia o termina",
+     "items": [
+      "Entregue a su banco su nuevo permiso cuando lo renueve o se convierta en residente permanente, para que su cuenta no quede restringida",
+      "Si se va de Canadá, avise a su banco. Por lo general puede mantener la cuenta abierta, pero las reglas y los cargos para no residentes son distintos, y algunos productos, como la TFSA, tienen reglas fiscales para no residentes",
+      "Pague su tarjeta de crédito antes de irse y cierre las cuentas que no usará"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Puedo abrir una cuenta antes de llegar? Algunos bancos le permiten empezar en línea desde el extranjero, pero normalmente debe mostrar su identificación en persona o por video después de llegar.",
+      "¿Mi dinero está protegido? Los depósitos en instituciones miembro están asegurados por la Corporación Canadiense de Seguro de Depósitos (CDIC), hasta 100 000 $ por categoría y por institución, sin importar su estatus.",
+      "¿Puedo enviar dinero a mi país desde mi cuenta canadiense? Sí. Compare las transferencias bancarias con los servicios autorizados de envío de dinero, porque el tipo de cambio suele ser el mayor costo."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Abrir una cuenta bancaria (FCAC)",
+     "fcac_open"
+    ],
+    [
+     "Número de Seguro Social (Service Canada)",
+     "sin"
+    ],
+    [
+     "Permiso de estudios: prueba de apoyo financiero (IRCC)",
+     "ircc_funds"
+    ],
+    [
+     "Cuentas de bajo costo y sin costo (FCAC)",
+     "lowcost"
+    ],
+    [
+     "Seguro de depósitos (CDIC)",
+     "cdic"
+    ]
+   ]
+  },
+  "quebec-parental-leave": {
+   "related": "work",
+   "title": "Licencia parental en Quebec (RQAP / QPIP) para recién llegados: quién califica y cuánto recibe | MapleSteps",
+   "desc": "Cómo funciona el Régimen de Seguro Parental de Quebec para recién llegados: la regla de los 2000 $, el régimen básico o especial, las semanas de maternidad, paternidad y parentales, los máximos de 2026 y cómo solicitarlo.",
+   "h1": "Licencia parental en Quebec (RQAP): guía para recién llegados",
+   "sub": "Quién califica, los dos regímenes, cuánto recibe en 2026 y cómo solicitarlo",
+   "summary": "El seguro parental de Quebec: requisitos, régimen básico o especial, montos de 2026 y cómo solicitarlo.",
+   "short": "Si vive en Quebec y ganó al menos 2000 $ de ingresos asegurables en el año anterior al inicio de sus prestaciones, el Régimen de Seguro Parental de Quebec (QPIP, o RQAP en francés) le paga mientras está sin trabajar por un nacimiento o una adopción. Usted elige entre un régimen básico más largo (70 % y luego 55 % de sus ingresos) y un régimen especial más corto (75 %).",
+   "lead": "Quebec tiene su propio régimen de prestaciones parentales en lugar de las prestaciones de maternidad y parentales del Seguro de Empleo federal. Es uno de los más generosos de América del Norte, y los recién llegados que trabajan en Quebec, incluidos muchos titulares de permisos de trabajo, pueden calificar. Así funciona.",
+   "sections": [
+    {
+     "h": "Quién puede recibirlo",
+     "items": [
+      "Vive en Quebec el día en que empiezan sus prestaciones",
+      "Ganó al menos 2000 $ de ingresos asegurables durante el período de referencia, normalmente las 52 semanas antes del inicio de sus prestaciones, sin importar cuántas horas trabajó",
+      "Pagó o debe cotizaciones al QPIP o al Seguro de Empleo durante ese período. Se descuentan de su sueldo",
+      "Dejó de trabajar, o sus ingresos semanales habituales bajaron al menos un 40 %",
+      "Los ingresos ganados fuera de Canadá no cuentan, así que los recién llegados normalmente deben haber trabajado antes en Canadá"
+     ]
+    },
+    {
+     "h": "Dos regímenes: básico o especial",
+     "p": "Antes de su primer pago, usted y el otro progenitor eligen un régimen, y la elección se aplica a ambos.",
+     "items": [
+      "Régimen básico (más largo): maternidad 18 semanas al 70 %, paternidad 5 semanas al 70 % y 32 semanas parentales compartibles, las primeras 7 al 70 % y las 25 siguientes al 55 %",
+      "Régimen especial (más corto, más alto): maternidad 15 semanas al 75 %, paternidad 3 semanas al 75 % y 25 semanas parentales compartibles al 75 %",
+      "Bonificación por compartir: si cada progenitor recibe al menos 8 semanas compartibles en el régimen básico, obtienen 4 semanas más al 55 %. En el régimen especial, son 3 semanas más al 75 % cuando cada progenitor ha recibido 6 semanas",
+      "Las semanas de maternidad son solo para la persona que da a luz, y las de paternidad solo para el otro progenitor. Las semanas parentales se pueden compartir"
+     ]
+    },
+    {
+     "h": "Cuánto recibe en 2026",
+     "items": [
+      "Las prestaciones son un porcentaje de su ingreso semanal asegurable promedio, normalmente de las últimas 26 semanas de su período de referencia",
+      "Los ingresos se cuentan hasta un máximo de 103 000 $ al año en 2026, así que la prestación semanal más alta es de unos 1387 $ al 70 % y unos 1486 $ al 75 %",
+      "Las prestaciones pagan impuestos, así que prevea el impuesto sobre la renta"
+     ]
+    },
+    {
+     "h": "Cuándo y cómo solicitarlo",
+     "items": [
+      "Solicítelo en línea con los servicios en línea del QPIP, o por teléfono",
+      "Las prestaciones de maternidad pueden empezar hasta 16 semanas antes de la fecha prevista del parto y deben terminar a más tardar 20 semanas después del nacimiento",
+      "Las prestaciones de paternidad y parentales pueden empezar desde la semana del nacimiento y deben usarse dentro de las 78 semanas siguientes",
+      "Tenga listo su Registro de Empleo (Record of Employment) de su empleador, su SIN y los datos del nacimiento del niño"
+     ]
+    },
+    {
+     "h": "Otros apoyos para su familia",
+     "items": [
+      "Solicite la Prestación Canadiense por Hijos en cuanto nazca su hijo. En Quebec también recibe la Allocation famille (asignación familiar) de Retraite Québec",
+      "Las normas laborales de Quebec protegen su empleo durante las licencias de maternidad, paternidad y parental. Avise a su empleador por escrito de su licencia",
+      "Si vive fuera de Quebec, solicita en cambio las prestaciones de maternidad y parentales del Seguro de Empleo federal"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Puedo recibir el QPIP con un permiso de trabajo? Sí, si cumple las condiciones: vive en Quebec cuando empiezan las prestaciones y ganó al menos 2000 $ de ingresos asegurables en el período de referencia. Verifique que su permiso sea válido durante el tiempo que planea estar de licencia.",
+      "Acabo de mudarme a Quebec desde otra provincia. ¿Califico? Pueden contar los ingresos de trabajo en otras provincias donde pagó el Seguro de Empleo. Debe vivir en Quebec el día en que empiezan sus prestaciones.",
+      "¿Pueden estar de licencia ambos progenitores al mismo tiempo? Sí. Cada uno puede tomar sus propias semanas, y las semanas parentales pueden tomarse al mismo tiempo o una después de la otra.",
+      "¿Se cubren los ingresos de trabajo independiente? Sí. Los trabajadores independientes en Quebec cotizan al QPIP y pueden calificar, con reglas un poco distintas."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Régimen de Seguro Parental de Quebec (Gobierno de Quebec)",
+     "qpip"
+    ],
+    [
+     "Requisitos (QPIP)",
+     "qpip_elig"
+    ],
+    [
+     "Prestación Canadiense por Hijos (CRA)",
+     "ccb"
+    ],
+    [
+     "Prestaciones de maternidad y parentales del Seguro de Empleo, fuera de Quebec (Service Canada)",
+     "ei_parental"
+    ]
+   ]
+  }
+ }
+}

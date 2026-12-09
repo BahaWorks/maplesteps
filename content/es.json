@@ -1,0 +1,786 @@
+{
+ "code": "es",
+ "hreflang": "es",
+ "name": "Español",
+ "dir": "ltr",
+ "og_locale": "es_LA",
+ "ui": {
+  "skip": "Saltar al contenido",
+  "lang_label": "Idioma",
+  "official": "Fuentes oficiales",
+  "reviewed": "Revisado en noviembre de 2026. Las reglas cambian, así que confirme los detalles en los sitios web oficiales.",
+  "disclaimer": "MapleSteps es una guía independiente. No es un sitio web del gobierno y no ofrece asesoría legal ni de inmigración.",
+  "progress": "{done} de {total} completados",
+  "reset": "Borrar mi lista",
+  "saved": "Sus marcas se guardan solo en este dispositivo.",
+  "next": "Siguiente guía",
+  "about_link": "Acerca de",
+  "tagline": "Guías gratuitas para sus primeros meses en Canadá, en siete idiomas.",
+  "home": "Inicio",
+  "guides": "Guías",
+  "official_page": "Página oficial",
+  "built_by": "Diseñado y creado por {studio}",
+  "privacy_link": "Política de privacidad",
+  "contact_link": "Contacto",
+  "links_h": "Enlaces útiles",
+  "share_h": "Compartir esta página",
+  "copy": "Copiar enlace",
+  "copied": "Enlace copiado",
+  "more": "Más",
+  "email": "Correo electrónico",
+  "tool_try": "¿Cuánto recibirá realmente? Pruebe nuestra calculadora de salario gratuita.",
+  "in_page": "En esta página",
+  "see_h": "También en MapleSteps",
+  "fc_h": "Verificación de datos",
+  "fc_date": "Última revisión: {date}",
+  "fc_applies": "Se aplica a: {scope}",
+  "scope_ca": "todo Canadá",
+  "scope_prov": "todo Canadá, pero las reglas varían según la provincia o el territorio",
+  "fc_sources": "Fuentes: las páginas oficiales del gobierno enlazadas en esta página.",
+  "fc_report": "¿Encontró un error? Avísenos",
+  "fc_how": "Cómo verificamos la información",
+  "editorial_link": "Cómo verificamos la información",
+  "updated_on": "Actualizado el {date}"
+ },
+ "pages": {
+  "index": {
+   "title": "MapleSteps: guía gratuita para recién llegados a Canadá",
+   "desc": "Guía gratuita y en lenguaje sencillo para recién llegados e inmigrantes en Canadá: primeros pasos, vivienda, empleo, salud, bancos e impuestos.",
+   "h1": "Sus primeros meses en Canadá, paso a paso",
+   "lead": "Guías en lenguaje sencillo para recién llegados e inmigrantes. Gratuitas, independientes y con enlaces a fuentes oficiales.",
+   "cta1": "Empiece su lista",
+   "cta2": "Encuentre ayuda gratuita cerca de usted",
+   "card_title": "Su primera semana",
+   "card_items": [
+    [
+     "Día 1",
+     "Guarde bien sus documentos de inmigración"
+    ],
+    [
+     "Días 1 a 3",
+     "Solicite su SIN"
+    ],
+    [
+     "Semana 1",
+     "Solicite su tarjeta de salud"
+    ],
+    [
+     "Semana 1",
+     "Abra una cuenta bancaria"
+    ]
+   ],
+   "guides_h": "Guías",
+   "guides_lead": "Empiece por la lista y luego lea lo que necesite ahora.",
+   "help_h": "Números para guardar",
+   "numbers": [
+    [
+     "911",
+     "Emergencias",
+     "Policía, bomberos o ambulancia. Gratis desde cualquier teléfono."
+    ],
+    [
+     "211",
+     "Ayuda comunitaria",
+     "Alimentos, vivienda, servicios de establecimiento y otros servicios locales."
+    ],
+    [
+     "811",
+     "Consejo de salud",
+     "Hable con una enfermera en la mayoría de las provincias. No es para emergencias."
+    ]
+   ],
+   "free_h": "Hay ayuda gratuita para recién llegados cerca de usted",
+   "free_p": "Organizaciones financiadas por el gobierno en todo Canadá ayudan a los recién llegados a encontrar vivienda, empleo, clases de idiomas y escuelas. Muchas tienen personal que habla su idioma, y la mayoría de los servicios son gratuitos para residentes permanentes y refugiados.",
+   "free_cta": "Buscar servicios cerca de usted"
+  },
+  "first-steps": {
+   "nav": "Primeros pasos",
+   "card": "Una lista para sus primeras semanas, en el orden correcto.",
+   "title": "Primeros pasos en Canadá: lista para recién llegados",
+   "desc": "Una lista paso a paso para sus primeras semanas en Canadá: SIN, tarjeta de salud, cuenta bancaria, teléfono, servicios de establecimiento, escuela, beneficios e impuestos.",
+   "eyebrow": "Lista",
+   "h1": "Sus primeras semanas en Canadá",
+   "lead": "Marque cada paso a medida que avanza. La mayoría se pueden hacer en sus dos primeras semanas, y los trabajadores de establecimiento pueden ayudarle gratis con cualquiera de ellos.",
+   "checklist": [
+    [
+     "Día 1",
+     "Guarde bien sus documentos",
+     "Guarde en un lugar seguro su pasaporte, su Confirmación de Residencia Permanente o su permiso, y sus documentos de llegada. Tenga copias y fotos.",
+     "id"
+    ],
+    [
+     "Días 1 a 3",
+     "Solicite su Número de Seguro Social (SIN)",
+     "Necesita un SIN para trabajar y recibir beneficios del gobierno. Solicítelo en línea o en una oficina de Service Canada. Es gratis.",
+     "sin"
+    ],
+    [
+     "Semana 1",
+     "Solicite su tarjeta de salud provincial",
+     "Solicítela en cuanto llegue. Algunas provincias tienen un período de espera, así que compre un seguro privado para cubrirlo.",
+     "health"
+    ],
+    [
+     "Semana 1",
+     "Abra una cuenta bancaria",
+     "Lleve su pasaporte y su documento de inmigración. Pregunte por cuentas para recién llegados sin cargo mensual.",
+     "money"
+    ],
+    [
+     "Semana 1",
+     "Consiga un número de teléfono canadiense",
+     "Compare planes prepagados y mensuales. Un número local ayuda con las solicitudes de empleo y las citas.",
+     "phone"
+    ],
+    [
+     "Semanas 1 y 2",
+     "Visite una agencia de establecimiento",
+     "Ayudan con vivienda, empleo, formularios y clases de idiomas, por lo general gratis.",
+     "finder"
+    ],
+    [
+     "Semanas 1 y 2",
+     "Inscriba a sus hijos en la escuela",
+     "La escuela pública es gratuita. Comuníquese con su junta escolar local con los documentos de sus hijos.",
+     "school"
+    ],
+    [
+     "Semanas 2 a 4",
+     "Solicite beneficios",
+     "Los recién llegados pueden solicitar a la Agencia de Ingresos de Canadá pagos como la Prestación Canadiense por Hijos y el Canada Groceries and Essentials Benefit (antes crédito de GST/HST).",
+     "cra"
+    ],
+    [
+     "Mes 1",
+     "Revise su licencia de conducir",
+     "Cada provincia tiene sus propias reglas para canjear una licencia extranjera. Las licencias de algunos países se pueden canjear directamente.",
+     "driving"
+    ],
+    [
+     "Mes 1",
+     "Inscríbase en una clase de idiomas gratuita",
+     "Los recién llegados que cumplen los requisitos pueden tomar clases gratuitas de inglés o francés. Pregunte en su agencia de establecimiento.",
+     "language"
+    ]
+   ],
+   "sections": [
+    {
+     "h": "Antes de empezar: qué llevar",
+     "p": "La mayoría de las citas de la primera semana piden los mismos documentos. Guárdelos juntos en una carpeta y lleve la carpeta completa cada vez.",
+     "items": [
+      "Su pasaporte y su Confirmación de Residencia Permanente, permiso de trabajo o permiso de estudios",
+      "Su tarjeta de residente permanente cuando llegue por correo (puede tardar varias semanas)",
+      "Un comprobante de su dirección en Canadá, como un contrato de alquiler o una carta de la persona con quien vive",
+      "Actas de nacimiento y de matrimonio, traducidas al inglés o al francés si es necesario",
+      "Expedientes escolares y cartillas de vacunación de sus hijos"
+     ]
+    },
+    {
+     "h": "Su SIN: protéjalo con cuidado",
+     "p": "Su Número de Seguro Social es un número de nueve dígitos que se usa para el trabajo, los impuestos y los beneficios. La solicitud es gratuita, en línea o en una oficina de Service Canada. Déselo a su empleador, a su banco y a la Agencia de Ingresos de Canadá (CRA). No se lo dé a un arrendador ni a una tienda, y nunca lo comparta por mensaje de texto o correo electrónico con alguien que le contactó primero."
+    },
+    {
+     "h": "Los servicios de establecimiento son gratuitos. Úselos",
+     "p": "Hay agencias de establecimiento financiadas por el gobierno en casi todas las ciudades. Su personal puede ayudarle a llenar formularios, encontrar vivienda, prepararse para entrevistas de trabajo, inscribirse en clases de idiomas e inscribir a sus hijos en la escuela. Muchos hablan español, árabe, chino, hindi, persa y otros idiomas. Los servicios financiados por el gobierno federal son gratuitos para residentes permanentes y refugiados reasentados, y algunas provincias también financian servicios para residentes temporales."
+    },
+    {
+     "h": "Beneficios que podría recibir",
+     "items": [
+      "Prestación Canadiense por Hijos (Canada child benefit): un pago mensual libre de impuestos para familias con hijos menores de 18 años",
+      "Canada Groceries and Essentials Benefit (antes crédito de GST/HST): un pago cada tres meses para personas con ingresos bajos o modestos",
+      "Beneficios provinciales que llegan automáticamente con los federales en muchas provincias",
+      "En su primer año, presenta la solicitud con formularios especiales de la CRA para recién llegados. Después, presentar su declaración de impuestos cada año mantiene los pagos"
+     ]
+    },
+    {
+     "h": "Su primera temporada de impuestos",
+     "p": "Presenta su primera declaración de impuestos canadiense en la primavera después de su llegada, normalmente antes del 30 de abril. Declara sus ingresos mundiales solo desde el día en que se convirtió en residente. Aunque tenga pocos o ningún ingreso, declarar es importante: así la CRA calcula sus beneficios y empieza a acumular espacio para planes de ahorro. Las clínicas fiscales gratuitas pueden presentar una declaración sencilla por usted."
+    },
+    {
+     "h": "Bueno saber",
+     "items": [
+      "Guarde una carpeta con copias de cada formulario que envíe y cada carta que reciba.",
+      "Las agencias del gobierno nunca piden pagos con tarjetas de regalo, criptomonedas ni transferencias electrónicas.",
+      "Cuando se mude, actualice su dirección con IRCC, su banco y la CRA.",
+      "Sus primeros meses son intensos. Está bien hacer estos pasos uno por uno."
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Cuánto se tarda en obtener un SIN? Si lo solicita en persona con los documentos correctos, normalmente recibe su número el mismo día. Las solicitudes en línea pueden tardar más.",
+      "¿Puedo hacer estos pasos antes de tener una dirección permanente? Sí, la mayoría. Use la dirección donde se aloja y actualícela cuando se mude.",
+      "¿Necesito hablar inglés o francés para recibir ayuda? No. Las agencias de establecimiento suelen tener personal que habla su idioma o pueden conseguir un intérprete.",
+      "¿Qué paso es el más importante en la primera semana? Su SIN y la solicitud de su tarjeta de salud, porque otros pasos (trabajo, beneficios y cobertura) dependen de ellos."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Solicitar un Número de Seguro Social",
+     "sin"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ],
+    [
+     "Beneficios y créditos para recién llegados (CRA)",
+     "cra"
+    ],
+    [
+     "Nuevos inmigrantes: Gobierno de Canadá",
+     "ircc"
+    ]
+   ],
+   "see": [
+    [
+     "Cómo solicitar su tarjeta de salud",
+     "articles/health-card"
+    ],
+    [
+     "Cómo abrir su primera cuenta bancaria",
+     "articles/bank-account"
+    ],
+    [
+     "Cómo canjear su licencia de conducir",
+     "articles/drivers-licence"
+    ],
+    [
+     "Compare ciudades canadienses",
+     "cities"
+    ]
+   ]
+  },
+  "housing": {
+   "nav": "Vivienda",
+   "card": "Dónde buscar, qué piden los arrendadores y cómo evitar estafas.",
+   "title": "Alquilar una vivienda en Canadá: guía para recién llegados",
+   "desc": "Cómo encontrar un lugar para alquilar en Canadá siendo recién llegado, qué piden los arrendadores, los derechos de los inquilinos y cómo evitar estafas de alquiler.",
+   "eyebrow": "Vivienda",
+   "h1": "Encontrar un lugar para vivir",
+   "lead": "La mayoría de los recién llegados empiezan alquilando. Los precios, los depósitos y las reglas para inquilinos dependen de su ciudad y provincia, así que planifique con tiempo, compare opciones y pida ayuda.",
+   "sections": [
+    {
+     "h": "Empiece con un lugar temporal",
+     "p": "Muchos recién llegados reservan una habitación amueblada, un alquiler de corta duración o se quedan con familiares las primeras semanas. Así tiene tiempo para conocer los barrios, abrir una cuenta bancaria y ver apartamentos en persona antes de firmar un contrato de un año."
+    },
+    {
+     "h": "Dónde buscar",
+     "items": [
+      "Anuncios de alquiler en línea y grupos comunitarios locales",
+      "Su agencia de establecimiento, que puede conocer arrendadores abiertos a recién llegados",
+      "Empresas de administración de propiedades, que suelen alquilar muchas unidades en un mismo edificio",
+      "Habitaciones en casas compartidas, que cuestan mucho menos en ciudades caras como Toronto y Vancouver",
+      "Letreros en las ventanas de los edificios del barrio que le interesa"
+     ]
+    },
+    {
+     "h": "Lo que suelen pedir los arrendadores",
+     "items": [
+      "Una solicitud de alquiler con sus ingresos o su oferta de empleo",
+      "Referencias de arrendadores o empleadores anteriores, incluso de su país de origen",
+      "Una verificación de crédito. Si aún no tiene crédito canadiense, ofrezca estados de cuenta bancarios, una carta de empleo o un aval como prueba de que puede pagar",
+      "Un depósito. Lo que un arrendador puede pedir legalmente depende de su provincia"
+     ]
+    },
+    {
+     "h": "Depósitos: las reglas son distintas en cada provincia",
+     "p": "Revise las reglas de su provincia antes de pagar nada. Algunos ejemplos: en Ontario, un arrendador puede pedir un depósito equivalente al último mes de alquiler, pero no un depósito por daños. En Columbia Británica, el depósito de garantía puede ser como máximo la mitad de un mes de alquiler. En Quebec, un arrendador puede pedir el primer mes de alquiler, pero ningún otro depósito. Si un arrendador pide más de lo que permite la ley, puede comunicarse con la oficina de inquilinos de su provincia."
+    },
+    {
+     "h": "Presupueste más que el alquiler",
+     "items": [
+      "Pregunte si la calefacción, la electricidad (hydro), el agua e internet están incluidos",
+      "El seguro de inquilino es barato y muchos contratos lo exigen. Protege sus pertenencias y le cubre si causa daños",
+      "Algunos edificios cobran aparte el estacionamiento, el depósito o la lavandería",
+      "Las facturas de calefacción en invierno pueden ser altas en casas antiguas si la calefacción no está incluida"
+     ]
+    },
+    {
+     "h": "Conozca sus derechos",
+     "items": [
+      "Pida un contrato por escrito y léalo antes de firmar. En Ontario, la mayoría de los arrendadores deben usar el contrato estándar de la provincia",
+      "Cada provincia tiene sus propias reglas para inquilinos y una oficina que resuelve conflictos",
+      "Un arrendador no puede rechazarle por su raza, religión, país de origen o situación familiar, incluido tener hijos",
+      "Guarde un recibo de cada pago y tome fotos con fecha de la vivienda cuando se mude"
+     ]
+    },
+    {
+     "h": "Evite las estafas de alquiler",
+     "items": [
+      "Nunca envíe dinero antes de ver el lugar y conocer al arrendador",
+      "Desconfíe cuando el alquiler es mucho más bajo que el de viviendas similares cercanas",
+      "No comparta su pasaporte ni su SIN hasta haber firmado un contrato. Un arrendador no necesita su SIN",
+      "Pague de una forma que deje registro, nunca con tarjetas de regalo ni criptomonedas"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Puedo alquilar sin trabajo en Canadá? Sí. Muchos recién llegados lo hacen. Muestre ahorros, una oferta de empleo o un aval, y algunos arrendadores aceptan unos meses de alquiler pagados por adelantado donde la ley lo permite.",
+      "¿Cuánto dura un contrato típico? Normalmente un año. Después suele continuar mes a mes con las mismas condiciones.",
+      "¿Mi arrendador puede subir el alquiler en cualquier momento? No. Cada provincia fija con qué frecuencia y cuánto puede subir el alquiler, y el aviso debe darse por escrito.",
+      "¿Y si mi arrendador no repara algo? Pídalo primero por escrito y guarde una copia. Si no pasa nada, comuníquese con la oficina de inquilinos de su provincia o con un trabajador de establecimiento."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Vivienda para recién llegados (IRCC)",
+     "housing"
+    ],
+    [
+     "211: servicios locales de vivienda y comunitarios",
+     "211"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ]
+   ],
+   "see": [
+    [
+     "Compare ciudades canadienses",
+     "cities"
+    ],
+    [
+     "Cómo crear un historial de crédito",
+     "articles/credit-history"
+    ],
+    [
+     "Su primer invierno",
+     "articles/first-winter"
+    ]
+   ]
+  },
+  "work": {
+   "nav": "Empleo",
+   "card": "Búsqueda de empleo, currículums al estilo canadiense y profesiones reguladas.",
+   "title": "Encontrar trabajo en Canadá: guía para recién llegados",
+   "desc": "Cómo encontrar trabajo en Canadá siendo recién llegado: bolsas de empleo oficiales, currículums al estilo canadiense, profesiones reguladas y sus derechos laborales.",
+   "eyebrow": "Trabajo",
+   "h1": "Encontrar trabajo en Canadá",
+   "lead": "El primer empleo en Canadá suele llegar a través de las personas que conoce. Combine las bolsas de empleo oficiales, los programas de empleo gratuitos y todos sus contactos, y empiece pronto el trámite de licencia si su profesión está regulada.",
+   "sections": [
+    {
+     "h": "Dónde encontrar empleo",
+     "items": [
+      "Job Bank, la bolsa de empleo gratuita del Gobierno de Canadá",
+      "Programas de empleo gratuitos en agencias de establecimiento, con mentorías, ferias de empleo y revisión de currículums",
+      "Contactos: cuente a amigos, vecinos, grupos religiosos y comunitarios qué trabajo busca",
+      "Asociaciones profesionales de su área, muchas con membresías para recién llegados",
+      "Voluntariado, que le da experiencia canadiense y referencias"
+     ]
+    },
+    {
+     "h": "Un currículum al estilo canadiense",
+     "items": [
+      "Que tenga una o dos páginas, empezando por su empleo más reciente",
+      "No incluya foto, edad, estado civil ni religión",
+      "Muestre resultados con cifras cuando pueda",
+      "Use las palabras clave del anuncio, porque muchos empleadores revisan los currículums con software",
+      "Escriba una carta de presentación breve para cada empleo"
+     ]
+    },
+    {
+     "h": "Entrevistas",
+     "p": "En las entrevistas canadienses suelen pedirle que describa una ocasión en que resolvió un problema, trabajó en equipo o manejó un conflicto. Prepare algunas historias breves que muestren la situación, lo que hizo y el resultado. Llegue unos minutos antes, investigue al empleador y envíe después un breve correo de agradecimiento. Las agencias de establecimiento ofrecen simulacros de entrevista gratuitos."
+    },
+    {
+     "h": "Profesiones reguladas",
+     "items": [
+      "Médicos, enfermeras, ingenieros, maestros, contadores y muchos oficios necesitan una licencia de un organismo regulador provincial",
+      "Empiece el proceso de licencia pronto, incluso antes de llegar",
+      "Es posible que deba hacer evaluar sus estudios y aprobar exámenes o una práctica supervisada",
+      "Los programas puente en colleges y agencias de establecimiento le ayudan a volver a su área más rápido",
+      "Mientras obtiene su licencia, busque empleos relacionados con su área"
+     ]
+    },
+    {
+     "h": "Entienda su salario",
+     "p": "Su empleador descuenta de cada pago el impuesto sobre la renta, las contribuciones al Plan de Pensiones de Canadá (o al Plan de Pensiones de Quebec) y las primas del Seguro de Empleo. Lo que recibe suele ser mucho menos que su salario, así que verifique la cifra real antes de aceptar una oferta. Nuestra calculadora de salario gratuita se la muestra para su provincia."
+    },
+    {
+     "h": "Sus derechos en el trabajo",
+     "items": [
+      "Cada provincia fija su salario mínimo y sus reglas de horas extra y vacaciones",
+      "Debe recibir un comprobante de pago que muestre sus horas y descuentos",
+      "Puede negarse a hacer un trabajo inseguro",
+      "Un empleador no puede cobrarle por darle un empleo ni quedarse con su pasaporte",
+      "Si se lesiona en el trabajo, repórtelo de inmediato. El seguro laboral puede cubrir su salario perdido y su tratamiento"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Necesito experiencia canadiense para que me contraten? Muchos empleadores la prefieren, pero no es un requisito legal. El voluntariado, los contratos cortos y los programas puente le ayudan a obtenerla rápido.",
+      "¿Debo aceptar al principio un empleo fuera de mi área? Muchos recién llegados lo hacen mientras amplían contactos y terminan su licencia. Intente mantenerse vinculado a su área con cursos, voluntariado o una asociación profesional.",
+      "¿Una evaluación de credenciales académicas es lo mismo que una licencia? No. La evaluación indica cómo se compara su título con uno canadiense. Solo el organismo regulador de su provincia puede darle la licencia.",
+      "¿Y si no me pagan por mi trabajo? Comuníquese con la oficina de normas laborales de su provincia. Puede presentar una queja aunque ya no trabaje allí."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Buscar empleo (IRCC)",
+     "jobsearch"
+    ],
+    [
+     "Hacer reconocer sus credenciales",
+     "credentials"
+    ],
+    [
+     "Job Bank",
+     "jobbank"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ]
+   ],
+   "see": [
+    [
+     "Compare ciudades canadienses",
+     "cities"
+    ],
+    [
+     "Cómo abrir su primera cuenta bancaria",
+     "articles/bank-account"
+    ]
+   ]
+  },
+  "health": {
+   "nav": "Salud",
+   "card": "Obtenga su tarjeta de salud, encuentre un médico y sepa qué está cubierto.",
+   "title": "La atención médica en Canadá: guía para recién llegados",
+   "desc": "Cómo funciona la atención médica para recién llegados a Canadá: tarjetas de salud provinciales, períodos de espera, qué está cubierto y cómo encontrar un médico.",
+   "eyebrow": "Salud",
+   "h1": "La atención médica en Canadá",
+   "lead": "Cada provincia y territorio tiene su propio seguro médico público. Solicite su tarjeta en cuanto llegue, prevea el período de espera y sepa adónde ir para cada tipo de atención.",
+   "sections": [
+    {
+     "h": "Obtenga su tarjeta de salud",
+     "items": [
+      "Inscríbase en el plan de salud de su provincia o territorio en cuanto llegue",
+      "Ontario no tiene período de espera para la mayoría de los recién llegados. Otras provincias imponen una espera de hasta tres meses",
+      "Compre un seguro privado para cubrir el período de espera, idealmente antes de llegar",
+      "Los refugiados reasentados y los solicitantes de asilo pueden recibir cobertura temporal del gobierno federal",
+      "Lleve su tarjeta a cada cita y renuévela antes de que venza"
+     ]
+    },
+    {
+     "h": "Qué está cubierto",
+     "items": [
+      "Las consultas médicas y la atención hospitalaria médicamente necesarias",
+      "Por lo general no están cubiertos para la mayoría de los adultos: atención dental, anteojos, fisioterapia y muchos medicamentos recetados",
+      "Los planes de beneficios de los empleadores suelen cubrir estos extras",
+      "Algunas provincias tienen programas para niños, personas mayores y familias de bajos ingresos"
+     ]
+    },
+    {
+     "h": "Adónde ir para recibir atención",
+     "items": [
+      "Médico de familia o enfermera especializada (nurse practitioner): para chequeos regulares y atención continua. Inscríbase en la lista de espera de su provincia en cuanto tenga su tarjeta",
+      "Clínicas sin cita (walk-in): para problemas no urgentes mientras espera un médico de familia",
+      "Farmacéuticos: en muchas provincias ya pueden recetar para problemas menores como infecciones urinarias o conjuntivitis",
+      "811: en la mayoría de las provincias, llame para hablar con una enfermera de día o de noche",
+      "911 o la sala de emergencias: solo para emergencias como dolor de pecho, dificultad para respirar o lesiones graves"
+     ]
+    },
+    {
+     "h": "Atención dental y medicamentos",
+     "p": "El Plan Canadiense de Atención Dental ayuda a residentes sin seguro dental y con un ingreso familiar por debajo de cierto límite. Para calificar, debe haber presentado una declaración de impuestos en Canadá, otra razón más para declarar cada año. Para medicamentos, algunas provincias tienen planes para residentes de bajos ingresos, y Quebec exige que todos tengan seguro de medicamentos, ya sea por el trabajo o por el plan público."
+    },
+    {
+     "h": "Salud mental",
+     "items": [
+      "Mudarse a otro país es estresante. Pedir ayuda es normal",
+      "Llame o envíe un mensaje de texto al 988 en cualquier momento si está pensando en el suicidio",
+      "Las agencias de establecimiento pueden ponerle en contacto con consejeros que hablan su idioma",
+      "Muchos empleadores ofrecen un programa de asistencia gratuito y confidencial para usted y su familia"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿La atención médica es gratuita en Canadá? Las consultas médicas y la atención hospitalaria las paga su plan provincial una vez que esté cubierto. Pagará la mayoría de los gastos dentales, de la vista y de medicamentos, a menos que tenga seguro.",
+      "¿Puedo ver a un médico antes de que llegue mi tarjeta de salud? Sí, pero quizá tenga que pagar. Guarde sus recibos, porque el seguro privado puede reembolsarle.",
+      "¿Puedo usar mi tarjeta de salud en otra provincia? En viajes cortos, la atención médica y hospitalaria suele estar cubierta. Si se muda, debe solicitarla en su nueva provincia.",
+      "¿Debo traer mis cartillas de vacunación? Sí. Las escuelas piden las de los niños, y ayudan a su nuevo médico."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Atención médica para recién llegados (IRCC)",
+     "healthcare"
+    ],
+    [
+     "Línea de crisis de suicidio 988",
+     "988"
+    ],
+    [
+     "Encuentre servicios gratuitos para recién llegados cerca de usted",
+     "finder"
+    ],
+    [
+     "Nuevos inmigrantes: Gobierno de Canadá",
+     "ircc"
+    ]
+   ],
+   "see": [
+    [
+     "Cómo solicitar su tarjeta de salud",
+     "articles/health-card"
+    ],
+    [
+     "Su primer invierno",
+     "articles/first-winter"
+    ]
+   ]
+  },
+  "money": {
+   "nav": "Dinero",
+   "card": "Bancos, historial de crédito, impuestos y beneficios.",
+   "title": "Bancos, crédito e impuestos para recién llegados a Canadá",
+   "desc": "Guía para recién llegados sobre los bancos en Canadá, cómo crear un historial de crédito, declarar impuestos, recibir beneficios y evitar estafas.",
+   "eyebrow": "Dinero",
+   "h1": "Bancos, crédito e impuestos",
+   "lead": "Unos pocos pasos tempranos facilitan mucho la vida: una cuenta bancaria, un historial de crédito, declarar impuestos cada año y saber reconocer las estafas.",
+   "sections": [
+    {
+     "h": "Bancos",
+     "items": [
+      "La mayoría de los bancos ofrecen cuentas para recién llegados sin cargo mensual el primer año",
+      "Tiene derecho a abrir una cuenta personal con una identificación válida, aunque no tenga trabajo ni dinero para depositar",
+      "La cuenta corriente (chequing) es para los gastos diarios; la cuenta de ahorros es para ahorrar",
+      "Compare los cargos mensuales y los límites de transacciones antes de elegir, y averigüe qué pasa cuando termina la oferta para recién llegados",
+      "Los depósitos elegibles en instituciones miembro están protegidos hasta 100 000 $ por categoría por la Corporación Canadiense de Seguro de Depósitos (CDIC)"
+     ]
+    },
+    {
+     "h": "Cree su historial de crédito",
+     "items": [
+      "Su historial de crédito empieza en cero en Canadá",
+      "Una tarjeta de crédito garantizada o para recién llegados es una forma fácil de empezar",
+      "Pague el saldo completo a tiempo cada mes y use solo una pequeña parte de su límite",
+      "Revise su informe de crédito gratis con Equifax y TransUnion"
+     ]
+    },
+    {
+     "h": "Cuentas de ahorro con beneficios fiscales",
+     "items": [
+      "Cuenta de Ahorro Libre de Impuestos (TFSA): las ganancias y los retiros están libres de impuestos. Acumula espacio desde el año en que se convierte en residente, si tiene 18 años o más",
+      "Plan Registrado de Ahorro para el Retiro (RRSP): las contribuciones reducen sus impuestos. Su espacio se basa en los ingresos que ganó en Canadá, así que suele empezar en su segundo año",
+      "Cuenta de Ahorro para la Primera Vivienda (FHSA): para quienes compran su primera casa y quieren ahorrar para el pago inicial",
+      "Pida a su banco las reglas oficiales antes de abrir una, y no supere su límite"
+     ]
+    },
+    {
+     "h": "Impuestos y beneficios",
+     "items": [
+      "Presente una declaración de impuestos cada año, aunque no tenga ingresos, para seguir recibiendo beneficios",
+      "La fecha límite para la mayoría es el 30 de abril. Los trabajadores independientes tienen hasta el 15 de junio para declarar, pero deben pagar antes del 30 de abril",
+      "En Quebec también presenta una declaración provincial ante Revenu Québec",
+      "En su primer año, puede solicitar beneficios antes de declarar",
+      "Las clínicas fiscales gratuitas pueden presentar una declaración sencilla por usted",
+      "Active el depósito directo con la CRA para que los pagos lleguen más rápido"
+     ]
+    },
+    {
+     "h": "Evite las estafas",
+     "items": [
+      "La CRA nunca pide pagos con tarjetas de regalo, criptomonedas ni transferencias Interac a una persona",
+      "Cuelgue si una llamada le amenaza con arresto o deportación",
+      "Si tiene dudas, llame a la CRA al número de su sitio web oficial",
+      "Desconfíe de ofertas de empleo que le piden recibir y reenviar dinero"
+     ]
+    },
+    {
+     "h": "Preguntas frecuentes",
+     "items": [
+      "¿Puedo conservar mi cuenta bancaria en mi país de origen? Sí. Si sus cuentas y bienes en el extranjero suman más de 100 000 $, quizá deba declararlos en su declaración de impuestos canadiense.",
+      "¿Es seguro guardar dinero en un banco canadiense? Sí. Los depósitos elegibles en instituciones miembro están protegidos por la Corporación Canadiense de Seguro de Depósitos.",
+      "¿Pago impuestos por el dinero que traigo? Por lo general, no. El dinero que trae al mudarse no es ingreso. Los ingresos que gane después de convertirse en residente, en Canadá o en el extranjero, deben declararse.",
+      "¿Cuál es la forma más barata de enviar dinero a mi país? Depende del monto y del país. Compare la comisión y el tipo de cambio juntos."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Cómo funciona el dinero en Canadá (IRCC)",
+     "money"
+    ],
+    [
+     "Compare cargos de cuentas bancarias (herramienta de la FCAC)",
+     "fcac_act"
+    ],
+    [
+     "Beneficios y créditos para recién llegados (CRA)",
+     "cra"
+    ],
+    [
+     "Clínicas fiscales gratuitas",
+     "taxhelp"
+    ],
+    [
+     "Protéjase de las estafas fiscales",
+     "fraud"
+    ],
+    [
+     "Agencia del Consumidor en Materia Financiera de Canadá (FCAC)",
+     "fcac"
+    ]
+   ],
+   "see": [
+    [
+     "Cómo abrir su primera cuenta bancaria",
+     "articles/bank-account"
+    ],
+    [
+     "Cómo crear un historial de crédito",
+     "articles/credit-history"
+    ],
+    [
+     "Cómo cambiar de banco",
+     "articles/switch-banks"
+    ],
+    [
+     "Cómo enviar dinero a su país",
+     "articles/send-money"
+    ]
+   ]
+  },
+  "about": {
+   "nav": "Acerca de",
+   "title": "Acerca de MapleSteps | MapleSteps",
+   "desc": "Acerca de MapleSteps: quién está detrás de esta guía gratuita e independiente para recién llegados a Canadá, cómo se financia, cómo verificamos los datos y cómo tratamos su privacidad.",
+   "eyebrow": "Acerca de",
+   "h1": "Acerca de MapleSteps",
+   "lead": "MapleSteps es una guía gratuita e independiente para recién llegados a Canadá, escrita en lenguaje sencillo y disponible en siete idiomas.",
+   "sections": [
+    {
+     "h": "Quiénes somos",
+     "p": "Somos un sitio web independiente. No formamos parte del Gobierno de Canadá ni de ninguna agencia de inmigración, y no damos asesoría legal ni de inmigración. Para su situación particular, comuníquese con una agencia de establecimiento o con un profesional autorizado."
+    },
+    {
+     "h": "Cómo se financia el sitio",
+     "p": "MapleSteps es gratuito gracias a la publicidad. Algunas páginas pueden incluir enlaces de afiliados. Si compra a través de uno, podríamos recibir una pequeña comisión sin costo adicional para usted. Solo recomendamos lo que creemos que ayuda a los recién llegados."
+    },
+    {
+     "h": "Contacto",
+     "p": "¿Encontró un error o tiene una sugerencia? Escriba a hello@maplesteps.ca."
+    }
+   ],
+   "links": []
+  },
+  "privacy": {
+   "nav": "Política de privacidad",
+   "title": "Política de privacidad | MapleSteps",
+   "desc": "Cómo MapleSteps trata su información, las cookies y la publicidad, incluido Google AdSense, y cómo desactivar los anuncios personalizados.",
+   "eyebrow": "Privacidad",
+   "h1": "Política de privacidad",
+   "lead": "Última actualización: 7 de noviembre de 2026. Esta política explica qué información se recopila cuando visita maplesteps.ca y cómo se usa.",
+   "sections": [
+    {
+     "h": "Quiénes somos",
+     "p": "MapleSteps (maplesteps.ca) es un sitio web independiente que publica guías gratuitas para recién llegados a Canadá. No es un sitio web del gobierno."
+    },
+    {
+     "h": "Información que recopilamos",
+     "p": "Puede usar MapleSteps sin crear una cuenta ni darnos información personal. Si nos escribe, recibimos su correo electrónico y su mensaje, y los usamos solo para responderle."
+    },
+    {
+     "h": "Su lista y su elección de idioma",
+     "p": "Las marcas en la lista de primeros pasos y su elección de idioma se guardan solo en su propio navegador (almacenamiento local). No se nos envían. Puede borrarlas en cualquier momento con el botón \"Borrar mi lista\" o en la configuración de su navegador."
+    },
+    {
+     "h": "Cookies y publicidad",
+     "p": "MapleSteps es gratuito porque muestra anuncios. Proveedores externos, incluido Google, usan cookies para mostrar anuncios según sus visitas anteriores a este u otros sitios web. El uso de cookies publicitarias permite a Google y a sus socios mostrarle anuncios según sus visitas a este sitio y/u otros sitios de internet."
+    },
+    {
+     "h": "Cómo desactivar los anuncios personalizados",
+     "p": "Puede desactivar la publicidad personalizada en la Configuración de anuncios de Google. También puede rechazar el uso de cookies de otros proveedores para publicidad personalizada en youradchoices.ca (Canadá) o aboutads.info. En algunas regiones, como el Espacio Económico Europeo y el Reino Unido, se le pedirá su consentimiento antes de mostrar anuncios personalizados."
+    },
+    {
+     "h": "Alojamiento y estadísticas",
+     "p": "El sitio está alojado en Cloudflare, que procesa datos técnicos básicos, como las direcciones IP, para entregar las páginas y proteger el sitio de ataques. Podemos usar estadísticas respetuosas con la privacidad para contar visitas. No vendemos información personal."
+    },
+    {
+     "h": "Enlaces a otros sitios web",
+     "p": "Nuestras guías enlazan a sitios del gobierno y otros sitios web. Esos sitios tienen sus propias políticas de privacidad, que le recomendamos leer."
+    },
+    {
+     "h": "Niños",
+     "p": "MapleSteps está escrito para adultos. No recopilamos a sabiendas información personal de niños."
+    },
+    {
+     "h": "Cambios y contacto",
+     "p": "Podemos actualizar esta política de vez en cuando. La fecha al inicio muestra la versión más reciente. Si tiene preguntas sobre su privacidad, escriba a hello@maplesteps.ca."
+    }
+   ],
+   "links": [
+    [
+     "Configuración de anuncios de Google",
+     "adsettings"
+    ],
+    [
+     "Cómo usa Google la información de los sitios que usan sus servicios",
+     "partnersites"
+    ],
+    [
+     "YourAdChoices (Canadá)",
+     "youradchoices"
+    ],
+    [
+     "Exclusión de la Digital Advertising Alliance",
+     "aboutads"
+    ]
+   ]
+  },
+  "editorial": {
+   "nav": "Cómo verificamos la información",
+   "title": "Cómo verificamos la información: política editorial y de correcciones | MapleSteps",
+   "desc": "Cómo MapleSteps investiga, redacta, revisa y corrige sus guías para recién llegados a Canadá, en qué fuentes confiamos, cómo nos mantenemos independientes y cómo reportar un error.",
+   "eyebrow": "Política editorial",
+   "h1": "Cómo verificamos la información",
+   "lead": "Los recién llegados toman decisiones reales sobre dinero, salud y vivienda con lo que leen aquí. Esta página explica cómo investigamos, revisamos y corregimos nuestras guías.",
+   "sections": [
+    {
+     "h": "Primero, las fuentes oficiales",
+     "items": [
+      "Cada regla, monto, fecha y plazo proviene de una fuente oficial: el Gobierno de Canadá (canada.ca, IRCC, CRA), los gobiernos provinciales y territoriales, o la agencia que administra el programa",
+      "Enlazamos esas fuentes en cada página para que usted pueda verificarlas",
+      "Las noticias y otros sitios web pueden alertarnos de un cambio, pero lo confirmamos en una página oficial antes de escribirlo"
+     ]
+    },
+    {
+     "h": "Cómo revisamos las páginas",
+     "items": [
+      "Cada página muestra la fecha de su última revisión y si se aplica a todo Canadá o varía según la provincia",
+      "Revisamos las páginas de nuevo cuando cambia una regla, el monto de un beneficio o un límite, y revisamos cada página al menos una vez al año",
+      "Cuando actualizamos una página en un idioma, actualizamos la misma página en todos los idiomas"
+     ]
+    },
+    {
+     "h": "Lo que no hacemos",
+     "items": [
+      "No damos asesoría legal, de inmigración, fiscal ni médica para su situación personal",
+      "No aceptamos pagos para cambiar lo que dice una página ni para poner a una empresa por encima de otra",
+      "Si una página incluye un enlace de afiliado o un anuncio, está claramente separado de nuestra información"
+     ]
+    },
+    {
+     "h": "Correcciones",
+     "p": "Si encuentra un error o algo desactualizado, escriba a hello@maplesteps.ca con la dirección de la página. Verificamos cada reporte con fuentes oficiales, corregimos los errores confirmados en todos los idiomas lo antes posible y actualizamos la fecha de revisión en la página."
+    },
+    {
+     "h": "Traducciones",
+     "p": "Las páginas se escriben en inglés y francés y se traducen al árabe, chino, hindi, persa y español. Las traducciones siguen los mismos datos y fuentes. Si algo suena raro en su idioma, avísenos para mejorarlo."
+    }
+   ],
+   "links": []
+  }
+ }
+}
