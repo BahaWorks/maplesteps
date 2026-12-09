@@ -1,0 +1,404 @@
+{
+ "ui": {
+  "nav": "Ciudades",
+  "province": "Provincia",
+  "timezone": "Zona horaria",
+  "getting_around": "Cómo moverse",
+  "see_do": "Lugares y atracciones",
+  "tips": "Bueno saber para recién llegados",
+  "city_site": "Sitio web oficial de la ciudad de {name}",
+  "transit_site": "{agency}: rutas, mapas y tarifas",
+  "all_cities": "Todas las guías de ciudades",
+  "read": "Leer la guía de {name}",
+  "fares_note": "Las tarifas y rutas cambian a menudo, así que revise el sitio web de transporte antes de viajar."
+ },
+ "home": {
+  "h": "Guías de ciudades",
+  "lead": "Cómo moverse, qué ver y consejos locales para ocho de las ciudades más grandes de Canadá."
+ },
+ "index": {
+  "title": "Guías de ciudades canadienses para recién llegados | MapleSteps",
+  "desc": "Guías para recién llegados a Toronto, Montreal, Vancouver, Calgary, Ottawa, Edmonton, Winnipeg y Halifax: transporte público, lugares emblemáticos, atracciones y consejos locales.",
+  "eyebrow": "Ciudades",
+  "h1": "Guías de las principales ciudades de Canadá",
+  "lead": "Cada ciudad funciona un poco distinto. Aprenda cómo moverse, qué ver y qué deben saber los recién llegados antes de llegar.",
+  "travel_h": "Viajar entre ciudades",
+  "travel": [
+   "Canadá es muy grande. De Toronto a Vancouver hay unas 4,5 a 5 horas de vuelo, y el país abarca seis zonas horarias.",
+   "VIA Rail opera trenes de pasajeros en todo el país. La ruta más concurrida une Windsor, Toronto, Ottawa, Montreal y Quebec.",
+   "Los autobuses interurbanos conectan muchas ciudades y pueblos. Las empresas y rutas varían según la provincia, así que compare opciones antes de reservar.",
+   "Manejar en invierno requiere cuidado. Quebec exige llantas de invierno del 1 de diciembre al 15 de marzo, y Columbia Británica las exige en muchas carreteras del 1 de octubre al 30 de abril.",
+   "Reserve trenes y vuelos con anticipación para feriados como Navidad, el Día de Canadá (1 de julio) y los fines de semana largos, cuando suben los precios."
+  ],
+  "travel_link": "VIA Rail Canada: trenes en todo Canadá"
+ },
+ "cities": {
+  "toronto": {
+   "name": "Toronto",
+   "prov": "Ontario",
+   "tz": "Hora del Este",
+   "card": "La ciudad más grande de Canadá, con el metro de la TTC, los tranvías y la red regional GO.",
+   "title": "Guía de Toronto para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Toronto para recién llegados: la TTC, PRESTO y GO Transit, lugares emblemáticos como la CN Tower y las Toronto Islands, y consejos prácticos para establecerse.",
+   "lead": "Toronto es la ciudad más grande de Canadá y una de las más diversas del mundo. Cerca de la mitad de sus habitantes nacieron fuera de Canadá, así que escuchará muchos idiomas cada día.",
+   "transit": [
+    "La TTC opera el metro, los tranvías y los autobuses dentro de la ciudad. La Línea 5 Eglinton, una nueva línea de tren ligero, abrió en febrero de 2026.",
+    "Pague con una tarjeta PRESTO, o acerque una tarjeta de crédito, de débito o su teléfono al lector.",
+    "Los trenes y autobuses de GO Transit conectan Toronto con Mississauga, Brampton, Hamilton, Oshawa y otras ciudades cercanas.",
+    "El tren UP Express une Union Station, en el centro, con el aeropuerto Pearson en unos 25 minutos.",
+    "Con el programa One Fare, paga una sola vez al transbordar entre la TTC, GO Transit y varios sistemas de transporte cercanos."
+   ],
+   "see": [
+    [
+     "CN Tower",
+     "El símbolo más conocido de la ciudad, con vistas al lago Ontario desde lo alto."
+    ],
+    [
+     "Toronto Islands",
+     "A un corto viaje en ferry del centro, con playas, ciclovías y vistas de la ciudad."
+    ],
+    [
+     "Royal Ontario Museum",
+     "El museo más grande de Canadá sobre culturas del mundo e historia natural."
+    ],
+    [
+     "St. Lawrence Market",
+     "Un mercado histórico de alimentos con productos frescos, panaderías y comida de muchas culturas."
+    ],
+    [
+     "Distillery District",
+     "Calles peatonales con edificios de ladrillo restaurados, tiendas y un popular mercado de invierno."
+    ],
+    [
+     "High Park",
+     "Un gran parque en el oeste de la ciudad, con senderos, jardines y cerezos en flor en primavera."
+    ]
+   ],
+   "tips": [
+    "El alquiler es alto en el centro. Muchos recién llegados viven en Scarborough, North York, Etobicoke o en ciudades cercanas como Mississauga y Brampton.",
+    "La tarjeta de la Toronto Public Library es gratuita. Las bibliotecas ofrecen internet y computadoras gratis, grupos para practicar inglés y programas para recién llegados.",
+    "Los inviernos son fríos, pero más suaves que en las Praderas. Los veranos son calurosos y húmedos."
+   ]
+  },
+  "montreal": {
+   "name": "Montreal",
+   "prov": "Quebec",
+   "tz": "Hora del Este",
+   "card": "Una ciudad francófona con el metro de la STM, el tren ligero REM y el histórico Viejo Montreal.",
+   "title": "Guía de Montreal para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Montreal para recién llegados: el metro de la STM y la tarjeta OPUS, el REM, lugares como el Mont Royal y el Viejo Montreal, y consejos sobre el francés y las reglas de Quebec.",
+   "lead": "Montreal es la ciudad más grande de Quebec y una de las ciudades francófonas más grandes del mundo. Es conocida por sus festivales, su comida y alquileres más bajos que en Toronto o Vancouver.",
+   "transit": [
+    "La STM opera el metro (cuatro líneas de colores) y los autobuses de la ciudad.",
+    "Cargue sus tarifas en una tarjeta OPUS, disponible en las estaciones de metro.",
+    "El REM es una red automatizada de tren ligero que se abre por etapas, con nuevos ramales y una estación en el aeropuerto aún en construcción.",
+    "Los trenes y autobuses de exo dan servicio a los suburbios de Montreal.",
+    "En invierno, la red peatonal subterránea (RÉSO) conecta estaciones de metro, centros comerciales y oficinas del centro."
+   ],
+   "see": [
+    [
+     "Parque del Mont Royal",
+     "La montaña en medio de la ciudad, con senderos y un mirador sobre el centro."
+    ],
+    [
+     "Viejo Montreal",
+     "Calles empedradas, el Viejo Puerto y edificios de los siglos XVII a XIX."
+    ],
+    [
+     "Basílica de Notre-Dame",
+     "Una iglesia famosa por su interior ricamente decorado."
+    ],
+    [
+     "Mercado Jean-Talon",
+     "Uno de los mercados al aire libre más grandes de América del Norte."
+    ],
+    [
+     "Jardín Botánico de Montreal",
+     "Grandes jardines temáticos, incluidos un jardín chino y uno japonés."
+    ],
+    [
+     "Parque Olímpico",
+     "El estadio y la torre construidos para los Juegos Olímpicos de verano de 1976."
+    ]
+   ],
+   "tips": [
+    "El francés es el idioma común en el trabajo y en los servicios del gobierno. Hay clases de francés gratuitas por medio de Francisation Québec.",
+    "Quebec tiene su propio sistema de inmigración y su propio seguro médico (RAMQ). Algunas reglas son distintas del resto de Canadá.",
+    "Muchos contratos de alquiler en Quebec terminan el 30 de junio, y el 1 de julio es el principal día de mudanzas, así que planee su mudanza con tiempo."
+   ]
+  },
+  "vancouver": {
+   "name": "Vancouver",
+   "prov": "Columbia Británica",
+   "tz": "Hora del Pacífico",
+   "card": "Una ciudad de la costa oeste entre montañas y océano, con SkyTrain, SeaBus y autobuses.",
+   "title": "Guía de Vancouver para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Vancouver para recién llegados: TransLink, el SkyTrain y la tarjeta Compass, lugares como Stanley Park y Granville Island, y consejos sobre vivienda y clima.",
+   "lead": "Vancouver está entre el océano Pacífico y las Montañas Costeras. Tiene los inviernos más suaves de las grandes ciudades canadienses y grandes comunidades china, del sur de Asia y persa.",
+   "transit": [
+    "TransLink opera el SkyTrain (líneas Expo, Millennium y Canada), los autobuses, el ferry SeaBus y el tren West Coast Express.",
+    "Pague con una tarjeta Compass, o acerque una tarjeta de crédito o su teléfono en los torniquetes y en los autobuses.",
+    "La Canada Line conecta el centro con Richmond y el Aeropuerto Internacional de Vancouver.",
+    "Las tarifas del SkyTrain y el SeaBus dependen de cuántas zonas cruce. Los autobuses siempre cuestan una zona."
+   ],
+   "see": [
+    [
+     "Stanley Park",
+     "Un enorme parque junto al centro, con el sendero Seawall para caminar y andar en bicicleta."
+    ],
+    [
+     "Granville Island",
+     "Un mercado público, talleres de artistas y pequeños teatros bajo el puente."
+    ],
+    [
+     "Gastown",
+     "El barrio más antiguo de la ciudad, con su conocido reloj de vapor."
+    ],
+    [
+     "Capilano Suspension Bridge Park",
+     "Un largo puente colgante sobre el cañón de un río en North Vancouver (con entrada pagada)."
+    ],
+    [
+     "Grouse Mountain",
+     "Esquí en invierno y senderismo en verano, cerca de la ciudad."
+    ],
+    [
+     "English Bay",
+     "Una playa popular, sobre todo al atardecer."
+    ]
+   ],
+   "tips": [
+    "Vancouver tiene algunos de los alquileres más altos de Canadá. Muchos recién llegados viven en Surrey, Burnaby, Richmond o Coquitlam.",
+    "Los inviernos son suaves pero muy lluviosos. Un buen impermeable importa más que una parka gruesa.",
+    "El senderismo, el ciclismo y las playas están cerca y casi siempre son gratis."
+   ]
+  },
+  "calgary": {
+   "name": "Calgary",
+   "prov": "Alberta",
+   "tz": "Hora de la Montaña",
+   "card": "Una soleada ciudad de las praderas cerca de las Montañas Rocosas, sede del Calgary Stampede.",
+   "title": "Guía de Calgary para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Calgary para recién llegados: Calgary Transit y el CTrain, lugares como la Calgary Tower y el Stampede, excursiones a Banff y consejos sobre impuestos y clima.",
+   "lead": "Calgary es una ciudad de rápido crecimiento al borde de las Montañas Rocosas. Es un centro de energía, tecnología y negocios, y tiene más días soleados que la mayoría de las ciudades canadienses.",
+   "transit": [
+    "Calgary Transit opera el tren ligero CTrain (líneas Roja y Azul) y una amplia red de autobuses.",
+    "Compre sus tarifas con la aplicación My Fare o en las máquinas del CTrain, y revise calgarytransit.com para ver las opciones de pago más recientes.",
+    "Los autobuses de la ruta 300 conectan el centro con el Aeropuerto Internacional de Calgary.",
+    "Calgary es muy extensa, así que muchos residentes también usan auto. Busque vivienda cerca de una estación del CTrain si depende del transporte público."
+   ],
+   "see": [
+    [
+     "Calgary Stampede",
+     "Un rodeo y festival de 10 días cada julio, uno de los más grandes del mundo."
+    ],
+    [
+     "Calgary Tower",
+     "Una torre en el centro con un mirador de piso de vidrio."
+    ],
+    [
+     "Prince's Island Park",
+     "Un parque en una isla del río Bow, en el centro, usado para festivales de verano."
+    ],
+    [
+     "Heritage Park",
+     "Un gran pueblo histórico vivo que muestra la vida en el oeste de Canadá."
+    ],
+    [
+     "Zoológico de Calgary",
+     "Un zoológico y jardín botánico cerca del centro."
+    ],
+    [
+     "Parque Nacional Banff",
+     "A unas 1,5 horas al oeste en auto, con lagos de montaña y senderos."
+    ]
+   ],
+   "tips": [
+    "Alberta no tiene impuesto provincial a las ventas. Solo paga el GST federal del 5 % en la mayoría de las compras.",
+    "Los inviernos son fríos, pero los vientos cálidos chinook pueden subir rápido la temperatura por unos días.",
+    "Muchos empleos requieren auto. Revise el acceso al transporte antes de elegir dónde vivir."
+   ]
+  },
+  "ottawa": {
+   "name": "Ottawa",
+   "prov": "Ontario",
+   "tz": "Hora del Este",
+   "card": "La capital bilingüe de Canadá, con el O-Train, museos nacionales y el canal Rideau.",
+   "title": "Ottawa, capital de Canadá: guía para recién llegados sobre transporte, lugares y consejos",
+   "desc": "Guía de Ottawa para recién llegados: OC Transpo y el O-Train, lugares como Parliament Hill y el canal Rideau, museos nacionales y consejos sobre empleos bilingües.",
+   "lead": "Ottawa es la capital de Canadá. Está en el límite entre Ontario y Quebec, así que se oye inglés y francés, y el gobierno federal es el mayor empleador.",
+   "transit": [
+    "OC Transpo opera el O-Train y los autobuses. La Línea 1 va de este a oeste por el centro, y las Líneas 2 y 4 van de norte a sur; la Línea 4 llega al aeropuerto.",
+    "Pague con una tarjeta PRESTO o con otras opciones indicadas en octranspo.com.",
+    "Gatineau, al otro lado del río en Quebec, tiene su propio sistema de transporte, la STO.",
+    "Muchos senderos junto al canal y los ríos son buenos para andar en bicicleta en verano."
+   ],
+   "see": [
+    [
+     "Parliament Hill",
+     "La sede del gobierno de Canadá. Ofrece visitas guiadas gratuitas (reserve con anticipación)."
+    ],
+    [
+     "Canal Rideau",
+     "Patrimonio Mundial de la UNESCO. Una parte se convierte en pista de patinaje en invierno cuando el hielo lo permite."
+    ],
+    [
+     "ByWard Market",
+     "Uno de los mercados más antiguos de Canadá, con tiendas, restaurantes y comida callejera."
+    ],
+    [
+     "Galería Nacional de Canadá",
+     "El museo nacional de arte de Canadá, conocido por la escultura de araña gigante en su entrada."
+    ],
+    [
+     "Museo Canadiense de Historia",
+     "Al otro lado del río, en Gatineau, con vistas al Parlamento."
+    ],
+    [
+     "Parque Gatineau",
+     "Lagos, bosques y senderos a poca distancia en auto del centro."
+    ]
+   ],
+   "tips": [
+    "Muchos empleos del gobierno federal piden inglés y francés. Las clases de idiomas gratuitas pueden ayudar.",
+    "Los inviernos son fríos y con nieve. Winterlude, en febrero, celebra la temporada con esculturas de hielo.",
+    "Si vive en Gatineau, se aplican las reglas de Quebec para el seguro médico, la conducción y las escuelas."
+   ]
+  },
+  "edmonton": {
+   "name": "Edmonton",
+   "prov": "Alberta",
+   "tz": "Hora de la Montaña",
+   "card": "La capital de Alberta, con líneas de LRT, un enorme parque en el valle del río y el West Edmonton Mall.",
+   "title": "Edmonton, capital de Alberta: guía para recién llegados sobre transporte, lugares y consejos",
+   "desc": "Guía de Edmonton para recién llegados: Edmonton Transit Service, el LRT y la tarjeta Arc, lugares como el valle del río y el West Edmonton Mall, y consejos para el invierno.",
+   "lead": "Edmonton es la capital de Alberta y un centro importante de gobierno, salud, educación y energía. La vivienda suele costar menos que en Toronto o Vancouver.",
+   "transit": [
+    "Edmonton Transit Service (ETS) opera el LRT (líneas Capital, Metro y Valley) y los autobuses.",
+    "Pague con una tarjeta Arc, que también funciona en varios sistemas de transporte cercanos. Revise edmonton.ca para ver las opciones de pago actuales.",
+    "El valle del río tiene muchos senderos para caminar y andar en bicicleta en verano y para esquí de fondo en invierno."
+   ],
+   "see": [
+    [
+     "Valle del río North Saskatchewan",
+     "Uno de los sistemas de parques urbanos conectados más grandes de América del Norte."
+    ],
+    [
+     "West Edmonton Mall",
+     "Uno de los centros comerciales más grandes de América del Norte, con parque acuático y pista de hielo."
+    ],
+    [
+     "Royal Alberta Museum",
+     "Historia natural y humana de Alberta, en el centro de la ciudad."
+    ],
+    [
+     "Muttart Conservatory",
+     "Cuatro pirámides de vidrio con plantas de distintos climas."
+    ],
+    [
+     "Fort Edmonton Park",
+     "Un gran parque histórico que muestra el pasado de la ciudad."
+    ],
+    [
+     "Parque Nacional Elk Island",
+     "A unos 45 minutos al este, conocido por sus manadas de bisontes."
+    ]
+   ],
+   "tips": [
+    "Los inviernos son largos y muy fríos. Compre una parka abrigada, botas y guantes antes de diciembre.",
+    "Alberta no tiene impuesto provincial a las ventas.",
+    "El Edmonton Folk Music Festival y el Fringe Theatre Festival son lo más destacado del verano."
+   ]
+  },
+  "winnipeg": {
+   "name": "Winnipeg",
+   "prov": "Manitoba",
+   "tz": "Hora del Centro",
+   "card": "Una acogedora ciudad de las praderas con The Forks, el museo de Derechos Humanos y vivienda más barata.",
+   "title": "Guía de Winnipeg para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Winnipeg para recién llegados: Winnipeg Transit y su nueva red de rutas, lugares como The Forks y el Museo Canadiense de los Derechos Humanos, y consejos para el invierno.",
+   "lead": "Winnipeg es la capital de Manitoba, cerca del centro de Canadá. Tiene una gran comunidad filipina y comunidades africana e india en crecimiento, y vivienda que cuesta menos que en las ciudades más grandes de Canadá.",
+   "transit": [
+    "Winnipeg Transit opera los autobuses de la ciudad, incluidas rutas de tránsito rápido. Una nueva red de rutas frecuentes empezó en junio de 2025.",
+    "Muchos pasajeros pagan con una tarjeta Peggo. El sistema de tarifas se está actualizando, así que revise winnipegtransit.com para ver las opciones actuales.",
+    "La mayor parte de la ciudad es plana, lo que facilita andar en bicicleta en verano."
+   ],
+   "see": [
+    [
+     "The Forks",
+     "Un lugar de encuentro donde se unen dos ríos, con un mercado, senderos y una pista de patinaje en invierno."
+    ],
+    [
+     "Museo Canadiense de los Derechos Humanos",
+     "Un museo nacional sobre los derechos humanos en Canadá y el mundo."
+    ],
+    [
+     "Assiniboine Park y Zoológico",
+     "Un gran parque y un zoológico conocido por sus osos polares."
+    ],
+    [
+     "Exchange District",
+     "Edificios históricos de principios del siglo XX, galerías y restaurantes."
+    ],
+    [
+     "Real Casa de la Moneda de Canadá",
+     "La fábrica que produce todas las monedas de Canadá, con visitas para el público."
+    ],
+    [
+     "Festival du Voyageur",
+     "El festival de invierno más grande del oeste de Canadá, cada febrero."
+    ]
+   ],
+   "tips": [
+    "Sus inviernos están entre los más fríos de cualquier gran ciudad del mundo. La buena ropa de invierno es esencial.",
+    "Folklorama, en agosto, es un gran festival multicultural con pabellones de muchos países.",
+    "Manitoba tiene su propio programa de inmigración, el Manitoba Provincial Nominee Program."
+   ]
+  },
+  "halifax": {
+   "name": "Halifax",
+   "prov": "Nueva Escocia",
+   "tz": "Hora del Atlántico",
+   "card": "Una ciudad portuaria del Atlántico con ferris a Dartmouth y el museo de inmigración Pier 21.",
+   "title": "Guía de Halifax para recién llegados: transporte, lugares y consejos",
+   "desc": "Guía de Halifax para recién llegados: autobuses y ferris de Halifax Transit, lugares como la Ciudadela y el Pier 21, excursiones a Peggy's Cove y consejos para establecerse.",
+   "lead": "Halifax es la ciudad más grande del Canadá atlántico, construida alrededor de uno de los puertos naturales más grandes del mundo. Es más pequeña y tranquila que las grandes ciudades canadienses, con una comunidad de recién llegados en crecimiento.",
+   "transit": [
+    "Halifax Transit opera autobuses y ferris que cruzan el puerto entre Halifax y Dartmouth.",
+    "Pague con efectivo exacto o con la aplicación HFXGO. Se está introduciendo el pago con tarjeta sin contacto, así que revise halifax.ca para ver novedades.",
+    "El ferry es parte del sistema de transporte y una de las formas más bonitas de ver el puerto."
+   ],
+   "see": [
+    [
+     "Museo Canadiense de la Inmigración en el Pier 21",
+     "Donde llegaron a Canadá cerca de un millón de inmigrantes entre 1928 y 1971."
+    ],
+    [
+     "Ciudadela de Halifax",
+     "Un fuerte en forma de estrella sobre una colina, con demostraciones históricas diarias en verano."
+    ],
+    [
+     "Malecón de Halifax",
+     "Un largo paseo marítimo con tiendas, comida y vistas al puerto."
+    ],
+    [
+     "Halifax Public Gardens",
+     "Jardines victorianos en pleno centro, abiertos de primavera a otoño."
+    ],
+    [
+     "Point Pleasant Park",
+     "Senderos en el bosque en el extremo sur de la ciudad, junto al mar."
+    ],
+    [
+     "Peggy's Cove",
+     "Un famoso pueblo de pescadores con faro, a unos 45 minutos."
+    ]
+   ],
+   "tips": [
+    "ISANS (Immigrant Services Association of Nova Scotia) es la principal agencia de establecimiento gratuita.",
+    "El clima cambia rápido cerca del océano. Los inviernos traen nieve, lluvia y vientos fuertes.",
+    "Los alquileres han subido rápido. Empiece pronto su búsqueda de vivienda."
+   ]
+  }
+ }
+}

@@ -15,7 +15,7 @@ SITE_URL = "https://maplesteps.ca"   # <-- change to your real domain
 BRAND = "MapleSteps"
 STUDIO = "BahaWorks"
 REVIEWED = "2026-11-09"
-LANG_ORDER = ["en", "fr", "ar", "zh", "hi", "fa"]
+LANG_ORDER = ["en", "fr", "es", "ar", "zh", "hi", "fa"]
 GUIDES = ["first-steps", "housing", "work", "health", "money"]
 CITIES = ["toronto", "montreal", "vancouver", "calgary", "ottawa", "edmonton", "winnipeg", "halifax"]
 ARTICLES = ["credit-history", "send-money", "switch-banks", "health-card", "bank-account", "drivers-licence", "first-winter", "winter-clothing", "groceries-benefit", "tfsa", "winter-car", "never-pay-for", "public-transit", "bank-account-permit", "quebec-parental-leave"]
@@ -39,7 +39,7 @@ PAGE_META = {
     "articles/winter-car": ("2026-12-02", "prov"), "articles/never-pay-for": ("2026-12-06", "ca"),
     "articles/public-transit": ("2026-12-07", "prov"), "articles/bank-account-permit": ("2026-12-07", "ca"), "articles/quebec-parental-leave": ("2026-12-07", "prov"),
 }
-MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], 'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], 'ar': ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], 'hi': ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'], 'fa': ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر']}
+MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'], 'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'], 'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], 'ar': ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], 'hi': ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'], 'fa': ['ژانویه', 'فوریه', 'مارس', 'آوریل', 'مه', 'ژوئن', 'ژوئیه', 'اوت', 'سپتامبر', 'اکتبر', 'نوامبر', 'دسامبر']}
 
 def page_date(slug, code="en"):
     if slug in ("index", "articles"):
@@ -54,6 +54,8 @@ def fmt_date(iso, code):
     if code == "zh":
         return f"{y}年{m}月{dd}日"
     name = MONTHS[code][m - 1]
+    if code == "es":
+        return f"{dd} de {name} de {y}"
     return f"{name} {dd}, {y}" if code == "en" else f"{dd} {name} {y}"
 
 def fact_box(L, slug):
@@ -175,13 +177,14 @@ LINKS = {
 FONTS = {
     "en": ("'Bricolage Grotesque'", "'Noto Sans'", "family=Noto+Sans:wght@400;500;700"),
     "fr": ("'Bricolage Grotesque'", "'Noto Sans'", "family=Noto+Sans:wght@400;500;700"),
+    "es": ("'Bricolage Grotesque'", "'Noto Sans'", "family=Noto+Sans:wght@400;500;700"),
     "ar": ("'Noto Kufi Arabic'", "'Noto Sans Arabic'", "family=Noto+Kufi+Arabic:wght@600;800&family=Noto+Sans+Arabic:wght@400;500;700"),
     "fa": ("'Vazirmatn'", "'Vazirmatn'", "family=Vazirmatn:wght@400;500;700;800"),
     "zh": ("'Noto Sans SC'", "'Noto Sans SC'", "family=Noto+Sans+SC:wght@400;500;700;900"),
     "hi": ("'Noto Sans Devanagari'", "'Noto Sans Devanagari'", "family=Noto+Sans+Devanagari:wght@400;500;700;800"),
 }
 BRAND_FONT = "family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800"
-WELCOME = {"en": "Welcome to Canada", "fr": "Bienvenue au Canada", "ar": "أهلاً بك في كندا",
+WELCOME = {"en": "Welcome to Canada", "fr": "Bienvenue au Canada", "es": "Bienvenido a Canadá", "ar": "أهلاً بك في كندا",
            "zh": "欢迎来到加拿大", "hi": "कनाडा में आपका स्वागत है", "fa": "به کانادا خوش آمدید"}
 
 ICONS = {
@@ -274,7 +277,7 @@ def head(L, slug, P, langs):
     disp, body, fam = FONTS[code]
     alts = "\n".join(f'<link rel="alternate" hreflang="{langs[c]["hreflang"]}" href="{canonical(c, slug)}">' for c in LANG_ORDER)
     xdef = f"{SITE_URL}/" if slug == "index" else canonical("en", slug)
-    tracking = "-0.025em" if code in ("en", "fr") else "0"
+    tracking = "-0.025em" if code in ("en", "fr", "es") else "0"
     lh = {"ar": 1.85, "fa": 1.9, "hi": 1.8, "zh": 1.8}.get(code, 1.6)
     if slug == CALC:
         ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": P["h1"], "url": canonical(code, slug),
@@ -533,7 +536,7 @@ def render_city(L, slug, langs):
     transit = "".join(f"<li>{e(t)}</li>" for t in P["transit"])
     EN = LANGS_ALL["en"]["cities"]["cities"][slug]
     def en_tag(local, eng):
-        return "" if code in ("en", "fr") or local == eng else f'<span class="en-name" lang="en" dir="ltr">{e(eng)}</span>'
+        return "" if code in ("en", "fr", "es") or local == eng else f'<span class="en-name" lang="en" dir="ltr">{e(eng)}</span>'
     sights = "".join(f'<li><strong>{e(n)}</strong>{en_tag(n, EN["see"][i][0])}<span>{e(d)}</span></li>' for i, (n, d) in enumerate(P["see"]))
     tips = "".join(f"<li>{e(t)}</li>" for t in P["tips"])
     n = CITIES[(CITIES.index(slug) + 1) % len(CITIES)]
@@ -659,7 +662,7 @@ def tools_block(L):
     <a class="guide feature tool" href="{href(code, code, CALC)}">{icon('money')}<span class="g-title">{e(T['h1'])}</span><span class="g-text">{e(T['card'])}</span>{ARROW}</a>
   </section>"""
 
-NUM_LOCALE = {"en": "en-CA", "fr": "fr-CA", "ar": "en-CA", "zh": "zh-CN", "hi": "hi-IN-u-nu-latn", "fa": "en-CA"}
+NUM_LOCALE = {"en": "en-CA", "fr": "fr-CA", "es": "es-US", "ar": "en-CA", "zh": "zh-CN", "hi": "hi-IN-u-nu-latn", "fa": "en-CA"}
 
 def render_calc(L, langs):
     code, T = L["code"], L["tools"]
@@ -720,12 +723,12 @@ def render_root(langs):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{BRAND}</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Free, plain-language guides for newcomers and immigrants to Canada in English, French, Arabic, Chinese, Hindi and Persian. Choose your language to start.">
+<meta name="description" content="Free, plain-language guides for newcomers and immigrants to Canada in English, French, Spanish, Arabic, Chinese, Hindi and Persian. Choose your language to start.">
 <link rel="canonical" href="{SITE_URL}/">
 {alts}
 <link rel="alternate" hreflang="x-default" href="{SITE_URL}/">
 <meta property="og:title" content="{BRAND}: free guides for newcomers to Canada">
-<meta property="og:description" content="Free guides for newcomers to Canada in six languages.">
+<meta property="og:description" content="Free guides for newcomers to Canada in seven languages.">
 <meta property="og:image" content="{SITE_URL}/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -824,7 +827,7 @@ def render_llms():
     others = ", ".join(f"/{c}/" for c in LANG_ORDER if c != "en")
     out = [f"# {BRAND}", "",
            "> Free, plain-language guides for newcomers and immigrants to Canada, based on official government sources. "
-           "Available in English, French, Arabic, Chinese, Hindi and Persian.", "",
+           "Available in English, French, Spanish, Arabic, Chinese, Hindi and Persian.", "",
            f"Every page below also exists in the other languages: replace /en/ with {others}. "
            f"How we check information: {canonical('en', 'editorial')}", "",
            "## Guides", ""]
