@@ -7,7 +7,7 @@ Usage:
 
 Edit SITE_URL below once you own your domain, then rebuild.
 """
-import json, sys, shutil, html
+import json, sys, shutil, html, re
 from urllib.parse import quote
 from pathlib import Path
 
@@ -32,8 +32,8 @@ PAGE_META = {
     "about": ("2026-12-05", None), "privacy": ("2026-11-09", None), "editorial": ("2026-12-05", None),
     "cities": ("2026-11-15", None),
     "articles/credit-history": ("2026-11-15", "ca"), "articles/send-money": ("2026-11-15", "ca"),
-    "articles/switch-banks": ("2026-11-11", "ca"), "articles/health-card": ("2026-11-09", "prov"),
-    "articles/bank-account": ({"*": "2026-11-09", "fr": "2026-11-22"}, "ca"), "articles/drivers-licence": ("2026-11-09", "prov"),
+    "articles/switch-banks": ({"*": "2026-11-11", "en": "2026-12-09"}, "ca"), "articles/health-card": ("2026-11-09", "prov"),
+    "articles/bank-account": ({"*": "2026-11-09", "fr": "2026-12-09"}, "ca"), "articles/drivers-licence": ("2026-11-09", "prov"),
     "articles/first-winter": ("2026-11-09", "ca"), "articles/winter-clothing": ("2026-11-17", "ca"),
     "articles/groceries-benefit": ("2026-11-22", "ca"), "articles/tfsa": ("2026-11-29", "ca"),
     "articles/winter-car": ("2026-12-02", "prov"), "articles/never-pay-for": ("2026-12-06", "ca"),
@@ -292,6 +292,17 @@ def head(L, slug, P, langs):
               "mainEntityOfPage": canonical(code, slug),
               "publisher": {"@type": "Organization", "name": BRAND, "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/icon-512.png"}},
               "image": f"{SITE_URL}/assets/og.png"}
+        qa = []
+        for sec in (P.get("sections") or []):
+            for it in (sec.get("items") or []):
+                if isinstance(it, str):
+                    m = re.match(r"^(.{8,200}?[?？؟])\s+(.{20,})$", it)
+                    if m:
+                        qa.append({"@type": "Question", "name": m.group(1),
+                                   "acceptedAnswer": {"@type": "Answer", "text": m.group(2)}})
+        if len(qa) >= 2:
+            ld = {"@context": "https://schema.org", "@graph": [{k: v for k, v in ld.items() if k != "@context"},
+                                                               {"@type": "FAQPage", "mainEntity": qa}]}
     return f"""<!doctype html>
 <html lang="{L['hreflang']}" dir="{L['dir']}">
 <head>
@@ -596,7 +607,7 @@ def render_article(L, slug, langs):
     code, A = L["code"], L["articles"]
     key = slug.split("/", 1)[1]
     P = A["items"][key]
-    page = {"title": P["title"], "desc": P["desc"], "h1": P["h1"]}
+    page = {"title": P["title"], "desc": P["desc"], "h1": P["h1"], "sections": P.get("sections", [])}
     toc = "".join(f'<li><a href="#s{i+1}">{e(s["h"])}</a></li>' for i, s in enumerate(P["sections"]))
     secs = []
     for i, s in enumerate(P["sections"]):
